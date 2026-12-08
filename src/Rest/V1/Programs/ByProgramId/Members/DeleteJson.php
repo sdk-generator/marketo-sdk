@@ -12,8 +12,8 @@ final class DeleteJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Delete a list of members from the destination instance. Required Permissions: Read-Write Lead
      */
-    public static function post(int $programId, \MarketoSDK\DTOs\Delete\ProgramMember\Request $payload): \MarketoSDK\DTOs\ResponseOf\ProgramMemberDelete
+    public static function post(int $programId, \MarketoSDK\DTOs\Delete\ProgramMember\Request $body): \MarketoSDK\DTOs\ResponseOf\ProgramMemberDelete
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Programs\ByProgramId\Members\DeleteJson::class)->post($programId, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Programs\ByProgramId\Members\DeleteJson::class)->post($programId, $body);
     }
 }

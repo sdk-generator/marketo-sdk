@@ -12,8 +12,8 @@ final class ProgramMembershipJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Query program membership for one lead. Required Permissions: Read-Only Asset
      */
-    public static function get(int $leadId, ?\MarketoSDK\GetParams\Rest\V1\Leads\ByLeadId\ProgramMembershipJson $params = null): \MarketoSDK\DTOs\ResponseOf\Programs
+    public static function get(int $leadId, ?\MarketoSDK\Params\Query\Rest\V1\Leads\ByLeadId\ProgramMembershipJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Programs
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\ByLeadId\ProgramMembershipJson::class)->get($leadId, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\ByLeadId\ProgramMembershipJson::class)->get($leadId, $query);
     }
 }

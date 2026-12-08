@@ -10,8 +10,8 @@ final class VariablesJson extends \MarketoSDK\MarketoEngageRESTAPISDK
     /**
      * Get Landing Page Variables
      */
-    public static function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\LandingPage\ById\VariablesJson $params = null): \MarketoSDK\DTOs\ResponseOf\LandingPageVariable\Response
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPage\ById\VariablesJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LandingPageVariable\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\VariablesJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\VariablesJson::class)->get($id, $query);
     }
 }

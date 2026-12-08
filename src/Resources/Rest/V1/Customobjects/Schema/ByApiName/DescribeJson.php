@@ -17,10 +17,10 @@ final class DescribeJson extends \MarketoSDK\Client
      *
      * Returns metadata regarding a given custom object type (including relationships and fields). Required Permissions: Read-Only Custom Object Type, Read-Write Custom Object Type
      */
-    public function get(string $apiName, ?\MarketoSDK\GetParams\Rest\V1\Customobjects\Schema\ByApiName\DescribeJson $params = null): \MarketoSDK\DTOs\ResponseOf\ObjectMetaData
+    public function get(string $apiName, ?\MarketoSDK\Params\Query\Rest\V1\Customobjects\Schema\ByApiName\DescribeJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\ObjectMetaData
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ObjectMetaData $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['apiName' => $apiName], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['apiName' => $apiName], query: $query);
         return $result;
     }
 }

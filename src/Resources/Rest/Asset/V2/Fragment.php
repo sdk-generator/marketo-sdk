@@ -45,10 +45,16 @@ final class Fragment extends \MarketoSDK\Client
      *
      * Creates a new fragment. Required Permissions: Read-Write Assets, Access Design Studio, Edit Snippet.
      */
-    public function post(\MarketoSDK\PostParams\Rest\Asset\V2\Fragment $params): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
+    public function post(\MarketoSDK\DTOs\Create\Fragment\Request $body, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Fragment\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Fragment\Post $headers = null): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, query: $query, headers: $headers);
         return $result;
     }
 
@@ -85,10 +91,16 @@ final class Fragment extends \MarketoSDK\Client
      *
      * Retrieves a fragment by its ID. Required Permissions: Read-Only Assets, Access Design Studio, Access Snippet.
      */
-    public function getById(string $id, \MarketoSDK\GetParams\Rest\Asset\V2\Fragment\ById $params): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
+    public function getById(string $id, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Fragment\ById\Get $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Fragment\ById\Get $headers = null): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id], query: $query, headers: $headers);
         return $result;
     }
 }

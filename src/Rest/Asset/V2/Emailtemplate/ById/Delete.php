@@ -12,8 +12,8 @@ final class Delete extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Deletes an email template by its ID. Required Permissions: Read-Write Assets, Access Design Studio, Delete Email Template.
      */
-    public static function post(string $id, \MarketoSDK\PostParams\Rest\Asset\V2\Emailtemplate\ById\Delete $params): \MarketoSDK\DTOs\Delete\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function post(string $id, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Emailtemplate\ById\Delete\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Emailtemplate\ById\Delete\Post $headers = null): \MarketoSDK\DTOs\Delete\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate\ById\Delete::class)->post($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate\ById\Delete::class)->post($id, $query, $headers);
     }
 }

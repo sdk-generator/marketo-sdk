@@ -20,7 +20,7 @@ final class LinkableObjectsJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\DTOs\ResponseOf\ObjectLinkableObject
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ObjectLinkableObject $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

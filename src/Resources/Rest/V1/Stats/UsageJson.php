@@ -20,7 +20,7 @@ final class UsageJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\DTOs\ResponseOf\UsageData
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\UsageData $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

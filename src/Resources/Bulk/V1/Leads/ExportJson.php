@@ -10,9 +10,6 @@ final class ExportJson extends \MarketoSDK\Client
         'method' => 'GET',
         'path' => '/bulk/v1/leads/export.json',
         'responseType' => '\\MarketoSDK\\DTOs\\ResponseOf\\ExportResponseWithToken',
-        'querySerialization' => [
-            'status' => 'multi',
-        ],
     ];
 
     /**
@@ -20,10 +17,10 @@ final class ExportJson extends \MarketoSDK\Client
      *
      * Returns a list of export jobs that were created in the past 7 days. Required Permissions: Read-Only Lead
      */
-    public function get(?\MarketoSDK\GetParams\Bulk\V1\Leads\ExportJson $params = null): \MarketoSDK\DTOs\ResponseOf\ExportResponseWithToken
+    public function get(?\MarketoSDK\Params\Query\Bulk\V1\Leads\ExportJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\ExportResponseWithToken
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ExportResponseWithToken $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

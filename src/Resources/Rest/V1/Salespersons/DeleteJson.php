@@ -23,10 +23,10 @@ final class DeleteJson extends \MarketoSDK\Client
      *
      * Deletes a list of salesperson records from the target instance. Input records should have only one member, based on the value of 'dedupeBy'. Required Permissions: Read-Write Sales Person
      */
-    public function post(\MarketoSDK\DTOs\Delete\SalesPerson\Request $payload): \MarketoSDK\DTOs\ResponseOf\SalesPerson
+    public function post(\MarketoSDK\DTOs\Delete\SalesPerson\Request $body): \MarketoSDK\DTOs\ResponseOf\SalesPerson
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SalesPerson $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

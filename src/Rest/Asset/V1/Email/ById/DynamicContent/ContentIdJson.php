@@ -12,9 +12,9 @@ final class ContentIdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves the dynamic content record for the given section. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson $identifier, ?\MarketoSDK\GetParams\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson $params = null): \MarketoSDK\DTOs\ResponseOf\EmailDynamicContent\Response
+    public static function get(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson $identifier, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\EmailDynamicContent\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson::class)->get($identifier, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson::class)->get($identifier, $query);
     }
 
     /** POST /rest/asset/v1/email/{id}/dynamicContent/{contentId}.json [operationId: updateEmailDynamicContentUsingPOST] */
@@ -23,8 +23,8 @@ final class ContentIdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates dynamic content in the given section. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson $identifier, \MarketoSDK\DTOs\Update\EmailDynamicContent\Request $payload): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson $identifier, \MarketoSDK\DTOs\Update\EmailDynamicContent\Request $body): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson::class)->post($identifier, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson::class)->post($identifier, $body);
     }
 }

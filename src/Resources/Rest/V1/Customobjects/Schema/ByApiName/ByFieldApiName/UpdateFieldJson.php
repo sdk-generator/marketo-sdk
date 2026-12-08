@@ -23,10 +23,10 @@ final class UpdateFieldJson extends \MarketoSDK\Client
      *
      * Updates a field in custom object type. Required Permissions: Read-Write Custom Object Type
      */
-    public function post(\MarketoSDK\PathParams\Rest\V1\Customobjects\Schema\ByApiName\ByFieldApiName\UpdateFieldJson $identifier, \MarketoSDK\DTOs\Update\CustomObjectTypeField\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
+    public function post(\MarketoSDK\PathParams\Rest\V1\Customobjects\Schema\ByApiName\ByFieldApiName\UpdateFieldJson $identifier, \MarketoSDK\DTOs\Update\CustomObjectTypeField\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomObjectType $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 }

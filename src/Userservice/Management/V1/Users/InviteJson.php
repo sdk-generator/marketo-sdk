@@ -12,8 +12,8 @@ final class InviteJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Send an email invitation to new user.  Required Permissions: Access User Management Api and Access Users
      */
-    public static function post(\MarketoSDK\DTOs\InviteUserRequest $payload): ?string
+    public static function post(\MarketoSDK\DTOs\InviteUserRequest $body): ?string
     {
-        return self::client()->resource(\MarketoSDK\Resources\Userservice\Management\V1\Users\InviteJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Userservice\Management\V1\Users\InviteJson::class)->post($body);
     }
 }

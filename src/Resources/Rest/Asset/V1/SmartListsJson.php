@@ -17,10 +17,10 @@ final class SmartListsJson extends \MarketoSDK\Client
      *
      * Retrieves a list of user created Smart List records. Required Permissions: Read-Asset or Read-Write Asset
      */
-    public function get(?\MarketoSDK\GetParams\Rest\Asset\V1\SmartListsJson $params = null): \MarketoSDK\DTOs\ResponseOf\SmartList\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\SmartListsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SmartList\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartList\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -41,10 +41,10 @@ final class SmartListsJson extends \MarketoSDK\Client
      *
      * Creates a new Smart List. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\DTOs\Create\SmartList\Request $payload): \MarketoSDK\DTOs\ResponseOf\SmartList\Response
+    public function post(\MarketoSDK\DTOs\Create\SmartList\Request $body): \MarketoSDK\DTOs\ResponseOf\SmartList\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartList\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

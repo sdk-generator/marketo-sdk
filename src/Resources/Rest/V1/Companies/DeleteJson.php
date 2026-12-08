@@ -23,10 +23,10 @@ final class DeleteJson extends \MarketoSDK\Client
      *
      * Deletes the included list of company records from the destination instance. Required Permissions: Read-Write Company
      */
-    public function post(\MarketoSDK\DTOs\Delete\Company\Request $payload): \MarketoSDK\DTOs\ResponseOf\Company
+    public function post(\MarketoSDK\DTOs\Delete\Company\Request $body): \MarketoSDK\DTOs\ResponseOf\Company
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Company $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

@@ -45,10 +45,16 @@ final class CloneResource extends \MarketoSDK\Client
      *
      * Clones an existing fragment. Required Permissions: Read-Write Assets, Access Design Studio, Edit Snippet.
      */
-    public function post(\MarketoSDK\PostParams\Rest\Asset\V2\Fragment\CloneResource $params): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
+    public function post(\MarketoSDK\DTOs\CloneAssetRequest $body, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Fragment\CloneResource\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Fragment\CloneResource\Post $headers = null): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, query: $query, headers: $headers);
         return $result;
     }
 }

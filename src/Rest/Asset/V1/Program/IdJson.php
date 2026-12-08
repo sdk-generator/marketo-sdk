@@ -23,8 +23,8 @@ final class IdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates the target program's metadata. The channel may be updated after creation; doing so keeps Program Settings Channel and the Channel tag in sync, and is rejected if a child campaign uses a Change Program Status flow step. The type may only be set at creation. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\Update\Program\Request $payload): \MarketoSDK\DTOs\ResponseOf\Program\Response
+    public static function post(int $id, \MarketoSDK\DTOs\Update\Program\Request $body): \MarketoSDK\DTOs\ResponseOf\Program\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Program\IdJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Program\IdJson::class)->post($id, $body);
     }
 }

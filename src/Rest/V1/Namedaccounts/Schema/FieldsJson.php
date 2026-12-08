@@ -12,8 +12,8 @@ final class FieldsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves metadata for all named account fields in the target instance. Required Permissions: Read-Write Schema Standard Field, Read-Write Schema Custom Field
      */
-    public static function get(?\MarketoSDK\GetParams\Rest\V1\Namedaccounts\Schema\FieldsJson $params = null): \MarketoSDK\DTOs\ResponseOf\LeadField
+    public static function get(?\MarketoSDK\Params\Query\Rest\V1\Namedaccounts\Schema\FieldsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LeadField
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Namedaccounts\Schema\FieldsJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Namedaccounts\Schema\FieldsJson::class)->get($query);
     }
 }

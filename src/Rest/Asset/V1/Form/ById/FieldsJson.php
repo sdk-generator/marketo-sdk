@@ -12,9 +12,9 @@ final class FieldsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves the list of fields in the target form. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\Form\ById\FieldsJson $params = null): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Form\ById\FieldsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\FieldsJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\FieldsJson::class)->get($id, $query);
     }
 
     /** POST /rest/asset/v1/form/{id}/fields.json [operationId: addFieldToAFormUsingPOST] */
@@ -23,8 +23,8 @@ final class FieldsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Adds a field to a form. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\Add\FormField\Request $payload): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
+    public static function post(int $id, \MarketoSDK\DTOs\Add\FormField\Request $body): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\FieldsJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\FieldsJson::class)->post($id, $body);
     }
 }

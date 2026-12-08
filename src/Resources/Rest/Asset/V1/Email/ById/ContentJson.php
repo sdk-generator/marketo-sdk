@@ -22,10 +22,10 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Returns the content of the designated email. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\Email\ById\ContentJson $params = null): \MarketoSDK\DTOs\ResponseOf\EmailContent\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Email\ById\ContentJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\EmailContent\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailContent\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Updates the content of an email. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Update\EmailComponentData\Request $payload): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(int $id, \MarketoSDK\DTOs\Update\EmailComponentData\Request $body): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

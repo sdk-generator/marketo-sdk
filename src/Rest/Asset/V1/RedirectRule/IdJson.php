@@ -23,8 +23,8 @@ final class IdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Update an existing landing page redirect rule. Required Permissions: Read Write Redirect Rules
      */
-    public static function post(int $id, \MarketoSDK\DTOs\Update\LandingPageRedirectRule\Request $payload): \MarketoSDK\DTOs\ResponseOf\LandingPageRedirectRules
+    public static function post(int $id, \MarketoSDK\DTOs\Update\LandingPageRedirectRule\Request $body): \MarketoSDK\DTOs\ResponseOf\LandingPageRedirectRules
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\RedirectRule\IdJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\RedirectRule\IdJson::class)->post($id, $body);
     }
 }

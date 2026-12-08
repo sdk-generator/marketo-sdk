@@ -12,8 +12,8 @@ final class CloneResource extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Clones an existing fragment. Required Permissions: Read-Write Assets, Access Design Studio, Edit Snippet.
      */
-    public static function post(\MarketoSDK\PostParams\Rest\Asset\V2\Fragment\CloneResource $params): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function post(\MarketoSDK\DTOs\CloneAssetRequest $body, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Fragment\CloneResource\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Fragment\CloneResource\Post $headers = null): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Fragment\CloneResource::class)->post($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Fragment\CloneResource::class)->post($body, $query, $headers);
     }
 }

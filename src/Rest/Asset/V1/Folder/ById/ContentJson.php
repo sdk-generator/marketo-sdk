@@ -12,8 +12,8 @@ final class ContentJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns records for the contents of a given folder. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, \MarketoSDK\GetParams\Rest\Asset\V1\Folder\ById\ContentJson $params): \MarketoSDK\DTOs\ResponseOf\FolderContent\Response
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Folder\ById\ContentJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\FolderContent\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Folder\ById\ContentJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Folder\ById\ContentJson::class)->get($id, $query);
     }
 }

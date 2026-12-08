@@ -22,10 +22,10 @@ final class ThankYouPageJson extends \MarketoSDK\Client
      *
      * Returns the thank you page configuration for a given form. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\Form\ById\ThankYouPageJson $params = null): \MarketoSDK\DTOs\ResponseOf\ThankYouPage\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Form\ById\ThankYouPageJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\ThankYouPage\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ThankYouPage\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class ThankYouPageJson extends \MarketoSDK\Client
      *
      * Updates the thank you page configuration for a given form. This update is destructive and the resulting draft will not have any memory of the previous configuration. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Update\ThankYouPage\Request $payload): \MarketoSDK\DTOs\ResponseOf\ThankYouPage\Response
+    public function post(int $id, \MarketoSDK\DTOs\Update\ThankYouPage\Request $body): \MarketoSDK\DTOs\ResponseOf\ThankYouPage\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ThankYouPage\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

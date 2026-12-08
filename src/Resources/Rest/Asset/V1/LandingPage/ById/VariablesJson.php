@@ -20,10 +20,10 @@ final class VariablesJson extends \MarketoSDK\Client
     /**
      * Get Landing Page Variables
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\LandingPage\ById\VariablesJson $params = null): \MarketoSDK\DTOs\ResponseOf\LandingPageVariable\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPage\ById\VariablesJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LandingPageVariable\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPageVariable\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 }

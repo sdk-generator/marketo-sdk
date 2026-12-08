@@ -20,7 +20,7 @@ final class DiscardDraftJson extends \MarketoSDK\Client
     public function post(string $apiName): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomActivityType $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['apiName' => $apiName]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['apiName' => $apiName]);
         return $result;
     }
 }

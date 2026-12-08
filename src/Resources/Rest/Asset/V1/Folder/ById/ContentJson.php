@@ -22,10 +22,13 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Returns records for the contents of a given folder. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, \MarketoSDK\GetParams\Rest\Asset\V1\Folder\ById\ContentJson $params): \MarketoSDK\DTOs\ResponseOf\FolderContent\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Folder\ById\ContentJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\FolderContent\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\FolderContent\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 }

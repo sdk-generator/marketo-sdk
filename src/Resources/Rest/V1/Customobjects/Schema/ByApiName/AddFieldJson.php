@@ -23,10 +23,10 @@ final class AddFieldJson extends \MarketoSDK\Client
      *
      * Adds fields to custom object type. Required Permissions: Read-Write Custom Object Type
      */
-    public function post(string $apiName, \MarketoSDK\DTOs\Add\CustomObjectTypeFields\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
+    public function post(string $apiName, \MarketoSDK\DTOs\Add\CustomObjectTypeFields\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomObjectType $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['apiName' => $apiName]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['apiName' => $apiName], body: $body);
         return $result;
     }
 }

@@ -20,7 +20,7 @@ final class FieldDataTypesJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\DTOs\ResponseOf\CustomObjectTypeFieldDataTypes
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomObjectTypeFieldDataTypes $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

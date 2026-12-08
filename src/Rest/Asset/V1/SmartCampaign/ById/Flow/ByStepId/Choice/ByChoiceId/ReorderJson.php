@@ -12,8 +12,8 @@ final class ReorderJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Moves a choice to a new position within a flow step. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ByChoiceId\ReorderJson $identifier, \MarketoSDK\PostParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ByChoiceId\ReorderJson $params): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
+    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ByChoiceId\ReorderJson $identifier, ?\MarketoSDK\Params\Query\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ByChoiceId\ReorderJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ByChoiceId\ReorderJson::class)->post($identifier, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ByChoiceId\ReorderJson::class)->post($identifier, $query);
     }
 }

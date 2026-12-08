@@ -12,8 +12,8 @@ final class ListMembershipJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Query static list membership for one lead. Required Permissions: Read-Only Asset
      */
-    public static function get(int $leadId, ?\MarketoSDK\GetParams\Rest\V1\Leads\ByLeadId\ListMembershipJson $params = null): \MarketoSDK\DTOs\ResponseOf\Lists
+    public static function get(int $leadId, ?\MarketoSDK\Params\Query\Rest\V1\Leads\ByLeadId\ListMembershipJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Lists
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\ByLeadId\ListMembershipJson::class)->get($leadId, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\ByLeadId\ListMembershipJson::class)->get($leadId, $query);
     }
 }

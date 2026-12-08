@@ -24,10 +24,13 @@ final class LeadsJson extends \MarketoSDK\Client
      *
      * Imports a file containing data records into the target instance. Required Permissions: Read-Write Lead
      */
-    public function post(\MarketoSDK\PostParams\Bulk\V1\LeadsJson $params): \MarketoSDK\DTOs\ResponseOf\ImportLead\Response
+    public function post(\MarketoSDK\DTOs\Bulk\V1\LeadsJson\Post $body, ?\MarketoSDK\Params\Query\Bulk\V1\LeadsJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\ImportLead\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\ImportLead\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, query: $query);
         return $result;
     }
 }

@@ -17,10 +17,10 @@ final class DescribeJson extends \MarketoSDK\Client
      *
      * Returns metadata for a specific custom activity type. Required Permissions: Read-Only Activity Metadata, Read-Write Activity Metadata
      */
-    public function get(string $apiName, ?\MarketoSDK\GetParams\Rest\V1\Activities\External\Type\ByApiName\DescribeJson $params = null): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
+    public function get(string $apiName, ?\MarketoSDK\Params\Query\Rest\V1\Activities\External\Type\ByApiName\DescribeJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomActivityType $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['apiName' => $apiName], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['apiName' => $apiName], query: $query);
         return $result;
     }
 }

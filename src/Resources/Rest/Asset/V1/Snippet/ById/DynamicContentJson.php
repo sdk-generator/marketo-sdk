@@ -22,10 +22,10 @@ final class DynamicContentJson extends \MarketoSDK\Client
      *
      * Gets the list of dynamic content sections for the snippet. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\Snippet\ById\DynamicContentJson $params = null): \MarketoSDK\DTOs\ModelResponse
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Snippet\ById\DynamicContentJson\Get $query = null): \MarketoSDK\DTOs\ModelResponse
     {
         /** @var \MarketoSDK\DTOs\ModelResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 }

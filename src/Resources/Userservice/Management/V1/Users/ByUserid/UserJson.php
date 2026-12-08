@@ -39,7 +39,7 @@ final class UserJson extends \MarketoSDK\Client
     public function get(string $userid): \MarketoSDK\DTOs\ResponseOf\User
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\User $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['userid' => $userid]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['userid' => $userid]);
         return $result;
     }
 }

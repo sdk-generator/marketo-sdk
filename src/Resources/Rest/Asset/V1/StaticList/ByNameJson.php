@@ -17,10 +17,13 @@ final class ByNameJson extends \MarketoSDK\Client
      *
      * Retrieves a Static List record by its name. Required Permissions: Read-Asset or Read-Write Asset
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V1\StaticList\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\StaticList\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\StaticList\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\StaticList\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\StaticList\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

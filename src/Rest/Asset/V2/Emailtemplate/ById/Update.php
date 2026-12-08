@@ -12,8 +12,8 @@ final class Update extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates an existing email template. Required Permissions: Read-Write Assets, Access Design Studio, Edit Email Template.
      */
-    public static function post(string $id, \MarketoSDK\PostParams\Rest\Asset\V2\Emailtemplate\ById\Update $params): \MarketoSDK\DTOs\Email\TemplateNew\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function post(string $id, \MarketoSDK\DTOs\Update\EmailTemplate\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Emailtemplate\ById\Update\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Emailtemplate\ById\Update\Post $headers = null): \MarketoSDK\DTOs\Email\TemplateNew\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate\ById\Update::class)->post($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate\ById\Update::class)->post($id, $body, $query, $headers);
     }
 }

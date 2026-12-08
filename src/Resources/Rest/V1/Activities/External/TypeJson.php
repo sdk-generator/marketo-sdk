@@ -23,10 +23,10 @@ final class TypeJson extends \MarketoSDK\Client
      *
      * Creates a new custom activity type draft in the target instance. Required Permissions: Read-Write Activity Metadata
      */
-    public function post(\MarketoSDK\DTOs\CustomActivity\Type\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
+    public function post(\MarketoSDK\DTOs\CustomActivity\Type\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomActivityType $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

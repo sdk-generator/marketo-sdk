@@ -28,10 +28,10 @@ final class RichTextJson extends \MarketoSDK\Client
      *
      * Adds a rich-text type field to the form. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Add\RichText\Request $payload): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
+    public function post(int $id, \MarketoSDK\DTOs\Add\RichText\Request $body): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LpFormField\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

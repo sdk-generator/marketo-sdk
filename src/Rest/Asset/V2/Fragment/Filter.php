@@ -12,8 +12,8 @@ final class Filter extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Filters and lists fragments by the given criteria. Required Permissions: Read-Only Assets, Access Design Studio, Access Snippet.
      */
-    public static function get(\MarketoSDK\GetParams\Rest\Asset\V2\Fragment\Filter $params): \MarketoSDK\DTOs\Fragment\Filter\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V2\Fragment\Filter\Get $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Fragment\Filter\Get $headers = null): \MarketoSDK\DTOs\Fragment\Filter\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Fragment\Filter::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Fragment\Filter::class)->get($query, $headers);
     }
 }

@@ -10,9 +10,6 @@ final class ProgramMembershipJson extends \MarketoSDK\Client
         'method' => 'GET',
         'path' => '/rest/v1/leads/{leadId}/programMembership.json',
         'responseType' => '\\MarketoSDK\\DTOs\\ResponseOf\\Programs',
-        'querySerialization' => [
-            'filterValues' => 'multi',
-        ],
     ];
 
     /**
@@ -20,10 +17,10 @@ final class ProgramMembershipJson extends \MarketoSDK\Client
      *
      * Query program membership for one lead. Required Permissions: Read-Only Asset
      */
-    public function get(int $leadId, ?\MarketoSDK\GetParams\Rest\V1\Leads\ByLeadId\ProgramMembershipJson $params = null): \MarketoSDK\DTOs\ResponseOf\Programs
+    public function get(int $leadId, ?\MarketoSDK\Params\Query\Rest\V1\Leads\ByLeadId\ProgramMembershipJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Programs
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Programs $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['leadId' => $leadId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['leadId' => $leadId], query: $query);
         return $result;
     }
 }

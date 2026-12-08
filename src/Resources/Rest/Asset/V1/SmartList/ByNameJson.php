@@ -17,10 +17,13 @@ final class ByNameJson extends \MarketoSDK\Client
      *
      * Retrieves a Smart List record by its name. Required Permissions: Read-Asset or Read-Write Asset
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V1\SmartList\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\SmartList\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\SmartList\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SmartList\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartList\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

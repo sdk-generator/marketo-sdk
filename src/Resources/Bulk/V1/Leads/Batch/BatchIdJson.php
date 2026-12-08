@@ -25,7 +25,7 @@ final class BatchIdJson extends \MarketoSDK\Client
     public function get(int $batchId): \MarketoSDK\DTOs\ResponseOf\ImportLead\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ImportLead\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['batchId' => $batchId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['batchId' => $batchId]);
         return $result;
     }
 }

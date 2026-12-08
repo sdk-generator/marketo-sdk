@@ -12,8 +12,8 @@ final class LeadIdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a single lead record through its Marketo id. Required Permissions: Read-Only Lead, Read-Write Lead
      */
-    public static function get(int $leadId, ?\MarketoSDK\GetParams\Rest\V1\Lead\LeadIdJson $params = null): \MarketoSDK\DTOs\ResponseOf\Lead
+    public static function get(int $leadId, ?\MarketoSDK\Params\Query\Rest\V1\Lead\LeadIdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Lead
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Lead\LeadIdJson::class)->get($leadId, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Lead\LeadIdJson::class)->get($leadId, $query);
     }
 }

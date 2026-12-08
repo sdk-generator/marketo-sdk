@@ -17,10 +17,10 @@ final class FilesJson extends \MarketoSDK\Client
      *
      * Returns the files from the given folder. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(?\MarketoSDK\GetParams\Rest\Asset\V1\FilesJson $params = null): \MarketoSDK\DTOs\ResponseOf\File\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\FilesJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\File\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\File\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -41,10 +41,10 @@ final class FilesJson extends \MarketoSDK\Client
      *
      * Creates a new file from the included payload. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\DTOs\Create\File\Request $payload): \MarketoSDK\DTOs\ResponseOf\File\Response
+    public function post(\MarketoSDK\DTOs\Create\File\Request $body): \MarketoSDK\DTOs\ResponseOf\File\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\File\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

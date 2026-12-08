@@ -12,8 +12,8 @@ final class RemoveJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Removes named account members from a named account list. Required Permissions: Read-Write Named Account
      */
-    public static function post(string $id, \MarketoSDK\DTOs\RemoveNamedAccountListMemberRequest $payload): \MarketoSDK\DTOs\ResponseOf\NamedAccount
+    public static function post(string $id, \MarketoSDK\DTOs\RemoveNamedAccountListMemberRequest $body): \MarketoSDK\DTOs\ResponseOf\NamedAccount
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\NamedAccountList\ById\NamedAccounts\RemoveJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\NamedAccountList\ById\NamedAccounts\RemoveJson::class)->post($id, $body);
     }
 }

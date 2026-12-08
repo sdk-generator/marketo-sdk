@@ -12,8 +12,8 @@ final class SmartListJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a Smart List record by its Smart Campaign id. Required Permissions: Read-Asset or Read-Write Asset
      */
-    public static function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\SmartCampaign\ById\SmartListJson $params = null): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\SmartCampaign\ById\SmartListJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaign\ById\SmartListJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaign\ById\SmartListJson::class)->get($id, $query);
     }
 }

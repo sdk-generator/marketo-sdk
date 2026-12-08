@@ -10,9 +10,6 @@ final class NamedAccountListsJson extends \MarketoSDK\Client
         'method' => 'GET',
         'path' => '/rest/v1/namedAccountLists.json',
         'responseType' => '\\MarketoSDK\\DTOs\\ResponseOf\\NamedAccountList',
-        'querySerialization' => [
-            'filterValues' => 'multi',
-        ],
     ];
 
     /**
@@ -20,10 +17,13 @@ final class NamedAccountListsJson extends \MarketoSDK\Client
      *
      * Retrieves a list of named account list records based on the filter type and values given. Required Permissions: Read-Only Named Account List, Read-Write Named Account List
      */
-    public function get(\MarketoSDK\GetParams\Rest\V1\NamedAccountListsJson $params): \MarketoSDK\DTOs\ResponseOf\NamedAccountList
+    public function get(?\MarketoSDK\Params\Query\Rest\V1\NamedAccountListsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\NamedAccountList
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\NamedAccountList $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -44,10 +44,10 @@ final class NamedAccountListsJson extends \MarketoSDK\Client
      *
      * Creates and/or updates named account list records. Required Permissions: Read-Write Named Account List
      */
-    public function post(\MarketoSDK\DTOs\Sync\NamedAccountList\Request $payload): \MarketoSDK\DTOs\ResponseOf\NamedAccountList
+    public function post(\MarketoSDK\DTOs\Sync\NamedAccountList\Request $body): \MarketoSDK\DTOs\ResponseOf\NamedAccountList
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\NamedAccountList $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

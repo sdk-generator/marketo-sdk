@@ -25,7 +25,7 @@ final class ContentIdJson extends \MarketoSDK\Client
     public function get(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\DynamicContent\ContentIdJson $identifier): \MarketoSDK\DTOs\ResponseOf\LandingPageDynamicContent\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPageDynamicContent\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class ContentIdJson extends \MarketoSDK\Client
      *
      * Updates the content of the target dynamic content section. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\DynamicContent\ContentIdJson $identifier, ?\MarketoSDK\DTOs\Update\LandingPageDynamicContent\Request $payload = null): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\DynamicContent\ContentIdJson $identifier, \MarketoSDK\DTOs\Update\LandingPageDynamicContent\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: $identifier) : $this->executeArguments(self::operation(self::POST), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 }

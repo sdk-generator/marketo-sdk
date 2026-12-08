@@ -25,7 +25,7 @@ final class WarningsJson extends \MarketoSDK\Client
     public function get(int $batchId): \MarketoSDK\DTOs\ObservableOfInputStreamContent
     {
         /** @var \MarketoSDK\DTOs\ObservableOfInputStreamContent $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['batchId' => $batchId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['batchId' => $batchId]);
         return $result;
     }
 }

@@ -12,8 +12,8 @@ final class SubmitFormJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Upserts a lead and generates a "Fill out Form" activity which is associated back to program and/or campaign. Required Permissions: Read-Write Lead
      */
-    public static function post(\MarketoSDK\DTOs\SubmitFormRequest $payload): \MarketoSDK\DTOs\ResponseOf\SubmitForm
+    public static function post(\MarketoSDK\DTOs\SubmitFormRequest $body): \MarketoSDK\DTOs\ResponseOf\SubmitForm
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\SubmitFormJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\SubmitFormJson::class)->post($body);
     }
 }

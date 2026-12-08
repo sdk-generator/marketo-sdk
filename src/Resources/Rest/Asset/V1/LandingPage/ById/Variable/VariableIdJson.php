@@ -22,10 +22,13 @@ final class VariableIdJson extends \MarketoSDK\Client
      *
      * Updates the value of the given variable. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\Variable\VariableIdJson $identifier, \MarketoSDK\PostParams\Rest\Asset\V1\LandingPage\ById\Variable\VariableIdJson $params): \MarketoSDK\DTOs\ResponseOf\LandingPageVariable\Response
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\Variable\VariableIdJson $identifier, ?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPage\ById\Variable\VariableIdJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\LandingPageVariable\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPageVariable\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, query: $query);
         return $result;
     }
 }

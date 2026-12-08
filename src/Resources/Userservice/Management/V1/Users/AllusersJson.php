@@ -36,10 +36,10 @@ final class AllusersJson extends \MarketoSDK\Client
      *
      * Retrieve a list of all user records.  Required Permissions: Access User Management Api and Access Users
      */
-    public function get(?\MarketoSDK\GetParams\Userservice\Management\V1\Users\AllusersJson $params = null): \MarketoSDK\Collections\Userservice\Management\V1\Users\AllusersJson\Get\UsersAllusersJsonCollection
+    public function get(?\MarketoSDK\Params\Query\Userservice\Management\V1\Users\AllusersJson\Get $query = null): \MarketoSDK\Collections\Userservice\Management\V1\Users\AllusersJson\Get\UsersAllusersJsonCollection
     {
         /** @var \MarketoSDK\Collections\Userservice\Management\V1\Users\AllusersJson\Get\UsersAllusersJsonCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

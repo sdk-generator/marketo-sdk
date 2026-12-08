@@ -17,10 +17,10 @@ final class SegmentationJson extends \MarketoSDK\Client
      *
      * Retrieves a list of accessible segmentations for the target instance. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(?\MarketoSDK\GetParams\Rest\Asset\V1\SegmentationJson $params = null): \MarketoSDK\DTOs\ResponseOf\Segmentation\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\SegmentationJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Segmentation\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Segmentation\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

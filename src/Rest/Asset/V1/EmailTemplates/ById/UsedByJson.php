@@ -12,8 +12,8 @@ final class UsedByJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns a list of email records which depend on a given email template. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\EmailTemplates\ById\UsedByJson $params = null): \MarketoSDK\DTOs\ResponseOf\EmailTemplateUsedBy\Response
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\EmailTemplates\ById\UsedByJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\EmailTemplateUsedBy\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\EmailTemplates\ById\UsedByJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\EmailTemplates\ById\UsedByJson::class)->get($id, $query);
     }
 }

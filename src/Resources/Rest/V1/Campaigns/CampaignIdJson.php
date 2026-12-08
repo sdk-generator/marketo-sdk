@@ -25,7 +25,7 @@ final class CampaignIdJson extends \MarketoSDK\Client
     public function get(int $campaignId): \MarketoSDK\DTOs\ResponseOf\Campaign
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Campaign $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['campaignId' => $campaignId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['campaignId' => $campaignId]);
         return $result;
     }
 }

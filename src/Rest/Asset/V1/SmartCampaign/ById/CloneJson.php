@@ -12,8 +12,8 @@ final class CloneJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Clones a smart campaign. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\CloneSmartCampaignRequest $payload): \MarketoSDK\DTOs\ResponseOf\SmartCampaign\Response
+    public static function post(int $id, \MarketoSDK\DTOs\CloneSmartCampaignRequest $body): \MarketoSDK\DTOs\ResponseOf\SmartCampaign\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaign\ById\CloneJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaign\ById\CloneJson::class)->post($id, $body);
     }
 }

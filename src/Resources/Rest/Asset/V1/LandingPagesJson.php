@@ -17,10 +17,10 @@ final class LandingPagesJson extends \MarketoSDK\Client
      *
      * Retrieves a list of accessible landing pages from the target instance. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(?\MarketoSDK\GetParams\Rest\Asset\V1\LandingPagesJson $params = null): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPagesJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPage\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -41,10 +41,10 @@ final class LandingPagesJson extends \MarketoSDK\Client
      *
      * Creates a new landing page. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\DTOs\Create\LandingPage\Request $payload): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
+    public function post(\MarketoSDK\DTOs\Create\LandingPage\Request $body): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPage\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

@@ -12,8 +12,8 @@ final class DeletedleadsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns a list of leads deleted after a given datetime. Deletions greater than 14 days old may be pruned. Required Permissions: Read-Only Activity, Read-Write Activity
      */
-    public static function get(\MarketoSDK\GetParams\Rest\V1\Activities\DeletedleadsJson $params): \MarketoSDK\DTOs\ResponseOf\Activity
+    public static function get(?\MarketoSDK\Params\Query\Rest\V1\Activities\DeletedleadsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Activity
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Activities\DeletedleadsJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Activities\DeletedleadsJson::class)->get($query);
     }
 }

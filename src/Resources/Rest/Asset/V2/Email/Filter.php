@@ -32,9 +32,6 @@ final class Filter extends \MarketoSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'querySerialization' => [
-            'status' => 'multi',
-        ],
     ];
 
     /**
@@ -44,10 +41,16 @@ final class Filter extends \MarketoSDK\Client
      *
      * Note: The totalItems value in the response includes A/B test variants in its count; however, the A/B test variant emails themselves are not returned in the result.
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V2\Email\Filter $params): \MarketoSDK\DTOs\Email\Filter\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V2\Email\Filter\Get $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Email\Filter\Get $headers = null): \MarketoSDK\DTOs\Email\Filter\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\Email\Filter\Response|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query, headers: $headers);
         return $result;
     }
 }

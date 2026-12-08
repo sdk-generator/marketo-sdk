@@ -37,7 +37,7 @@ final class DeleteJson extends \MarketoSDK\Client
      */
     public function post(string $userid): void
     {
-        $this->executeArguments(self::operation(self::POST), path: ['userid' => $userid]);
+        $this->executeInputs(self::operation(self::POST), path: ['userid' => $userid]);
         return;
     }
 }

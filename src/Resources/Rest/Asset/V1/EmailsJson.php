@@ -19,10 +19,10 @@ final class EmailsJson extends \MarketoSDK\Client
      *
      * Note: Emails created with the new email designer may appear in this API's response, but some of the fields may be null or incomplete. For complete and reliable details of these assets, use the Emails (New) APIs; refer to the <a href="https://developer.adobe.com/marketo-apis/api/asset#operation/filterContentUsingGET_email">List Emails</a> endpoint.
      */
-    public function get(?\MarketoSDK\GetParams\Rest\Asset\V1\EmailsJson $params = null): \MarketoSDK\DTOs\ResponseOf\Email\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\EmailsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Email\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Email\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -43,10 +43,10 @@ final class EmailsJson extends \MarketoSDK\Client
      *
      * Creates a new email asset. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\DTOs\Create\Email\Request $payload): \MarketoSDK\DTOs\ResponseOf\Email\Response
+    public function post(\MarketoSDK\DTOs\Create\Email\Request $body): \MarketoSDK\DTOs\ResponseOf\Email\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Email\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

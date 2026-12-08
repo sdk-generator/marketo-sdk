@@ -28,10 +28,10 @@ final class NameJson extends \MarketoSDK\Client
      *
      * Updates the value of a given variable in an email. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Variable\NameJson $identifier, ?\MarketoSDK\DTOs\Update\Variable\Request $payload = null): \MarketoSDK\DTOs\ResponseOf\EmailVariable\Response
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Variable\NameJson $identifier, \MarketoSDK\DTOs\Update\Variable\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\EmailVariable\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailVariable\Response $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: $identifier) : $this->executeArguments(self::operation(self::POST), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 }

@@ -25,7 +25,7 @@ final class ApproveDraftJson extends \MarketoSDK\Client
     public function post(int $id): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id]);
         return $result;
     }
 }

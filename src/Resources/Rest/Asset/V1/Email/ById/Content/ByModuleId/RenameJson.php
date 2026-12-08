@@ -22,10 +22,13 @@ final class RenameJson extends \MarketoSDK\Client
      *
      * Renames a module. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\RenameJson $identifier, \MarketoSDK\PostParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\RenameJson $params): \MarketoSDK\DTOs\ResponseOf\EmailModule\Response
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\RenameJson $identifier, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Email\ById\Content\ByModuleId\RenameJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\EmailModule\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailModule\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, query: $query);
         return $result;
     }
 }

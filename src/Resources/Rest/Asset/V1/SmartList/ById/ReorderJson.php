@@ -18,10 +18,10 @@ final class ReorderJson extends \MarketoSDK\Client
      *
      * Changes the order of rules within a smart list. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\Requests\Rest\Asset\V1\SmartList\ById\ReorderJson\Post $payload): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
+    public function post(int $id, \MarketoSDK\Bodies\Form\Rest\Asset\V1\SmartList\ById\ReorderJson\Post $body): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id], body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

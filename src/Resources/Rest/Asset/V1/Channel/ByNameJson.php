@@ -17,10 +17,13 @@ final class ByNameJson extends \MarketoSDK\Client
      *
      * Retrieves channels based on the provided name. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V1\Channel\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\Channel\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\Channel\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Channel\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\Channel\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

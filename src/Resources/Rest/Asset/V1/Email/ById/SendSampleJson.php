@@ -28,10 +28,10 @@ final class SendSampleJson extends \MarketoSDK\Client
      *
      * Sends a sample email to the given email address. Leads may be impersonated to populate data for tokens and dynamic content. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\SendSampleEmailRequest $payload): \MarketoSDK\DTOs\ResponseOf\SendSample\Response
+    public function post(int $id, \MarketoSDK\DTOs\SendSampleEmailRequest $body): \MarketoSDK\DTOs\ResponseOf\SendSample\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SendSample\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

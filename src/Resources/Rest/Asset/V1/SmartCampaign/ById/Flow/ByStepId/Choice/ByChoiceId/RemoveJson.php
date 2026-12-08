@@ -31,7 +31,7 @@ final class RemoveJson extends \MarketoSDK\Client
     public function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ByChoiceId\RemoveJson $identifier): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier);
         return $result;
     }
 }

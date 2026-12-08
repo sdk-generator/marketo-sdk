@@ -25,7 +25,7 @@ final class ListIdJson extends \MarketoSDK\Client
     public function get(int $listId): \MarketoSDK\DTOs\ResponseOf\StaticList
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\StaticList $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['listId' => $listId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['listId' => $listId]);
         return $result;
     }
 }

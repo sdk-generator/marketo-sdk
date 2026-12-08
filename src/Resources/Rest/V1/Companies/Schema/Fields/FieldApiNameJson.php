@@ -20,7 +20,7 @@ final class FieldApiNameJson extends \MarketoSDK\Client
     public function get(string $fieldApiName): \MarketoSDK\DTOs\ResponseOf\LeadField
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LeadField $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['fieldApiName' => $fieldApiName]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['fieldApiName' => $fieldApiName]);
         return $result;
     }
 }

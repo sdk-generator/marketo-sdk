@@ -28,10 +28,10 @@ final class ContentIdJson extends \MarketoSDK\Client
      *
      * Updates a content section the landing page. Parameters must be sent as application/x-www-form-urlencoded (not JSON). Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\Content\ContentIdJson $identifier, \MarketoSDK\DTOs\Update\LandingPageContent\Request $payload): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\Content\ContentIdJson $identifier, \MarketoSDK\DTOs\Update\LandingPageContent\Request $body): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 }

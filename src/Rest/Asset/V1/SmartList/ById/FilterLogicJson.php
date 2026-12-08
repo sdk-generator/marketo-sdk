@@ -12,8 +12,8 @@ final class FilterLogicJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates the filter match type for a smart list. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\Requests\Rest\Asset\V1\SmartList\ById\FilterLogicJson\Post $payload): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
+    public static function post(int $id, \MarketoSDK\Bodies\Form\Rest\Asset\V1\SmartList\ById\FilterLogicJson\Post $body): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartList\ById\FilterLogicJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartList\ById\FilterLogicJson::class)->post($id, $body);
     }
 }

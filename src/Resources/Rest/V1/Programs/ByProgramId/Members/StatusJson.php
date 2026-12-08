@@ -23,10 +23,10 @@ final class StatusJson extends \MarketoSDK\Client
      *
      * Changes the program member status of a list of leads in a target program. If member is not part of the program, member is added to the program. Required Permissions: Read-Write Lead
      */
-    public function post(int $programId, \MarketoSDK\DTOs\Sync\ProgramMemberStatus\Request $payload): \MarketoSDK\DTOs\ResponseOf\ProgramMemberStatus
+    public function post(int $programId, \MarketoSDK\DTOs\Sync\ProgramMemberStatus\Request $body): \MarketoSDK\DTOs\ResponseOf\ProgramMemberStatus
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ProgramMemberStatus $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['programId' => $programId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['programId' => $programId], body: $body);
         return $result;
     }
 }

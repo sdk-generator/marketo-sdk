@@ -12,11 +12,8 @@ final class CloneJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Clones the target snippet. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, ?\MarketoSDK\DTOs\CloneSnippetRequest $payload = null): \MarketoSDK\DTOs\ResponseOf\Snippet\Response
+    public static function post(int $id, \MarketoSDK\DTOs\CloneSnippetRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\Snippet\Response
     {
-        if (func_num_args() <= 1) {
-            return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Snippet\ById\CloneJson::class)->post($id);
-        }
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Snippet\ById\CloneJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Snippet\ById\CloneJson::class)->post($id, $body);
     }
 }

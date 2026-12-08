@@ -12,9 +12,9 @@ final class Fragment extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Creates a new fragment. Required Permissions: Read-Write Assets, Access Design Studio, Edit Snippet.
      */
-    public static function post(\MarketoSDK\PostParams\Rest\Asset\V2\Fragment $params): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function post(\MarketoSDK\DTOs\Create\Fragment\Request $body, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Fragment\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Fragment\Post $headers = null): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Fragment::class)->post($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Fragment::class)->post($body, $query, $headers);
     }
 
     /** GET /rest/asset/v2/fragment/{id} [operationId: getContentUsingGET_fragment] */
@@ -23,8 +23,8 @@ final class Fragment extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a fragment by its ID. Required Permissions: Read-Only Assets, Access Design Studio, Access Snippet.
      */
-    public static function getById(string $id, \MarketoSDK\GetParams\Rest\Asset\V2\Fragment\ById $params): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function getById(string $id, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Fragment\ById\Get $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Fragment\ById\Get $headers = null): \MarketoSDK\DTOs\FragmentNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Fragment::class)->getById($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Fragment::class)->getById($id, $query, $headers);
     }
 }

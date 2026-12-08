@@ -22,10 +22,10 @@ final class IdJson extends \MarketoSDK\Client
      *
      * Returns the landing record for the given id. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\LandingPage\IdJson $params = null): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPage\IdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPage\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class IdJson extends \MarketoSDK\Client
      *
      * Updates the metadata for the targe landing page. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Update\LandingPage\Request $payload): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
+    public function post(int $id, \MarketoSDK\DTOs\Update\LandingPage\Request $body): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPage\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

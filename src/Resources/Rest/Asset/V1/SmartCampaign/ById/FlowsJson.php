@@ -23,10 +23,10 @@ final class FlowsJson extends \MarketoSDK\Client
      *
      * Adds a flow step to a smart campaign. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\Requests\Rest\Asset\V1\SmartCampaign\ById\FlowsJson\Post $payload): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
+    public function post(int $id, \MarketoSDK\Bodies\Form\Rest\Asset\V1\SmartCampaign\ById\FlowsJson\Post $body): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id], body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

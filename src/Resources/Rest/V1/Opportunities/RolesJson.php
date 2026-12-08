@@ -10,10 +10,6 @@ final class RolesJson extends \MarketoSDK\Client
         'method' => 'GET',
         'path' => '/rest/v1/opportunities/roles.json',
         'responseType' => '\\MarketoSDK\\DTOs\\ResponseOf\\CustomObject',
-        'querySerialization' => [
-            'fields' => 'multi',
-            'filterValues' => 'multi',
-        ],
         'requestBody' => [
             'type' => '\\MarketoSDK\\DTOs\\LookupCustomObjectRequest',
             'nullable' => false,
@@ -27,10 +23,13 @@ final class RolesJson extends \MarketoSDK\Client
      *
      * Returns a list of opportunity roles based on a filter and set of values. Required Permissions: Read-Only Opportunity, Read-Write Named Opportunity
      */
-    public function get(\MarketoSDK\GetParams\Rest\V1\Opportunities\RolesJson $params): \MarketoSDK\DTOs\ResponseOf\CustomObject
+    public function get(\MarketoSDK\DTOs\LookupCustomObjectRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\MarketoSDK\Params\Query\Rest\V1\Opportunities\RolesJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\CustomObject
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomObject $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), body: $body, query: $query);
         return $result;
     }
 
@@ -51,10 +50,10 @@ final class RolesJson extends \MarketoSDK\Client
      *
      * Allows inserts, updates and upserts of Opportunity Role records in the target instance. Required Permissions: Read-Write Named Opportunity
      */
-    public function post(\MarketoSDK\DTOs\Sync\CustomObject\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomObject
+    public function post(\MarketoSDK\DTOs\Sync\CustomObject\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomObject
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomObject $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

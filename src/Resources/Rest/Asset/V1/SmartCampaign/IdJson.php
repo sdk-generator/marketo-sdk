@@ -22,10 +22,10 @@ final class IdJson extends \MarketoSDK\Client
      *
      * Returns the smart campaign for the given id. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\SmartCampaign\IdJson $params = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\SmartCampaign\IdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class IdJson extends \MarketoSDK\Client
      *
      * Update the smart campaign for the given id. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Update\SmartCampaign\Request $payload): \MarketoSDK\DTOs\ResponseOf\SmartCampaign\Response
+    public function post(int $id, \MarketoSDK\DTOs\Update\SmartCampaign\Request $body): \MarketoSDK\DTOs\ResponseOf\SmartCampaign\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartCampaign\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

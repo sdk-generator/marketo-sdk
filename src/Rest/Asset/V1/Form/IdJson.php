@@ -12,9 +12,9 @@ final class IdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a form record by its id. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\Form\IdJson $params = null): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Form\IdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\IdJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\IdJson::class)->get($id, $query);
     }
 
     /** POST /rest/asset/v1/form/{id}.json [operationId: updateFormsUsingPOST] */
@@ -23,8 +23,8 @@ final class IdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates the metadata of the target form. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\Update\FormMetaData\Request $payload): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
+    public static function post(int $id, \MarketoSDK\DTOs\Update\FormMetaData\Request $body): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\IdJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\IdJson::class)->post($id, $body);
     }
 }

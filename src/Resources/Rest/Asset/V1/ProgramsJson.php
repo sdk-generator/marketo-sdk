@@ -17,10 +17,10 @@ final class ProgramsJson extends \MarketoSDK\Client
      *
      * Retrieves the list of accessible programs from the target instance. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(?\MarketoSDK\GetParams\Rest\Asset\V1\ProgramsJson $params = null): \MarketoSDK\DTOs\ResponseOf\BrowseAllPrograms
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\ProgramsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\BrowseAllPrograms
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\BrowseAllPrograms $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -41,10 +41,10 @@ final class ProgramsJson extends \MarketoSDK\Client
      *
      * Creates a new program. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\DTOs\Create\Program\Request $payload): \MarketoSDK\DTOs\ResponseOf\Program\Response
+    public function post(\MarketoSDK\DTOs\Create\Program\Request $body): \MarketoSDK\DTOs\ResponseOf\Program\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Program\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

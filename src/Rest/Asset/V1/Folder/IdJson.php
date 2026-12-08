@@ -12,9 +12,9 @@ final class IdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns the folder record with the given id. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, \MarketoSDK\GetParams\Rest\Asset\V1\Folder\IdJson $params): \MarketoSDK\DTOs\ResponseOf\Folder\Response
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Folder\IdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Folder\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Folder\IdJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Folder\IdJson::class)->get($id, $query);
     }
 
     /** POST /rest/asset/v1/folder/{id}.json [operationId: updateFolderUsingPOST] */
@@ -23,8 +23,8 @@ final class IdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates the metadata for a given folder. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\Update\Folder\Request $payload): \MarketoSDK\DTOs\ResponseOf\Folder\Response
+    public static function post(int $id, \MarketoSDK\DTOs\Update\Folder\Request $body): \MarketoSDK\DTOs\ResponseOf\Folder\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Folder\IdJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Folder\IdJson::class)->post($id, $body);
     }
 }

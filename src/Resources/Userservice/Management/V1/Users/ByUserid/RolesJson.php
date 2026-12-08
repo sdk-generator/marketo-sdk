@@ -39,7 +39,7 @@ final class RolesJson extends \MarketoSDK\Client
     public function get(string $userid): \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection
     {
         /** @var \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['userid' => $userid]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['userid' => $userid]);
         return $result;
     }
 }

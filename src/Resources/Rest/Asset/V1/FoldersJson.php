@@ -17,10 +17,10 @@ final class FoldersJson extends \MarketoSDK\Client
      *
      * Retrieves child folders from within a given root folder. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(?\MarketoSDK\GetParams\Rest\Asset\V1\FoldersJson $params = null): \MarketoSDK\DTOs\ResponseOf\Folder\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\FoldersJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Folder\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Folder\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -41,10 +41,10 @@ final class FoldersJson extends \MarketoSDK\Client
      *
      * Creates a new folder. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\DTOs\Create\Folder\Request $payload): \MarketoSDK\DTOs\ResponseOf\Folder\Response
+    public function post(\MarketoSDK\DTOs\Create\Folder\Request $body): \MarketoSDK\DTOs\ResponseOf\Folder\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Folder\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

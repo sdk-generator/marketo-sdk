@@ -22,10 +22,10 @@ final class IdJson extends \MarketoSDK\Client
      *
      * Retrieves a form record by its id. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\Form\IdJson $params = null): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Form\IdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LpForm\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class IdJson extends \MarketoSDK\Client
      *
      * Updates the metadata of the target form. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Update\FormMetaData\Request $payload): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
+    public function post(int $id, \MarketoSDK\DTOs\Update\FormMetaData\Request $body): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LpForm\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

@@ -15,9 +15,6 @@ final class LeadsJson extends \MarketoSDK\Client
                 'format' => 'int32',
             ],
         ],
-        'querySerialization' => [
-            'fields' => 'multi',
-        ],
     ];
 
     /**
@@ -25,10 +22,10 @@ final class LeadsJson extends \MarketoSDK\Client
      *
      * Retrieves person records which are members of the given static list. Required Permissions: Read-Only Lead, Read-Write Lead
      */
-    public function get(int $listId, ?\MarketoSDK\GetParams\Rest\V1\ListResource\ByListId\LeadsJson $params = null): \MarketoSDK\DTOs\ResponseOf\LeadByListId
+    public function get(int $listId, ?\MarketoSDK\Params\Query\Rest\V1\ListResource\ByListId\LeadsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LeadByListId
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LeadByListId $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['listId' => $listId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['listId' => $listId], query: $query);
         return $result;
     }
 }

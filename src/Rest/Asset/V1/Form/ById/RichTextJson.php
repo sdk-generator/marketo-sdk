@@ -12,8 +12,8 @@ final class RichTextJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Adds a rich-text type field to the form. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\Add\RichText\Request $payload): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
+    public static function post(int $id, \MarketoSDK\DTOs\Add\RichText\Request $body): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\RichTextJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\RichTextJson::class)->post($id, $body);
     }
 }

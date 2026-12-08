@@ -39,7 +39,7 @@ final class WorkspacesJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\Collections\Userservice\Management\V1\Users\WorkspacesJson\Get\UsersWorkspacesJsonCollection
     {
         /** @var \MarketoSDK\Collections\Userservice\Management\V1\Users\WorkspacesJson\Get\UsersWorkspacesJsonCollection $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

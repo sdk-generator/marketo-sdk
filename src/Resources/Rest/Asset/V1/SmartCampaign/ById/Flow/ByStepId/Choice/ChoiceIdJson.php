@@ -29,10 +29,10 @@ final class ChoiceIdJson extends \MarketoSDK\Client
      *
      * Updates a flow step choice's condition and attribute values. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson $identifier, ?\MarketoSDK\Requests\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson\Post $payload = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson $identifier, \MarketoSDK\Bodies\Form\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson\Post|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier, body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 }

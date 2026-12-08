@@ -12,11 +12,8 @@ final class DeleteJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Deletes a list of opportunity records from the target instance. Input records should only have one member, based on the value of 'dedupeBy'. Required Permissions: Read-Write Named Opportunity
      */
-    public static function post(?\MarketoSDK\DTOs\Delete\CustomObject\Request $payload = null): \MarketoSDK\DTOs\ResponseOf\CustomObject
+    public static function post(\MarketoSDK\DTOs\Delete\CustomObject\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\CustomObject
     {
-        if (func_num_args() <= 0) {
-            return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Opportunities\DeleteJson::class)->post();
-        }
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Opportunities\DeleteJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Opportunities\DeleteJson::class)->post($body);
     }
 }

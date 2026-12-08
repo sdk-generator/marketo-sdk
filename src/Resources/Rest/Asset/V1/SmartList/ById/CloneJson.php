@@ -28,10 +28,10 @@ final class CloneJson extends \MarketoSDK\Client
      *
      * Clones the designated Smart List. Required Permissions: Read-Write Asset
      */
-    public function post(int $id, \MarketoSDK\DTOs\CloneSmartListRequest $payload): \MarketoSDK\DTOs\ResponseOf\SmartList\Response
+    public function post(int $id, \MarketoSDK\DTOs\CloneSmartListRequest $body): \MarketoSDK\DTOs\ResponseOf\SmartList\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartList\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

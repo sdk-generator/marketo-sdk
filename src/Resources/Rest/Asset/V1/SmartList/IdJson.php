@@ -17,10 +17,10 @@ final class IdJson extends \MarketoSDK\Client
      *
      * Retrieves a Smart List record by its id. Required Permissions: Read-Asset or Read-Write Asset
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\SmartList\IdJson $params = null): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\SmartList\IdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 }

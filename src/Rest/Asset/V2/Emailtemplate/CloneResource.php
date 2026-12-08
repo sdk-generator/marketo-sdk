@@ -12,8 +12,8 @@ final class CloneResource extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Clones an existing email template. Required Permissions: Read-Write Assets, Access Design Studio, Edit Email Template.
      */
-    public static function post(\MarketoSDK\PostParams\Rest\Asset\V2\Emailtemplate\CloneResource $params): \MarketoSDK\DTOs\Email\TemplateNew\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function post(\MarketoSDK\DTOs\CloneAssetRequest $body, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Emailtemplate\CloneResource\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Emailtemplate\CloneResource\Post $headers = null): \MarketoSDK\DTOs\Email\TemplateNew\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate\CloneResource::class)->post($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate\CloneResource::class)->post($body, $query, $headers);
     }
 }

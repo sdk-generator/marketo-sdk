@@ -23,8 +23,8 @@ final class PartitionsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates the lead partition for a list of leads. Required Permissions: Read-Write Lead
      */
-    public static function post(\MarketoSDK\DTOs\Update\LeadPartition\Request $payload): \MarketoSDK\DTOs\ResponseOf\Lead
+    public static function post(\MarketoSDK\DTOs\Update\LeadPartition\Request $body): \MarketoSDK\DTOs\ResponseOf\Lead
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\PartitionsJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\PartitionsJson::class)->post($body);
     }
 }

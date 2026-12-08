@@ -12,8 +12,8 @@ final class AssociateJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Associates a known Marketo lead record to a munchkin cookie and its associated web activity history. Required Permissions: Read-Write Lead
      */
-    public static function post(int $leadId, \MarketoSDK\PostParams\Rest\V1\Leads\ByLeadId\AssociateJson $params): \MarketoSDK\DTOs\ResponseWithoutResult
+    public static function post(int $leadId, ?\MarketoSDK\Params\Query\Rest\V1\Leads\ByLeadId\AssociateJson\Post $query = null): \MarketoSDK\DTOs\ResponseWithoutResult
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\ByLeadId\AssociateJson::class)->post($leadId, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\ByLeadId\AssociateJson::class)->post($leadId, $query);
     }
 }

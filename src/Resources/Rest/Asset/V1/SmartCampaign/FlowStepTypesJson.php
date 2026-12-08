@@ -20,7 +20,7 @@ final class FlowStepTypesJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\DTOs\ResponseOf\SmartCampaignFlowStepType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartCampaignFlowStepType $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

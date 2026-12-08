@@ -12,8 +12,8 @@ final class CloneJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Clones the designated email template. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\CloneEmailTemplateRequest $payload): \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response
+    public static function post(int $id, \MarketoSDK\DTOs\CloneEmailTemplateRequest $body): \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\EmailTemplate\ById\CloneJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\EmailTemplate\ById\CloneJson::class)->post($id, $body);
     }
 }

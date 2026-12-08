@@ -22,10 +22,10 @@ final class ContentIdJson extends \MarketoSDK\Client
      *
      * Retrieves the dynamic content record for the given section. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson $identifier, ?\MarketoSDK\GetParams\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson $params = null): \MarketoSDK\DTOs\ResponseOf\EmailDynamicContent\Response
+    public function get(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson $identifier, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\EmailDynamicContent\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailDynamicContent\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier, query: $query);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class ContentIdJson extends \MarketoSDK\Client
      *
      * Updates dynamic content in the given section. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson $identifier, \MarketoSDK\DTOs\Update\EmailDynamicContent\Request $payload): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\DynamicContent\ContentIdJson $identifier, \MarketoSDK\DTOs\Update\EmailDynamicContent\Request $body): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 }

@@ -17,10 +17,13 @@ final class ByNameJson extends \MarketoSDK\Client
      *
      * Retrieves the program record for the given name. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V1\Program\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\Program\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\Program\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Program\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\Program\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

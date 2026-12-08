@@ -22,10 +22,13 @@ final class AddJson extends \MarketoSDK\Client
      *
      * Adds a new module to an email, with the given id. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\AddJson $identifier, \MarketoSDK\PostParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\AddJson $params): \MarketoSDK\DTOs\ResponseOf\EmailModule\Response
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\AddJson $identifier, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Email\ById\Content\ByModuleId\AddJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\EmailModule\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailModule\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, query: $query);
         return $result;
     }
 }

@@ -12,8 +12,8 @@ final class ByNameJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a tag by its name. This will also return the set of valid values for the tag. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(\MarketoSDK\GetParams\Rest\Asset\V1\TagType\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\Tag\Response
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\TagType\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Tag\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\TagType\ByNameJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\TagType\ByNameJson::class)->get($query);
     }
 }

@@ -12,8 +12,8 @@ final class ContentJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Replaces the current content of the file with the included payload. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\Update\FileContent\Request $payload): \MarketoSDK\DTOs\ResponseOf\File\Response
+    public static function post(int $id, \MarketoSDK\DTOs\Update\FileContent\Request $body): \MarketoSDK\DTOs\ResponseOf\File\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\File\ById\ContentJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\File\ById\ContentJson::class)->post($id, $body);
     }
 }

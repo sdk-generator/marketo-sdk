@@ -12,9 +12,9 @@ final class Emailtemplate extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Creates a new email template. Required Permissions: Read-Write Assets, Access Design Studio, Edit Email Template.
      */
-    public static function post(\MarketoSDK\PostParams\Rest\Asset\V2\Emailtemplate $params): \MarketoSDK\DTOs\Email\TemplateNew\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function post(\MarketoSDK\DTOs\Create\EmailTemplateV2\Request $body, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Emailtemplate\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Emailtemplate\Post $headers = null): \MarketoSDK\DTOs\Email\TemplateNew\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate::class)->post($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate::class)->post($body, $query, $headers);
     }
 
     /** GET /rest/asset/v2/emailtemplate/{id} [operationId: getContentUsingGET_emailtemplate] */
@@ -23,8 +23,8 @@ final class Emailtemplate extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves an email template by its ID. Required Permissions: Read-Only Assets, Access Design Studio, Access Email Template.
      */
-    public static function getById(string $id, \MarketoSDK\GetParams\Rest\Asset\V2\Emailtemplate\ById $params): \MarketoSDK\DTOs\Email\TemplateNew\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function getById(string $id, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Emailtemplate\ById\Get $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Emailtemplate\ById\Get $headers = null): \MarketoSDK\DTOs\Email\TemplateNew\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate::class)->getById($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate::class)->getById($id, $query, $headers);
     }
 }

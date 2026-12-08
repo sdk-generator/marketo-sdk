@@ -45,10 +45,16 @@ final class Update extends \MarketoSDK\Client
      *
      * Updates an existing email asset. Required Permissions: Read-Write Assets, Access Design Studio, Edit Email.
      */
-    public function post(string $id, \MarketoSDK\PostParams\Rest\Asset\V2\Email\ById\Update $params): \MarketoSDK\DTOs\EmailNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
+    public function post(string $id, \MarketoSDK\DTOs\Update\Email\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Email\ById\Update\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Email\ById\Update\Post $headers = null): \MarketoSDK\DTOs\EmailNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\EmailNewResponse|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body, query: $query, headers: $headers);
         return $result;
     }
 }

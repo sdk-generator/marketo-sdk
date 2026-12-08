@@ -22,10 +22,10 @@ final class FullContentJson extends \MarketoSDK\Client
      *
      * Returns the serialized HTML version of the landing page. Required Permissions: Read-Only Assets, Read-Write Assets. If leadId is passed in the request: Read-Only Lead, Read-Write Lead.
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\LandingPage\ById\FullContentJson $params = null): \MarketoSDK\DTOs\ResponseOf\GetLandingPageFullContent\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPage\ById\FullContentJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\GetLandingPageFullContent\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\GetLandingPageFullContent\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 }

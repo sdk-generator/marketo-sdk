@@ -12,8 +12,8 @@ final class FieldsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a list of all valid fields for use in forms. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(?\MarketoSDK\GetParams\Rest\Asset\V1\Form\FieldsJson $params = null): \MarketoSDK\DTOs\ResponseOf\FieldsMetaData\Response
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\Form\FieldsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\FieldsMetaData\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\FieldsJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\FieldsJson::class)->get($query);
     }
 }

@@ -22,10 +22,10 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Retrieves the content of the target snippet. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\Snippet\ById\ContentJson $params = null): \MarketoSDK\DTOs\ResponseOf\SnippetContent\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Snippet\ById\ContentJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SnippetContent\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SnippetContent\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -45,10 +45,13 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Updates the content of the target snippet. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\PostParams\Rest\Asset\V1\Snippet\ById\ContentJson $params): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Snippet\ById\ContentJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], query: $query);
         return $result;
     }
 }

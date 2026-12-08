@@ -28,10 +28,10 @@ final class CloneJson extends \MarketoSDK\Client
      *
      * Clones the target snippet. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, ?\MarketoSDK\DTOs\CloneSnippetRequest $payload = null): \MarketoSDK\DTOs\ResponseOf\Snippet\Response
+    public function post(int $id, \MarketoSDK\DTOs\CloneSnippetRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\Snippet\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Snippet\Response $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]) : $this->executeArguments(self::operation(self::POST), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

@@ -28,10 +28,10 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Updates the content of the given email template. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, ?\MarketoSDK\DTOs\Update\EmailTemplateContent\Request $payload = null): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(int $id, \MarketoSDK\DTOs\Update\EmailTemplateContent\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]) : $this->executeArguments(self::operation(self::POST), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

@@ -22,10 +22,10 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Retrieves the content of the target landing page. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\LandingPageTemplate\ById\ContentJson $params = null): \MarketoSDK\DTOs\ResponseOf\LpTemplateGetContent\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPageTemplate\ById\ContentJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LpTemplateGetContent\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LpTemplateGetContent\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Updates the content for the target landing page template. This update is destructive for the draft version of the template. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\Requests\Rest\Asset\V1\LandingPageTemplate\ById\ContentJson\Post $payload): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(int $id, \MarketoSDK\DTOs\Rest\Asset\V1\LandingPageTemplate\ById\ContentJson\Post $body): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id], body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

@@ -28,10 +28,10 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Replaces the current content of the file with the included payload. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Update\FileContent\Request $payload): \MarketoSDK\DTOs\ResponseOf\File\Response
+    public function post(int $id, \MarketoSDK\DTOs\Update\FileContent\Request $body): \MarketoSDK\DTOs\ResponseOf\File\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\File\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }
