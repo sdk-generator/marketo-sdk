@@ -17,10 +17,13 @@ final class ByNameJson extends \MarketoSDK\Client
      *
      * Returns a folder record for the given name. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V1\Folder\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\Folder\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\Folder\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Folder\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\Folder\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

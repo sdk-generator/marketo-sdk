@@ -28,10 +28,10 @@ final class HtmlIdJson extends \MarketoSDK\Client
      *
      * Updates the content in the given section. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\HtmlIdJson $identifier, \MarketoSDK\DTOs\Update\EmailComponentContent\Request $payload): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\HtmlIdJson $identifier, \MarketoSDK\DTOs\Update\EmailComponentContent\Request $body): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 }

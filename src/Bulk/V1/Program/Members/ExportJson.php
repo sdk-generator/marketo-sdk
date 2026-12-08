@@ -12,8 +12,8 @@ final class ExportJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns a list of export jobs that were created in the past 7 days. Required Permissions: Read-Only Lead
      */
-    public static function get(?\MarketoSDK\GetParams\Bulk\V1\Program\Members\ExportJson $params = null): \MarketoSDK\DTOs\ResponseOf\ExportResponseWithToken
+    public static function get(?\MarketoSDK\Params\Query\Bulk\V1\Program\Members\ExportJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\ExportResponseWithToken
     {
-        return self::client()->resource(\MarketoSDK\Resources\Bulk\V1\Program\Members\ExportJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Bulk\V1\Program\Members\ExportJson::class)->get($query);
     }
 }

@@ -20,7 +20,7 @@ final class CancelJson extends \MarketoSDK\Client
     public function post(\MarketoSDK\PathParams\Bulk\V1\Customobjects\ByApiName\Export\ByExportId\CancelJson $identifier): \MarketoSDK\DTOs\ResponseOf\Export\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Export\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier);
         return $result;
     }
 }

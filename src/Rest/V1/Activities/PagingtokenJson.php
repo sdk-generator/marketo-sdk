@@ -12,8 +12,8 @@ final class PagingtokenJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns a paging token for use in retrieving activities and data value changes. Required Permissions: Read-Only Activity, Read-Write Activity
      */
-    public static function get(\MarketoSDK\GetParams\Rest\V1\Activities\PagingtokenJson $params): \MarketoSDK\DTOs\ResponseOfVoid
+    public static function get(?\MarketoSDK\Params\Query\Rest\V1\Activities\PagingtokenJson\Get $query = null): \MarketoSDK\DTOs\ResponseOfVoid
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Activities\PagingtokenJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Activities\PagingtokenJson::class)->get($query);
     }
 }

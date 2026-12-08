@@ -39,7 +39,7 @@ final class InviteJson extends \MarketoSDK\Client
     public function get(string $userid): \MarketoSDK\DTOs\ResponseOf\InvitedUser
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\InvitedUser $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['userid' => $userid]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['userid' => $userid]);
         return $result;
     }
 }

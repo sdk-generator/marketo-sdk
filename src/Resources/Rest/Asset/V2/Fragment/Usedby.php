@@ -45,10 +45,16 @@ final class Usedby extends \MarketoSDK\Client
      *
      * Returns a list of assets that reference the specified fragment. Required Permissions: Read-Only Assets, Access Design Studio.
      */
-    public function post(\MarketoSDK\PostParams\Rest\Asset\V2\Fragment\Usedby $params): \MarketoSDK\DTOs\UsedBy\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public function post(\MarketoSDK\DTOs\UsedBy\RequestDto $body, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Fragment\Usedby\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Fragment\Usedby\Post $headers = null): \MarketoSDK\DTOs\UsedBy\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\UsedBy\Response|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, query: $query, headers: $headers);
         return $result;
     }
 }

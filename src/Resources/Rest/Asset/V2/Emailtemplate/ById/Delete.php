@@ -39,10 +39,16 @@ final class Delete extends \MarketoSDK\Client
      *
      * Deletes an email template by its ID. Required Permissions: Read-Write Assets, Access Design Studio, Delete Email Template.
      */
-    public function post(string $id, \MarketoSDK\PostParams\Rest\Asset\V2\Emailtemplate\ById\Delete $params): \MarketoSDK\DTOs\Delete\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public function post(string $id, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Emailtemplate\ById\Delete\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Emailtemplate\ById\Delete\Post $headers = null): \MarketoSDK\DTOs\Delete\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\Delete\Response|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], query: $query, headers: $headers);
         return $result;
     }
 }

@@ -12,9 +12,9 @@ final class LandingPageTemplatesJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves the list of accessible landing page templates from the target instance. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(?\MarketoSDK\GetParams\Rest\Asset\V1\LandingPageTemplatesJson $params = null): \MarketoSDK\DTOs\ResponseOf\LpTemplate\Response
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPageTemplatesJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LpTemplate\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPageTemplatesJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPageTemplatesJson::class)->get($query);
     }
 
     /** POST /rest/asset/v1/landingPageTemplates.json [operationId: createLpTemplateUsingPOST] */
@@ -23,8 +23,8 @@ final class LandingPageTemplatesJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Creates a new landing page template. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\DTOs\Create\LpTemplate\Request $payload): \MarketoSDK\DTOs\ResponseOf\LpTemplate\Response
+    public static function post(\MarketoSDK\DTOs\Create\LpTemplate\Request $body): \MarketoSDK\DTOs\ResponseOf\LpTemplate\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPageTemplatesJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPageTemplatesJson::class)->post($body);
     }
 }

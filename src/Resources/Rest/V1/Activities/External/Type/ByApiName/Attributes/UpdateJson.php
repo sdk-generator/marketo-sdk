@@ -23,10 +23,10 @@ final class UpdateJson extends \MarketoSDK\Client
      *
      * Updates the attributes of the custom activity type draft. The apiName of each attribute is the primary key for the update. Required Permissions: Read-Write Activity Metadata
      */
-    public function post(string $apiName, \MarketoSDK\DTOs\CustomActivity\TypeAttribute\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
+    public function post(string $apiName, \MarketoSDK\DTOs\CustomActivity\TypeAttribute\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomActivityType $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['apiName' => $apiName]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['apiName' => $apiName], body: $body);
         return $result;
     }
 }

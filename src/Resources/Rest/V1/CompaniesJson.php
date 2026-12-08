@@ -10,10 +10,6 @@ final class CompaniesJson extends \MarketoSDK\Client
         'method' => 'GET',
         'path' => '/rest/v1/companies.json',
         'responseType' => '\\MarketoSDK\\DTOs\\ResponseOf\\Company',
-        'querySerialization' => [
-            'fields' => 'multi',
-            'filterValues' => 'multi',
-        ],
     ];
 
     /**
@@ -21,10 +17,13 @@ final class CompaniesJson extends \MarketoSDK\Client
      *
      * Retrieves company records from the destination instance based on the submitted filter. Required Permissions: Read-Only Company, Read-Write Company
      */
-    public function get(\MarketoSDK\GetParams\Rest\V1\CompaniesJson $params): \MarketoSDK\DTOs\ResponseOf\Company
+    public function get(?\MarketoSDK\Params\Query\Rest\V1\CompaniesJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Company
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\Company $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -45,10 +44,10 @@ final class CompaniesJson extends \MarketoSDK\Client
      *
      * Allows inserting, updating, or upserting of company records into Marketo. Required Permissions: Read-Write Company
      */
-    public function post(\MarketoSDK\DTOs\Sync\Company\Request $payload): \MarketoSDK\DTOs\ResponseOf\Company
+    public function post(\MarketoSDK\DTOs\Sync\Company\Request $body): \MarketoSDK\DTOs\ResponseOf\Company
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Company $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

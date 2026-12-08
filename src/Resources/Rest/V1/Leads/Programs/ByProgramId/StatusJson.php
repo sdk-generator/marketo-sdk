@@ -28,10 +28,10 @@ final class StatusJson extends \MarketoSDK\Client
      *
      * Changes the program status of a list of leads in a target program. Only existing members of the program may have their status changed with this API. Required Permissions: Read-Write Lead<br><br><b>Note: This endpoint has been superseded.</b>  Use <a href="https://developer.adobe.com/marketo-apis/api/mapi/#operation/syncProgramMemberStatusUsingPOST">Sync Program Member Status</a> endpoint instead.
      */
-    public function post(int $programId, \MarketoSDK\DTOs\ChangeLeadProgramStatusRequest $payload): \MarketoSDK\DTOs\ResponseOf\ChangeLeadProgramStatusOutputData
+    public function post(int $programId, \MarketoSDK\DTOs\ChangeLeadProgramStatusRequest $body): \MarketoSDK\DTOs\ResponseOf\ChangeLeadProgramStatusOutputData
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ChangeLeadProgramStatusOutputData $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['programId' => $programId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['programId' => $programId], body: $body);
         return $result;
     }
 }

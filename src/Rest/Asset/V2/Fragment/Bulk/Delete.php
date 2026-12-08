@@ -12,8 +12,8 @@ final class Delete extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Deletes multiple fragments by their IDs in a single request. Maximum 20 assets per request. Required Permissions: Read-Write Assets, Access Design Studio, Delete Snippet.
      */
-    public static function post(\MarketoSDK\PostParams\Rest\Asset\V2\Fragment\Bulk\Delete $params): \MarketoSDK\DTOs\Delete\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function post(\MarketoSDK\DTOs\Bulk\Delete\Request $body, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Fragment\Bulk\Delete\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Fragment\Bulk\Delete\Post $headers = null): \MarketoSDK\DTOs\Delete\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Fragment\Bulk\Delete::class)->post($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Fragment\Bulk\Delete::class)->post($body, $query, $headers);
     }
 }

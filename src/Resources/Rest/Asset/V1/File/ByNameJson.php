@@ -17,10 +17,13 @@ final class ByNameJson extends \MarketoSDK\Client
      *
      * Returns files records for the given name. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V1\File\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\File\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\File\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\File\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\File\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

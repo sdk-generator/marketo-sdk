@@ -25,7 +25,7 @@ final class IdJson extends \MarketoSDK\Client
     public function get(int $id): \MarketoSDK\DTOs\ResponseOf\LandingPageRedirectRules
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPageRedirectRules $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id]);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class IdJson extends \MarketoSDK\Client
      *
      * Update an existing landing page redirect rule. Required Permissions: Read Write Redirect Rules
      */
-    public function post(int $id, \MarketoSDK\DTOs\Update\LandingPageRedirectRule\Request $payload): \MarketoSDK\DTOs\ResponseOf\LandingPageRedirectRules
+    public function post(int $id, \MarketoSDK\DTOs\Update\LandingPageRedirectRule\Request $body): \MarketoSDK\DTOs\ResponseOf\LandingPageRedirectRules
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPageRedirectRules $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

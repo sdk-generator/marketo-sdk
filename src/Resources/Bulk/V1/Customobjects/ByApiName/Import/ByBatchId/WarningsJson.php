@@ -25,7 +25,7 @@ final class WarningsJson extends \MarketoSDK\Client
     public function get(\MarketoSDK\PathParams\Bulk\V1\Customobjects\ByApiName\Import\ByBatchId\WarningsJson $identifier): \MarketoSDK\DTOs\ObservableOfInputStreamContent
     {
         /** @var \MarketoSDK\DTOs\ObservableOfInputStreamContent $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier);
         return $result;
     }
 }

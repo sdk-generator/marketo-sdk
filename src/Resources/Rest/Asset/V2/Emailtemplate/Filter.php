@@ -32,9 +32,6 @@ final class Filter extends \MarketoSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'querySerialization' => [
-            'status' => 'multi',
-        ],
     ];
 
     /**
@@ -42,10 +39,16 @@ final class Filter extends \MarketoSDK\Client
      *
      * Filters and lists email templates by the given criteria. Required Permissions: Read-Only Assets, Access Design Studio, Access Email Template.
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V2\Emailtemplate\Filter $params): \MarketoSDK\DTOs\Email\TemplateFilter\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V2\Emailtemplate\Filter\Get $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Emailtemplate\Filter\Get $headers = null): \MarketoSDK\DTOs\Email\TemplateFilter\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\Email\TemplateFilter\Response|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query, headers: $headers);
         return $result;
     }
 }

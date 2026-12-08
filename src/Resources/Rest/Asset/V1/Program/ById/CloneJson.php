@@ -28,10 +28,10 @@ final class CloneJson extends \MarketoSDK\Client
      *
      * Clones the target program. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\CloneProgramRequest $payload): \MarketoSDK\DTOs\ResponseOf\Program\Response
+    public function post(int $id, \MarketoSDK\DTOs\CloneProgramRequest $body): \MarketoSDK\DTOs\ResponseOf\Program\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Program\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

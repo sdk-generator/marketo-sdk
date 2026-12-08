@@ -12,9 +12,9 @@ final class SmartCampaignsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves all smart campaigns. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(?\MarketoSDK\GetParams\Rest\Asset\V1\SmartCampaignsJson $params = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaign\Response
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\SmartCampaignsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaign\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaignsJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaignsJson::class)->get($query);
     }
 
     /** POST /rest/asset/v1/smartCampaigns.json [operationId: createSmartCampaignUsingPOST] */
@@ -23,8 +23,8 @@ final class SmartCampaignsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Creates a new smart campaign. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\DTOs\Create\SmartCampaign\Request $payload): \MarketoSDK\DTOs\ResponseOf\SmartCampaign\Response
+    public static function post(\MarketoSDK\DTOs\Create\SmartCampaign\Request $body): \MarketoSDK\DTOs\ResponseOf\SmartCampaign\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaignsJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaignsJson::class)->post($body);
     }
 }

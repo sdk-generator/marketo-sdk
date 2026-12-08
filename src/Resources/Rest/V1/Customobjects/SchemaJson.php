@@ -10,9 +10,6 @@ final class SchemaJson extends \MarketoSDK\Client
         'method' => 'GET',
         'path' => '/rest/v1/customobjects/schema.json',
         'responseType' => '\\MarketoSDK\\DTOs\\ResponseOf\\ObjectMetaData',
-        'querySerialization' => [
-            'names' => 'multi',
-        ],
     ];
 
     /**
@@ -20,10 +17,10 @@ final class SchemaJson extends \MarketoSDK\Client
      *
      * Returns a list of Custom Object Types available in the target instance, along with id, deduplication, relationship, and field information for each type. Required Permissions: Read-Only Custom Object Type, Read-Write Custom Object Type
      */
-    public function get(?\MarketoSDK\GetParams\Rest\V1\Customobjects\SchemaJson $params = null): \MarketoSDK\DTOs\ResponseOf\ObjectMetaData
+    public function get(?\MarketoSDK\Params\Query\Rest\V1\Customobjects\SchemaJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\ObjectMetaData
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ObjectMetaData $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -44,10 +41,10 @@ final class SchemaJson extends \MarketoSDK\Client
      *
      * Inserts, updates, or upserts custom object type record to the target instance. Required Permissions: Read-Write Custom Object Type
      */
-    public function post(\MarketoSDK\DTOs\Sync\CustomObjectType\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
+    public function post(\MarketoSDK\DTOs\Sync\CustomObjectType\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomObjectType $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

@@ -23,11 +23,8 @@ final class ContentIdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates the content of the target dynamic content section. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\DynamicContent\ContentIdJson $identifier, ?\MarketoSDK\DTOs\Update\LandingPageDynamicContent\Request $payload = null): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\DynamicContent\ContentIdJson $identifier, \MarketoSDK\DTOs\Update\LandingPageDynamicContent\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
-        if (func_num_args() <= 1) {
-            return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\DynamicContent\ContentIdJson::class)->post($identifier);
-        }
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\DynamicContent\ContentIdJson::class)->post($identifier, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\DynamicContent\ContentIdJson::class)->post($identifier, $body);
     }
 }

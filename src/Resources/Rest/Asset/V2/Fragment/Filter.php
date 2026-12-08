@@ -32,9 +32,6 @@ final class Filter extends \MarketoSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'querySerialization' => [
-            'status' => 'multi',
-        ],
     ];
 
     /**
@@ -42,10 +39,16 @@ final class Filter extends \MarketoSDK\Client
      *
      * Filters and lists fragments by the given criteria. Required Permissions: Read-Only Assets, Access Design Studio, Access Snippet.
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V2\Fragment\Filter $params): \MarketoSDK\DTOs\Fragment\Filter\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V2\Fragment\Filter\Get $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Fragment\Filter\Get $headers = null): \MarketoSDK\DTOs\Fragment\Filter\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\Fragment\Filter\Response|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query, headers: $headers);
         return $result;
     }
 }

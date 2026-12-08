@@ -12,8 +12,8 @@ final class ByNameJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a Static List record by its name. Required Permissions: Read-Asset or Read-Write Asset
      */
-    public static function get(\MarketoSDK\GetParams\Rest\Asset\V1\StaticList\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\StaticList\Response
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\StaticList\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\StaticList\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\StaticList\ByNameJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\StaticList\ByNameJson::class)->get($query);
     }
 }

@@ -23,10 +23,10 @@ final class DeleteJson extends \MarketoSDK\Client
      *
      * Deletes a list of namedaccount records from the target instance. Input records should have only one member, based on the value of 'dedupeBy'. Required Permissions: Read-Write Named Account
      */
-    public function post(\MarketoSDK\DTOs\Delete\NamedAccount\Request $payload): \MarketoSDK\DTOs\ResponseOf\NamedAccount
+    public function post(\MarketoSDK\DTOs\Delete\NamedAccount\Request $body): \MarketoSDK\DTOs\ResponseOf\NamedAccount
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\NamedAccount $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

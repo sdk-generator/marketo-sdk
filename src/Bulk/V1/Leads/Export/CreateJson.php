@@ -12,11 +12,8 @@ final class CreateJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Create export job for search criteria defined via "filter" parameter. Request returns the "exportId" which is passed as a parameter in subsequent calls to Bulk Export Leads endpoints. Use Enqueue Export Lead Job endpoint to queue the export job for processing. Use Get Export Lead Job Status endpoint to retrieve status of export job. Required Permissions: Read-Only Lead
      */
-    public static function post(?\MarketoSDK\DTOs\Export\Lead\Request $payload = null): \MarketoSDK\DTOs\ResponseOf\Export\Response
+    public static function post(\MarketoSDK\DTOs\Export\Lead\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\Export\Response
     {
-        if (func_num_args() <= 0) {
-            return self::client()->resource(\MarketoSDK\Resources\Bulk\V1\Leads\Export\CreateJson::class)->post();
-        }
-        return self::client()->resource(\MarketoSDK\Resources\Bulk\V1\Leads\Export\CreateJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Bulk\V1\Leads\Export\CreateJson::class)->post($body);
     }
 }

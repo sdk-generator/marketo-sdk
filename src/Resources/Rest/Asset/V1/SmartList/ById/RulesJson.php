@@ -18,10 +18,10 @@ final class RulesJson extends \MarketoSDK\Client
      *
      * Adds a rule to a smart list. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\Requests\Rest\Asset\V1\SmartList\ById\RulesJson\Post $payload): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
+    public function post(int $id, \MarketoSDK\Bodies\Form\Rest\Asset\V1\SmartList\ById\RulesJson\Post $body): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id], body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

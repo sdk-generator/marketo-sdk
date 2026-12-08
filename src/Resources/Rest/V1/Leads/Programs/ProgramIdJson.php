@@ -15,9 +15,6 @@ final class ProgramIdJson extends \MarketoSDK\Client
                 'format' => 'int32',
             ],
         ],
-        'querySerialization' => [
-            'fields' => 'multi',
-        ],
     ];
 
     /**
@@ -25,10 +22,10 @@ final class ProgramIdJson extends \MarketoSDK\Client
      *
      * Retrieves a list of leads which are members of the designated program. Required Permissions: Read-Only Lead, Read-Write Lead
      */
-    public function get(int $programId, ?\MarketoSDK\GetParams\Rest\V1\Leads\Programs\ProgramIdJson $params = null): \MarketoSDK\DTOs\ResponseOf\Lead
+    public function get(int $programId, ?\MarketoSDK\Params\Query\Rest\V1\Leads\Programs\ProgramIdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Lead
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Lead $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['programId' => $programId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['programId' => $programId], query: $query);
         return $result;
     }
 }

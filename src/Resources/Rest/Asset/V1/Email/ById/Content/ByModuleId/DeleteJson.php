@@ -25,7 +25,7 @@ final class DeleteJson extends \MarketoSDK\Client
     public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\DeleteJson $identifier): \MarketoSDK\DTOs\ResponseOf\EmailModule\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailModule\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier);
         return $result;
     }
 }

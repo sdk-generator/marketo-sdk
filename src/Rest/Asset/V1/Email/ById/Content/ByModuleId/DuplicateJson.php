@@ -12,8 +12,8 @@ final class DuplicateJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Creates a copy of the designated module in an email. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\DuplicateJson $identifier, \MarketoSDK\PostParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\DuplicateJson $params): \MarketoSDK\DTOs\ResponseOf\EmailModule\Response
+    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\DuplicateJson $identifier, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Email\ById\Content\ByModuleId\DuplicateJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\EmailModule\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ById\Content\ByModuleId\DuplicateJson::class)->post($identifier, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ById\Content\ByModuleId\DuplicateJson::class)->post($identifier, $query);
     }
 }

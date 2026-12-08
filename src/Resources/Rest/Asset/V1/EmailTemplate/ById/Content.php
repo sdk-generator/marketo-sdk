@@ -22,10 +22,10 @@ final class Content extends \MarketoSDK\Client
      *
      * Returns the content for a given email template. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\EmailTemplate\ById\Content $params = null): \MarketoSDK\DTOs\ResponseOf\EmailTemplateContent\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\EmailTemplate\ById\Content\Get $query = null): \MarketoSDK\DTOs\ResponseOf\EmailTemplateContent\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailTemplateContent\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 }

@@ -12,8 +12,8 @@ final class ByNameJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns a folder record for the given name. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(\MarketoSDK\GetParams\Rest\Asset\V1\Folder\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\Folder\Response
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\Folder\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Folder\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Folder\ByNameJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Folder\ByNameJson::class)->get($query);
     }
 }

@@ -12,8 +12,8 @@ final class SmartCampaignMembershipJson extends \MarketoSDK\MarketoEngageRESTAPI
      *
      * Query smart campaign membership for one lead. Required Permissions: Read-Only Asset
      */
-    public static function get(int $leadId, ?\MarketoSDK\GetParams\Rest\V1\Leads\ByLeadId\SmartCampaignMembershipJson $params = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaigns
+    public static function get(int $leadId, ?\MarketoSDK\Params\Query\Rest\V1\Leads\ByLeadId\SmartCampaignMembershipJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaigns
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\ByLeadId\SmartCampaignMembershipJson::class)->get($leadId, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\ByLeadId\SmartCampaignMembershipJson::class)->get($leadId, $query);
     }
 }

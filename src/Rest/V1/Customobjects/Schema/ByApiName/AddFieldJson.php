@@ -12,8 +12,8 @@ final class AddFieldJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Adds fields to custom object type. Required Permissions: Read-Write Custom Object Type
      */
-    public static function post(string $apiName, \MarketoSDK\DTOs\Add\CustomObjectTypeFields\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
+    public static function post(string $apiName, \MarketoSDK\DTOs\Add\CustomObjectTypeFields\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Customobjects\Schema\ByApiName\AddFieldJson::class)->post($apiName, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Customobjects\Schema\ByApiName\AddFieldJson::class)->post($apiName, $body);
     }
 }

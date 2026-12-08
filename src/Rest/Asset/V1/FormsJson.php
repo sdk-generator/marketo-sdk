@@ -12,9 +12,9 @@ final class FormsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a list of accessible form records from the target instance. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(?\MarketoSDK\GetParams\Rest\Asset\V1\FormsJson $params = null): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\FormsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\FormsJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\FormsJson::class)->get($query);
     }
 
     /** POST /rest/asset/v1/forms.json [operationId: createLpFormsUsingPOST] */
@@ -23,8 +23,8 @@ final class FormsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Creates a new form. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\DTOs\Create\LpForm\Request $payload): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
+    public static function post(\MarketoSDK\DTOs\Create\LpForm\Request $body): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\FormsJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\FormsJson::class)->post($body);
     }
 }

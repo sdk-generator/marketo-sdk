@@ -55,10 +55,10 @@ final class UpdateJson extends \MarketoSDK\Client
      *
      * Update one or more user attributes.  Required Permissions: Access User Management Api and Access Users
      */
-    public function post(string $userid, \MarketoSDK\DTOs\Update\UserAttributes\Request $payload): ?\MarketoSDK\DTOs\ResponseOf\User
+    public function post(string $userid, \MarketoSDK\DTOs\Update\UserAttributes\Request $body): ?\MarketoSDK\DTOs\ResponseOf\User
     {
         /** @var ?\MarketoSDK\DTOs\ResponseOf\User $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['userid' => $userid]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['userid' => $userid], body: $body);
         return $result;
     }
 }

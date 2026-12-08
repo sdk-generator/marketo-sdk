@@ -12,8 +12,8 @@ final class CampaignsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns a list of campaign records. Required Permissions: Read-Only Campaigns, Read-Write Campaigns<br><br><b>Note: This endpoint has been superseded.</b>  Use <a href="https://developer.adobe.com/marketo-apis/api/asset/#operation/getAllSmartCampaignsGET">Get Smart Campaigns</a> endpoint instead.
      */
-    public static function get(?\MarketoSDK\GetParams\Rest\V1\CampaignsJson $params = null): \MarketoSDK\DTOs\ResponseOf\Campaign
+    public static function get(?\MarketoSDK\Params\Query\Rest\V1\CampaignsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Campaign
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\CampaignsJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\CampaignsJson::class)->get($query);
     }
 }

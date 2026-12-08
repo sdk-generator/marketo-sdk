@@ -12,8 +12,8 @@ final class AddJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Adds a new module to an email, with the given id. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\AddJson $identifier, \MarketoSDK\PostParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\AddJson $params): \MarketoSDK\DTOs\ResponseOf\EmailModule\Response
+    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId\AddJson $identifier, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Email\ById\Content\ByModuleId\AddJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\EmailModule\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ById\Content\ByModuleId\AddJson::class)->post($identifier, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ById\Content\ByModuleId\AddJson::class)->post($identifier, $query);
     }
 }

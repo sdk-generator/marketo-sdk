@@ -12,8 +12,8 @@ final class CustomobjectsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns a list of Custom Object types available in the target instance, along with id and deduplication information for each type. Required Permissions: Read-Only Custom Object, Read-Write Custom Object
      */
-    public static function get(?\MarketoSDK\GetParams\Rest\V1\CustomobjectsJson $params = null): \MarketoSDK\DTOs\ResponseOf\ObjectMetaData
+    public static function get(?\MarketoSDK\Params\Query\Rest\V1\CustomobjectsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\ObjectMetaData
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\CustomobjectsJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\CustomobjectsJson::class)->get($query);
     }
 }

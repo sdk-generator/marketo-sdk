@@ -20,7 +20,7 @@ final class DeleteJson extends \MarketoSDK\Client
     public function post(int $id): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id]);
         return $result;
     }
 }

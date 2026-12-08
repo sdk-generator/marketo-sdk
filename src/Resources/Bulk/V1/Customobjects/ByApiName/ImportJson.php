@@ -24,10 +24,13 @@ final class ImportJson extends \MarketoSDK\Client
      *
      * Imports a file containing data records into the target instance. Required Permissions: Read-Write Custom Object
      */
-    public function post(string $apiName, \MarketoSDK\PostParams\Bulk\V1\Customobjects\ByApiName\ImportJson $params): \MarketoSDK\DTOs\ResponseOf\ImportCustomObject\Response
+    public function post(string $apiName, \MarketoSDK\DTOs\Bulk\V1\Customobjects\ByApiName\ImportJson\Post $body, ?\MarketoSDK\Params\Query\Bulk\V1\Customobjects\ByApiName\ImportJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\ImportCustomObject\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\ImportCustomObject\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['apiName' => $apiName], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['apiName' => $apiName], body: $body, query: $query);
         return $result;
     }
 }

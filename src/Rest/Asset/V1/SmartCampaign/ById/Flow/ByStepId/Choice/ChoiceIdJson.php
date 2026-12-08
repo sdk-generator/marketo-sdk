@@ -12,8 +12,8 @@ final class ChoiceIdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates a flow step choice's condition and attribute values. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson $identifier, ?\MarketoSDK\Requests\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson\Post $payload = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
+    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson $identifier, \MarketoSDK\Bodies\Form\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson\Post|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\SmartCampaignResponseWithFlow
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson::class)->post($identifier, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson::class)->post($identifier, $body);
     }
 }

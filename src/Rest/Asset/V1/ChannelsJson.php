@@ -12,8 +12,8 @@ final class ChannelsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves all channels. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(?\MarketoSDK\GetParams\Rest\Asset\V1\ChannelsJson $params = null): \MarketoSDK\DTOs\ResponseOf\Channel\Response
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\ChannelsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Channel\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\ChannelsJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\ChannelsJson::class)->get($query);
     }
 }

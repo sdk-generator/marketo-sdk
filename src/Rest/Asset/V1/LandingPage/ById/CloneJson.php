@@ -12,8 +12,8 @@ final class CloneJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Clones the target landing page. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\CloneLandingPageRequest $payload): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
+    public static function post(int $id, \MarketoSDK\DTOs\CloneLandingPageRequest $body): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\CloneJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\CloneJson::class)->post($id, $body);
     }
 }

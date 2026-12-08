@@ -12,8 +12,8 @@ final class AutoSuggestJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns suggested values for configuring a smart list rule. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, \MarketoSDK\GetParams\Rest\Asset\V1\SmartList\ById\AutoSuggestJson $params): \MarketoSDK\DTOs\ResponseOf\AutoSuggestValue
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\SmartList\ById\AutoSuggestJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\AutoSuggestValue
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartList\ById\AutoSuggestJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartList\ById\AutoSuggestJson::class)->get($id, $query);
     }
 }

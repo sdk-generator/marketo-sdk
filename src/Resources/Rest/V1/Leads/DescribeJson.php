@@ -20,7 +20,7 @@ final class DescribeJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\DTOs\ResponseOf\LeadAttribute
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LeadAttribute $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

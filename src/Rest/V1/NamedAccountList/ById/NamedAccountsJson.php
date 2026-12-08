@@ -12,9 +12,9 @@ final class NamedAccountsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves the named accounts which are members of the given list. Required Permissions: Read-Only Named Account, Read-Write Named Account
      */
-    public static function get(string $id, ?\MarketoSDK\GetParams\Rest\V1\NamedAccountList\ById\NamedAccountsJson $params = null): \MarketoSDK\DTOs\ResponseOf\NamedAccount
+    public static function get(string $id, ?\MarketoSDK\Params\Query\Rest\V1\NamedAccountList\ById\NamedAccountsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\NamedAccount
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\NamedAccountList\ById\NamedAccountsJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\NamedAccountList\ById\NamedAccountsJson::class)->get($id, $query);
     }
 
     /** POST /rest/v1/namedAccountList/{id}/namedAccounts.json [operationId: addNamedAccountListMembersUsingPOST] */
@@ -23,8 +23,8 @@ final class NamedAccountsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Adds named account records to a named account list. Required Permissions: Read-Write Named Account
      */
-    public static function post(string $id, \MarketoSDK\DTOs\Add\NamedAccountListMember\Request $payload): \MarketoSDK\DTOs\ResponseOf\NamedAccount
+    public static function post(string $id, \MarketoSDK\DTOs\Add\NamedAccountListMember\Request $body): \MarketoSDK\DTOs\ResponseOf\NamedAccount
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\NamedAccountList\ById\NamedAccountsJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\NamedAccountList\ById\NamedAccountsJson::class)->post($id, $body);
     }
 }

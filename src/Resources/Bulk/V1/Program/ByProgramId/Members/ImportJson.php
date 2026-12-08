@@ -24,10 +24,13 @@ final class ImportJson extends \MarketoSDK\Client
      *
      * Imports a file containing data records into the target instance. Required Permissions: Read-Write Lead
      */
-    public function post(string $programId, \MarketoSDK\PostParams\Bulk\V1\Program\ByProgramId\Members\ImportJson $params): \MarketoSDK\DTOs\ResponseOf\ImportProgramMember\Response
+    public function post(string $programId, \MarketoSDK\DTOs\Bulk\V1\Program\ByProgramId\Members\ImportJson\Post $body, ?\MarketoSDK\Params\Query\Bulk\V1\Program\ByProgramId\Members\ImportJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\ImportProgramMember\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\ImportProgramMember\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['programId' => $programId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['programId' => $programId], body: $body, query: $query);
         return $result;
     }
 }

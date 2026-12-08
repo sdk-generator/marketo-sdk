@@ -22,10 +22,13 @@ final class IdJson extends \MarketoSDK\Client
      *
      * Returns the folder record with the given id. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, \MarketoSDK\GetParams\Rest\Asset\V1\Folder\IdJson $params): \MarketoSDK\DTOs\ResponseOf\Folder\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Folder\IdJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Folder\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\Folder\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -51,10 +54,10 @@ final class IdJson extends \MarketoSDK\Client
      *
      * Updates the metadata for a given folder. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Update\Folder\Request $payload): \MarketoSDK\DTOs\ResponseOf\Folder\Response
+    public function post(int $id, \MarketoSDK\DTOs\Update\Folder\Request $body): \MarketoSDK\DTOs\ResponseOf\Folder\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Folder\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

@@ -12,8 +12,8 @@ final class Content extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns the content for a given email template. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\EmailTemplate\ById\Content $params = null): \MarketoSDK\DTOs\ResponseOf\EmailTemplateContent\Response
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\EmailTemplate\ById\Content\Get $query = null): \MarketoSDK\DTOs\ResponseOf\EmailTemplateContent\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\EmailTemplate\ById\Content::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\EmailTemplate\ById\Content::class)->get($id, $query);
     }
 }

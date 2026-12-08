@@ -12,9 +12,9 @@ final class CompaniesJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves company records from the destination instance based on the submitted filter. Required Permissions: Read-Only Company, Read-Write Company
      */
-    public static function get(\MarketoSDK\GetParams\Rest\V1\CompaniesJson $params): \MarketoSDK\DTOs\ResponseOf\Company
+    public static function get(?\MarketoSDK\Params\Query\Rest\V1\CompaniesJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Company
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\CompaniesJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\CompaniesJson::class)->get($query);
     }
 
     /** POST /rest/v1/companies.json [operationId: syncCompaniesUsingPOST] */
@@ -23,8 +23,8 @@ final class CompaniesJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Allows inserting, updating, or upserting of company records into Marketo. Required Permissions: Read-Write Company
      */
-    public static function post(\MarketoSDK\DTOs\Sync\Company\Request $payload): \MarketoSDK\DTOs\ResponseOf\Company
+    public static function post(\MarketoSDK\DTOs\Sync\Company\Request $body): \MarketoSDK\DTOs\ResponseOf\Company
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\CompaniesJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\CompaniesJson::class)->post($body);
     }
 }

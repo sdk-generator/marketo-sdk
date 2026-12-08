@@ -18,10 +18,10 @@ final class RemoveConstraintJson extends \MarketoSDK\Client
      *
      * Removes a constraint from a rule without deleting the entire rule. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartList\ById\Rule\ByRuleId\RemoveConstraintJson $identifier, \MarketoSDK\Requests\Rest\Asset\V1\SmartList\ById\Rule\ByRuleId\RemoveConstraintJson\Post $payload): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartList\ById\Rule\ByRuleId\RemoveConstraintJson $identifier, \MarketoSDK\Bodies\Form\Rest\Asset\V1\SmartList\ById\Rule\ByRuleId\RemoveConstraintJson\Post $body): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier, body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 }

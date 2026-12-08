@@ -23,8 +23,8 @@ final class IdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates the metadata of a static list asset. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\Update\StaticList\Request $payload): \MarketoSDK\DTOs\ResponseOf\StaticList\Response
+    public static function post(int $id, \MarketoSDK\DTOs\Update\StaticList\Request $body): \MarketoSDK\DTOs\ResponseOf\StaticList\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\StaticList\IdJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\StaticList\IdJson::class)->post($id, $body);
     }
 }

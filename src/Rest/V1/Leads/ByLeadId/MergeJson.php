@@ -12,8 +12,8 @@ final class MergeJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Merges two or more known lead records into a single lead record. Required Permissions: Read-Write Lead
      */
-    public static function post(int $leadId, ?\MarketoSDK\PostParams\Rest\V1\Leads\ByLeadId\MergeJson $params = null): \MarketoSDK\DTOs\ResponseWithoutResult
+    public static function post(int $leadId, ?\MarketoSDK\Params\Query\Rest\V1\Leads\ByLeadId\MergeJson\Post $query = null): \MarketoSDK\DTOs\ResponseWithoutResult
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\ByLeadId\MergeJson::class)->post($leadId, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\ByLeadId\MergeJson::class)->post($leadId, $query);
     }
 }

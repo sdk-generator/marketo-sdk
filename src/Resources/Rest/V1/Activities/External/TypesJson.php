@@ -20,7 +20,7 @@ final class TypesJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomActivityType $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

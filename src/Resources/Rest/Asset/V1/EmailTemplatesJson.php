@@ -19,10 +19,10 @@ final class EmailTemplatesJson extends \MarketoSDK\Client
      *
      * Note: Email templates created with the new email designer may appear in this API's response, but some of the fields may be null or incomplete. For complete and reliable details of these assets, use the Email Templates (New) APIs; refer to the <a href="https://developer.adobe.com/marketo-apis/api/asset#operation/filterContentUsingGET_emailtemplate">List Email Templates</a> endpoint.
      */
-    public function get(?\MarketoSDK\GetParams\Rest\Asset\V1\EmailTemplatesJson $params = null): \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\EmailTemplatesJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -43,10 +43,10 @@ final class EmailTemplatesJson extends \MarketoSDK\Client
      *
      * Creates a new email template. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\DTOs\Create\EmailTemplate\Request $payload): \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response
+    public function post(\MarketoSDK\DTOs\Create\EmailTemplate\Request $body): \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

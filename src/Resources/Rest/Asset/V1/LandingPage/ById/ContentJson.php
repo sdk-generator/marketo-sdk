@@ -22,10 +22,10 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Retrieves the list of content sections in the target landing page. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\LandingPage\ById\ContentJson $params = null): \MarketoSDK\DTOs\ResponseOf\LandingPageContent\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPage\ById\ContentJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LandingPageContent\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPageContent\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class ContentJson extends \MarketoSDK\Client
      *
      * Adds a content section to the target landing page. Parameters must be sent as application/x-www-form-urlencoded (not JSON). Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Create\LandingPageContent\Request $payload): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(int $id, \MarketoSDK\DTOs\Create\LandingPageContent\Request $body): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

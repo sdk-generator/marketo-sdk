@@ -20,7 +20,7 @@ final class ApproveJson extends \MarketoSDK\Client
     public function post(string $apiName): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomObjectType $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['apiName' => $apiName]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['apiName' => $apiName]);
         return $result;
     }
 }

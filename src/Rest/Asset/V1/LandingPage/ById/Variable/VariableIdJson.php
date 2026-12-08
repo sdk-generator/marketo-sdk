@@ -12,8 +12,8 @@ final class VariableIdJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates the value of the given variable. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\Variable\VariableIdJson $identifier, \MarketoSDK\PostParams\Rest\Asset\V1\LandingPage\ById\Variable\VariableIdJson $params): \MarketoSDK\DTOs\ResponseOf\LandingPageVariable\Response
+    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\Variable\VariableIdJson $identifier, ?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPage\ById\Variable\VariableIdJson\Post $query = null): \MarketoSDK\DTOs\ResponseOf\LandingPageVariable\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\Variable\VariableIdJson::class)->post($identifier, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\Variable\VariableIdJson::class)->post($identifier, $query);
     }
 }

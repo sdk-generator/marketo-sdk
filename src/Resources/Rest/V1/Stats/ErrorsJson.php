@@ -20,7 +20,7 @@ final class ErrorsJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\DTOs\ResponseOf\ErrorsData
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ErrorsData $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

@@ -28,10 +28,10 @@ final class FieldIdJson extends \MarketoSDK\Client
      *
      * Updates the configuration for that target field. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Form\ById\Field\FieldIdJson $identifier, \MarketoSDK\DTOs\Update\FormField\Request $payload): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\Form\ById\Field\FieldIdJson $identifier, \MarketoSDK\DTOs\Update\FormField\Request $body): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LpFormField\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 }

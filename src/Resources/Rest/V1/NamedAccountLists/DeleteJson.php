@@ -23,10 +23,10 @@ final class DeleteJson extends \MarketoSDK\Client
      *
      * Delete named account lists by dedupe fields, or by id field. Required Permissions: Read-Write Named Account List
      */
-    public function post(\MarketoSDK\DTOs\Delete\NamedAccountList\Request $payload): \MarketoSDK\DTOs\ResponseOf\NamedAccountList
+    public function post(\MarketoSDK\DTOs\Delete\NamedAccountList\Request $body): \MarketoSDK\DTOs\ResponseOf\NamedAccountList
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\NamedAccountList $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

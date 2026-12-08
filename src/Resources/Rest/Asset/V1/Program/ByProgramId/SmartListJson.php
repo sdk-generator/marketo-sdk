@@ -17,10 +17,10 @@ final class SmartListJson extends \MarketoSDK\Client
      *
      * Retrieves a Smart List record by its Email Program id. Required Permissions: Read-Asset or Read-Write Asset
      */
-    public function get(int $programId, ?\MarketoSDK\GetParams\Rest\Asset\V1\Program\ByProgramId\SmartListJson $params = null): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
+    public function get(int $programId, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Program\ByProgramId\SmartListJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['programId' => $programId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['programId' => $programId], query: $query);
         return $result;
     }
 }

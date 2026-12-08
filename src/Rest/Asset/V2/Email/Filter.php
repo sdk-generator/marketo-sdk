@@ -14,8 +14,8 @@ final class Filter extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Note: The totalItems value in the response includes A/B test variants in its count; however, the A/B test variant emails themselves are not returned in the result.
      */
-    public static function get(\MarketoSDK\GetParams\Rest\Asset\V2\Email\Filter $params): \MarketoSDK\DTOs\Email\Filter\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V2\Email\Filter\Get $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Email\Filter\Get $headers = null): \MarketoSDK\DTOs\Email\Filter\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Email\Filter::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Email\Filter::class)->get($query, $headers);
     }
 }

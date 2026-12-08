@@ -23,8 +23,8 @@ final class FieldApiNameJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Update metadata for a program member field in the target instance. See update rules <a href="https://developers.marketo.com/rest-api/lead-database/leads/#update_field">here</a>. Required Permissions: Read-Write Schema Standard Field, Read-Write Schema Custom Field
      */
-    public static function post(string $fieldApiName, \MarketoSDK\DTOs\Update\LeadField\Request $payload): \MarketoSDK\DTOs\ResponseOf\UpdateLeadField
+    public static function post(string $fieldApiName, \MarketoSDK\DTOs\Update\LeadField\Request $body): \MarketoSDK\DTOs\ResponseOf\UpdateLeadField
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Programs\Members\Schema\Fields\FieldApiNameJson::class)->post($fieldApiName, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Programs\Members\Schema\Fields\FieldApiNameJson::class)->post($fieldApiName, $body);
     }
 }

@@ -20,7 +20,7 @@ final class PartitionsJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\DTOs\ResponseOf\LeadPartition
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LeadPartition $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 
@@ -41,10 +41,10 @@ final class PartitionsJson extends \MarketoSDK\Client
      *
      * Updates the lead partition for a list of leads. Required Permissions: Read-Write Lead
      */
-    public function post(\MarketoSDK\DTOs\Update\LeadPartition\Request $payload): \MarketoSDK\DTOs\ResponseOf\Lead
+    public function post(\MarketoSDK\DTOs\Update\LeadPartition\Request $body): \MarketoSDK\DTOs\ResponseOf\Lead
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Lead $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

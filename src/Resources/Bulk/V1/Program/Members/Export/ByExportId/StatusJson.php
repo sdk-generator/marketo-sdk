@@ -20,7 +20,7 @@ final class StatusJson extends \MarketoSDK\Client
     public function get(string $exportId): \MarketoSDK\DTOs\ResponseOf\Export\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Export\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['exportId' => $exportId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['exportId' => $exportId]);
         return $result;
     }
 }

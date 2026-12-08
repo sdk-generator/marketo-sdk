@@ -17,10 +17,10 @@ final class FieldsJson extends \MarketoSDK\Client
      *
      * Retrieves metadata for all lead fields in the target instance. Required Permissions: Read-Write Schema Standard Field, Read-Write Schema Custom Field
      */
-    public function get(?\MarketoSDK\GetParams\Rest\V1\Leads\Schema\FieldsJson $params = null): \MarketoSDK\DTOs\ResponseOf\LeadField
+    public function get(?\MarketoSDK\Params\Query\Rest\V1\Leads\Schema\FieldsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LeadField
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LeadField $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -41,10 +41,10 @@ final class FieldsJson extends \MarketoSDK\Client
      *
      * Create lead fields in the target instance. Required Permissions: Read-Write Schema Custom Field
      */
-    public function post(\MarketoSDK\DTOs\Create\LeadField\Request $payload): \MarketoSDK\DTOs\ResponseOf\CreateLeadField
+    public function post(\MarketoSDK\DTOs\Create\LeadField\Request $body): \MarketoSDK\DTOs\ResponseOf\CreateLeadField
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CreateLeadField $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

@@ -22,10 +22,10 @@ final class FullContentJson extends \MarketoSDK\Client
      *
      * Returns the serialized HTML version of the email. Required Permissions: Read-Only Assets, Read-Write Assets. If leadId is passed in the request: Read-Only Lead, Read-Write Lead.
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\Email\ById\FullContentJson $params = null): \MarketoSDK\DTOs\ResponseOf\GetEmailFullContent\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Email\ById\FullContentJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\GetEmailFullContent\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\GetEmailFullContent\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class FullContentJson extends \MarketoSDK\Client
      *
      * Replaces the HTML of an Email that has had its relationship broken from its template. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Update\EmailFullContent\Request $payload): \MarketoSDK\DTOs\ResponseOf\UpdateEmailFullContent\Response
+    public function post(int $id, \MarketoSDK\DTOs\Update\EmailFullContent\Request $body): \MarketoSDK\DTOs\ResponseOf\UpdateEmailFullContent\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\UpdateEmailFullContent\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

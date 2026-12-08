@@ -12,8 +12,8 @@ final class UsedByJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns a list of assets that reference the specified smart campaign. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\SmartCampaign\ById\UsedByJson $params = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaignUsedBy
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\SmartCampaign\ById\UsedByJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SmartCampaignUsedBy
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaign\ById\UsedByJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\SmartCampaign\ById\UsedByJson::class)->get($id, $query);
     }
 }

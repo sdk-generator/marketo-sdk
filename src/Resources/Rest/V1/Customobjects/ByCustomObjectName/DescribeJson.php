@@ -20,7 +20,7 @@ final class DescribeJson extends \MarketoSDK\Client
     public function get(string $customObjectName): \MarketoSDK\DTOs\ResponseOf\ObjectMetaData
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ObjectMetaData $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['customObjectName' => $customObjectName]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['customObjectName' => $customObjectName]);
         return $result;
     }
 }

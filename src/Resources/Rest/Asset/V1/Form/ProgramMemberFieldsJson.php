@@ -17,10 +17,10 @@ final class ProgramMemberFieldsJson extends \MarketoSDK\Client
      *
      * Retrieves a list of all valid Program Member fields for use in forms. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(?\MarketoSDK\GetParams\Rest\Asset\V1\Form\ProgramMemberFieldsJson $params = null): \MarketoSDK\DTOs\ResponseOf\FieldsMetaData\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\Form\ProgramMemberFieldsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\FieldsMetaData\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\FieldsMetaData\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

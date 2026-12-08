@@ -12,8 +12,8 @@ final class PushJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Upserts a lead and generates a Push Lead to Marketo activity. Required Permissions: Read-Write Lead
      */
-    public static function post(\MarketoSDK\DTOs\PushLeadToMarketoRequest $payload): \MarketoSDK\DTOs\ResponseOf\PushLeadToMarketo
+    public static function post(\MarketoSDK\DTOs\PushLeadToMarketoRequest $body): \MarketoSDK\DTOs\ResponseOf\PushLeadToMarketo
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\PushJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Leads\PushJson::class)->post($body);
     }
 }

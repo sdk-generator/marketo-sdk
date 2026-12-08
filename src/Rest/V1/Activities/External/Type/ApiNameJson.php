@@ -12,8 +12,8 @@ final class ApiNameJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates the target custom activity type. All changes are applied to the draft version of the type. Required Permissions: Read-Write Activity Metadata
      */
-    public static function post(string $apiName, \MarketoSDK\DTOs\CustomActivity\Type\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
+    public static function post(string $apiName, \MarketoSDK\DTOs\CustomActivity\Type\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Activities\External\Type\ApiNameJson::class)->post($apiName, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Activities\External\Type\ApiNameJson::class)->post($apiName, $body);
     }
 }

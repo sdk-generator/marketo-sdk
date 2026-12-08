@@ -12,8 +12,8 @@ final class ByNameJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns email records based on the given name. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(\MarketoSDK\GetParams\Rest\Asset\V1\Email\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\Email\Response
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\Email\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Email\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ByNameJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ByNameJson::class)->get($query);
     }
 }

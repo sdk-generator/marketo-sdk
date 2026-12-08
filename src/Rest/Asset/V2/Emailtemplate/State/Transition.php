@@ -12,8 +12,8 @@ final class Transition extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Performs a state transition on an email template. Required Permissions: Read-Write Assets, Access Design Studio, Approve Email Template.
      */
-    public static function post(\MarketoSDK\PostParams\Rest\Asset\V2\Emailtemplate\State\Transition $params): \MarketoSDK\DTOs\Email\TemplateNew\Response|\MarketoSDK\DTOs\ErrorResponse|null
+    public static function post(\MarketoSDK\DTOs\StateTransitionRequest $body, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Emailtemplate\State\Transition\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Emailtemplate\State\Transition\Post $headers = null): \MarketoSDK\DTOs\Email\TemplateNew\Response|\MarketoSDK\DTOs\ErrorResponse|null
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate\State\Transition::class)->post($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V2\Emailtemplate\State\Transition::class)->post($body, $query, $headers);
     }
 }

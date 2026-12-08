@@ -23,10 +23,10 @@ final class DeleteJson extends \MarketoSDK\Client
      *
      * Deletes the designated folder. Deletion will fail if the folder has content. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\Requests\Rest\Asset\V1\Folder\ById\DeleteJson\Post $payload): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(int $id, \MarketoSDK\Bodies\Form\Rest\Asset\V1\Folder\ById\DeleteJson\Post $body): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id], body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

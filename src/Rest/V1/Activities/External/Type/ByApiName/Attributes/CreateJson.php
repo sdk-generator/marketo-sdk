@@ -12,8 +12,8 @@ final class CreateJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Adds activity attributes to the target type. These are added to the draft version of the type. Required Permissions: Read-Write Activity Metadata
      */
-    public static function post(string $apiName, \MarketoSDK\DTOs\CustomActivity\TypeAttribute\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
+    public static function post(string $apiName, \MarketoSDK\DTOs\CustomActivity\TypeAttribute\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Activities\External\Type\ByApiName\Attributes\CreateJson::class)->post($apiName, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Activities\External\Type\ByApiName\Attributes\CreateJson::class)->post($apiName, $body);
     }
 }

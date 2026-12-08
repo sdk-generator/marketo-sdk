@@ -20,7 +20,7 @@ final class DependentAssetsJson extends \MarketoSDK\Client
     public function get(string $apiName): \MarketoSDK\DTOs\ResponseOf\ObjectDependentAssets
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ObjectDependentAssets $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['apiName' => $apiName]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['apiName' => $apiName]);
         return $result;
     }
 }

@@ -20,7 +20,7 @@ final class CcFieldsJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\DTOs\ResponseOf\EmailCCFields\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailCCFields\Response $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

@@ -12,8 +12,8 @@ final class LeadsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves person records which are members of the given static list. Required Permissions: Read-Only Lead, Read-Write Lead
      */
-    public static function get(int $listId, ?\MarketoSDK\GetParams\Rest\V1\ListResource\ByListId\LeadsJson $params = null): \MarketoSDK\DTOs\ResponseOf\LeadByListId
+    public static function get(int $listId, ?\MarketoSDK\Params\Query\Rest\V1\ListResource\ByListId\LeadsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LeadByListId
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\ListResource\ByListId\LeadsJson::class)->get($listId, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\ListResource\ByListId\LeadsJson::class)->get($listId, $query);
     }
 }

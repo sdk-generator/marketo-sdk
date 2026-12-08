@@ -12,8 +12,8 @@ final class TagTypesJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a list of available tag types. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(?\MarketoSDK\GetParams\Rest\Asset\V1\TagTypesJson $params = null): \MarketoSDK\DTOs\ResponseOf\TagResponseGetAll
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\TagTypesJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\TagResponseGetAll
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\TagTypesJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\TagTypesJson::class)->get($query);
     }
 }

@@ -12,8 +12,8 @@ final class SubmitButtonJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Updates the submit button configuration for the target form. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\SubmitButtonRequest $payload): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
+    public static function post(int $id, \MarketoSDK\DTOs\SubmitButtonRequest $body): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\SubmitButtonJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\SubmitButtonJson::class)->post($id, $body);
     }
 }

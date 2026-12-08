@@ -17,10 +17,13 @@ final class ByNameJson extends \MarketoSDK\Client
      *
      * Retrieves and email template record by the given name. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V1\EmailTemplate\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\EmailTemplate\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

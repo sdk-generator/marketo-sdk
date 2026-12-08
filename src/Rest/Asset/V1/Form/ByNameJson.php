@@ -12,8 +12,8 @@ final class ByNameJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a form record by its name. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(\MarketoSDK\GetParams\Rest\Asset\V1\Form\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
+    public static function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\Form\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ByNameJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ByNameJson::class)->get($query);
     }
 }

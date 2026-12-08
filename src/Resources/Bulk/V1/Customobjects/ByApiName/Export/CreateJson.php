@@ -23,10 +23,10 @@ final class CreateJson extends \MarketoSDK\Client
      *
      * Create export job for search criteria defined via "filter" parameter. Request returns the "exportId" which is passed as a parameter in subsequent calls to Bulk Export Custom Object endpoints. Use Enqueue Export Custom Object Job endpoint to queue the export job for processing. Use Get Export Custom Object Job Status endpoint to retrieve status of export job. Required Permissions: Read-Only Custom Object
      */
-    public function post(string $apiName, ?\MarketoSDK\DTOs\Export\CustomObject\Request $payload = null): \MarketoSDK\DTOs\ResponseOf\Export\Response
+    public function post(string $apiName, \MarketoSDK\DTOs\Export\CustomObject\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\Export\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Export\Response $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: ['apiName' => $apiName]) : $this->executeArguments(self::operation(self::POST), path: ['apiName' => $apiName]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['apiName' => $apiName], body: $body);
         return $result;
     }
 }

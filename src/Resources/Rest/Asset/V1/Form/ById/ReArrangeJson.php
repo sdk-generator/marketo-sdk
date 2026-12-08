@@ -28,10 +28,10 @@ final class ReArrangeJson extends \MarketoSDK\Client
      *
      * Reorders the list of fields in a form. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, ?\MarketoSDK\DTOs\ReArrangeRequest $payload = null): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(int $id, \MarketoSDK\DTOs\ReArrangeRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]) : $this->executeArguments(self::operation(self::POST), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

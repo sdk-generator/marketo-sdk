@@ -17,10 +17,13 @@ final class PagingtokenJson extends \MarketoSDK\Client
      *
      * Returns a paging token for use in retrieving activities and data value changes. Required Permissions: Read-Only Activity, Read-Write Activity
      */
-    public function get(\MarketoSDK\GetParams\Rest\V1\Activities\PagingtokenJson $params): \MarketoSDK\DTOs\ResponseOfVoid
+    public function get(?\MarketoSDK\Params\Query\Rest\V1\Activities\PagingtokenJson\Get $query = null): \MarketoSDK\DTOs\ResponseOfVoid
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOfVoid $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

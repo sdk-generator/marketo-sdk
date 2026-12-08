@@ -17,10 +17,10 @@ final class LandingPageDomainsJson extends \MarketoSDK\Client
      *
      * Retrieves a list of landing page domain and domain aliases. Required Permissions: Read Only Redirect Rules, Read Write Redirect Rules
      */
-    public function get(?\MarketoSDK\GetParams\Rest\Asset\V1\LandingPageDomainsJson $params = null): \MarketoSDK\DTOs\ResponseOf\LandingPageDomains
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPageDomainsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LandingPageDomains
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPageDomains $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

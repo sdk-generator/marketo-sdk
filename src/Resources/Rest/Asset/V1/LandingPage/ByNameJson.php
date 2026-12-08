@@ -17,10 +17,13 @@ final class ByNameJson extends \MarketoSDK\Client
      *
      * Returns the landing page record for the given name. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V1\LandingPage\ByNameJson $params): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPage\ByNameJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LandingPage\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\LandingPage\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

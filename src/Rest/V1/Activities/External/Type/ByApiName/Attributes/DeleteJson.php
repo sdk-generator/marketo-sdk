@@ -12,8 +12,8 @@ final class DeleteJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Deletes the target attributes from the custom activity type draft. The apiName of each attribute is the primary key for the update. Required Permissions: Read-Write Activity Metadata
      */
-    public static function post(string $apiName, \MarketoSDK\DTOs\CustomActivity\TypeAttribute\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
+    public static function post(string $apiName, \MarketoSDK\DTOs\CustomActivity\TypeAttribute\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomActivityType
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Activities\External\Type\ByApiName\Attributes\DeleteJson::class)->post($apiName, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Activities\External\Type\ByApiName\Attributes\DeleteJson::class)->post($apiName, $body);
     }
 }

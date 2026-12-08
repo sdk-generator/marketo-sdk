@@ -20,7 +20,7 @@ final class FieldApiNameJson extends \MarketoSDK\Client
     public function get(string $fieldApiName): \MarketoSDK\DTOs\ResponseOf\LeadField
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LeadField $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['fieldApiName' => $fieldApiName]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['fieldApiName' => $fieldApiName]);
         return $result;
     }
 
@@ -41,10 +41,10 @@ final class FieldApiNameJson extends \MarketoSDK\Client
      *
      * Update metadata for a program member field in the target instance. See update rules <a href="https://developers.marketo.com/rest-api/lead-database/leads/#update_field">here</a>. Required Permissions: Read-Write Schema Standard Field, Read-Write Schema Custom Field
      */
-    public function post(string $fieldApiName, \MarketoSDK\DTOs\Update\LeadField\Request $payload): \MarketoSDK\DTOs\ResponseOf\UpdateLeadField
+    public function post(string $fieldApiName, \MarketoSDK\DTOs\Update\LeadField\Request $body): \MarketoSDK\DTOs\ResponseOf\UpdateLeadField
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\UpdateLeadField $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['fieldApiName' => $fieldApiName]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['fieldApiName' => $fieldApiName], body: $body);
         return $result;
     }
 }

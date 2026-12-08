@@ -28,10 +28,10 @@ final class ScheduleJson extends \MarketoSDK\Client
      *
      * Remotely schedules a batch campaign to run at a given time. My tokens local to the campaign's parent program can be overridden for the run to customize content. When using the "cloneToProgramName" parameter described below, this endpoint is limited to 20 calls per day. Required Permissions: Execute Campaign
      */
-    public function post(int $campaignId, ?\MarketoSDK\DTOs\ScheduleCampaignRequest $payload = null): \MarketoSDK\DTOs\ResponseOf\Campaign
+    public function post(int $campaignId, \MarketoSDK\DTOs\ScheduleCampaignRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \MarketoSDK\DTOs\ResponseOf\Campaign
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Campaign $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: ['campaignId' => $campaignId]) : $this->executeArguments(self::operation(self::POST), path: ['campaignId' => $campaignId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['campaignId' => $campaignId], body: $body);
         return $result;
     }
 }

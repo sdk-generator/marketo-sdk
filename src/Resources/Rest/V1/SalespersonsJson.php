@@ -10,10 +10,6 @@ final class SalespersonsJson extends \MarketoSDK\Client
         'method' => 'GET',
         'path' => '/rest/v1/salespersons.json',
         'responseType' => '\\MarketoSDK\\DTOs\\ResponseOf\\SalesPerson',
-        'querySerialization' => [
-            'fields' => 'multi',
-            'filterValues' => 'csv',
-        ],
     ];
 
     /**
@@ -21,10 +17,13 @@ final class SalespersonsJson extends \MarketoSDK\Client
      *
      * Retrieves salesperson records from the destination instance based on the submitted filter. Required Permissions: Read-Only Sales Person, Read-Write Sales Person
      */
-    public function get(\MarketoSDK\GetParams\Rest\V1\SalespersonsJson $params): \MarketoSDK\DTOs\ResponseOf\SalesPerson
+    public function get(?\MarketoSDK\Params\Query\Rest\V1\SalespersonsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\SalesPerson
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\SalesPerson $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -45,10 +44,10 @@ final class SalespersonsJson extends \MarketoSDK\Client
      *
      * Allows inserts, updates, or upserts of salespersons to the target instance. Required Permissions: Read-Write Sales Person
      */
-    public function post(\MarketoSDK\DTOs\Sync\SalesPerson\Request $payload): \MarketoSDK\DTOs\ResponseOf\SalesPerson
+    public function post(\MarketoSDK\DTOs\Sync\SalesPerson\Request $body): \MarketoSDK\DTOs\ResponseOf\SalesPerson
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SalesPerson $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

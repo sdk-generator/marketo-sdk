@@ -12,8 +12,8 @@ final class SendSampleJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Sends a sample email to the given email address. Leads may be impersonated to populate data for tokens and dynamic content. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\SendSampleEmailRequest $payload): \MarketoSDK\DTOs\ResponseOf\SendSample\Response
+    public static function post(int $id, \MarketoSDK\DTOs\SendSampleEmailRequest $body): \MarketoSDK\DTOs\ResponseOf\SendSample\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ById\SendSampleJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Email\ById\SendSampleJson::class)->post($id, $body);
     }
 }

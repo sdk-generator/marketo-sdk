@@ -20,7 +20,7 @@ final class RulesJson extends \MarketoSDK\Client
     public function get(): \MarketoSDK\DTOs\ResponseOf\SmartCampaignRuleType
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartCampaignRuleType $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

@@ -18,10 +18,13 @@ final class Token extends \MarketoSDK\Client
      * Retrieve an access token from Marketo Engage. Calls to this endpoint are not counted towards API call limit.
      *
      */
-    public function get(\MarketoSDK\GetParams\Identity\Oauth\Token $params): \MarketoSDK\DTOs\ResponseOf\Identity
+    public function get(?\MarketoSDK\Params\Query\Identity\Oauth\Token\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Identity
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\Identity $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -37,10 +40,13 @@ final class Token extends \MarketoSDK\Client
      * Retrieve an access token from Marketo. Calls to this endpoint are not counted towards API call limit.
      *
      */
-    public function post(\MarketoSDK\PostParams\Identity\Oauth\Token $params): \MarketoSDK\DTOs\ResponseOf\Identity
+    public function post(?\MarketoSDK\Params\Query\Identity\Oauth\Token\Post $query = null): \MarketoSDK\DTOs\ResponseOf\Identity
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\Identity $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), query: $query);
         return $result;
     }
 }

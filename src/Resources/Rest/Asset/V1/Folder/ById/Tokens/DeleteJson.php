@@ -28,10 +28,10 @@ final class DeleteJson extends \MarketoSDK\Client
      *
      * Deletes a token with the given name from the parent folder. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Delete\Token\Request $payload): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public function post(int $id, \MarketoSDK\DTOs\Delete\Token\Request $body): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Id\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

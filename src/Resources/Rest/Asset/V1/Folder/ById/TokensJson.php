@@ -22,10 +22,10 @@ final class TokensJson extends \MarketoSDK\Client
      *
      * Retrieves the list of available My Tokens in the target folder. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\Folder\ById\TokensJson $params = null): \MarketoSDK\DTOs\ResponseOf\Token\Response
+    public function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Folder\ById\TokensJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Token\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Token\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class TokensJson extends \MarketoSDK\Client
      *
      * Create or update a token in the parent folder. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\Create\Token\Request $payload): \MarketoSDK\DTOs\ResponseOf\Token\Response
+    public function post(int $id, \MarketoSDK\DTOs\Create\Token\Request $body): \MarketoSDK\DTOs\ResponseOf\Token\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\Token\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

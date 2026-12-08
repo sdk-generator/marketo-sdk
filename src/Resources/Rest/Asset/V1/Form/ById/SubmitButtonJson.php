@@ -28,10 +28,10 @@ final class SubmitButtonJson extends \MarketoSDK\Client
      *
      * Updates the submit button configuration for the target form. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\SubmitButtonRequest $payload): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
+    public function post(int $id, \MarketoSDK\DTOs\SubmitButtonRequest $body): \MarketoSDK\DTOs\ResponseOf\LpForm\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LpForm\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

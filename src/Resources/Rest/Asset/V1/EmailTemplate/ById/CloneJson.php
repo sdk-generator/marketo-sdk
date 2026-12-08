@@ -28,10 +28,10 @@ final class CloneJson extends \MarketoSDK\Client
      *
      * Clones the designated email template. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\CloneEmailTemplateRequest $payload): \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response
+    public function post(int $id, \MarketoSDK\DTOs\CloneEmailTemplateRequest $body): \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\EmailTemplate\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

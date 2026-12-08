@@ -23,10 +23,10 @@ final class ExternalJson extends \MarketoSDK\Client
      *
      * Allows insertion of custom activities associated to given lead records. Requires provisioning of custom activity types to utilize. Required Permissions: Read-Write Activity
      */
-    public function post(\MarketoSDK\DTOs\CustomActivity\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomActivity
+    public function post(\MarketoSDK\DTOs\CustomActivity\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomActivity
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\CustomActivity $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

@@ -12,8 +12,8 @@ final class ExportJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns a list of export jobs that were created in the past 7 days. Required Permissions: Read-Only Custom Object
      */
-    public static function get(string $apiName, ?\MarketoSDK\GetParams\Bulk\V1\Customobjects\ByApiName\ExportJson $params = null): \MarketoSDK\DTOs\ResponseOf\ExportResponseWithToken
+    public static function get(string $apiName, ?\MarketoSDK\Params\Query\Bulk\V1\Customobjects\ByApiName\ExportJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\ExportResponseWithToken
     {
-        return self::client()->resource(\MarketoSDK\Resources\Bulk\V1\Customobjects\ByApiName\ExportJson::class)->get($apiName, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Bulk\V1\Customobjects\ByApiName\ExportJson::class)->get($apiName, $query);
     }
 }

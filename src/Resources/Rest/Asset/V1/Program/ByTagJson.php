@@ -17,10 +17,13 @@ final class ByTagJson extends \MarketoSDK\Client
      *
      * Retrieves a list of programs matching the tag type and tag values given. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public function get(\MarketoSDK\GetParams\Rest\Asset\V1\Program\ByTagJson $params): \MarketoSDK\DTOs\ResponseOf\Program\Response
+    public function get(?\MarketoSDK\Params\Query\Rest\Asset\V1\Program\ByTagJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\Program\Response
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\ResponseOf\Program\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

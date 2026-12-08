@@ -18,10 +18,10 @@ final class RuleIdJson extends \MarketoSDK\Client
      *
      * Updates an existing smart list rule. Required Permissions: Read-Write Assets
      */
-    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartList\ById\Rule\RuleIdJson $identifier, \MarketoSDK\Requests\Rest\Asset\V1\SmartList\ById\Rule\RuleIdJson\Post $payload): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
+    public function post(\MarketoSDK\PathParams\Rest\Asset\V1\SmartList\ById\Rule\RuleIdJson $identifier, \MarketoSDK\Bodies\Form\Rest\Asset\V1\SmartList\ById\Rule\RuleIdJson\Post $body): \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\SmartListResponseWithRules $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier, body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 }

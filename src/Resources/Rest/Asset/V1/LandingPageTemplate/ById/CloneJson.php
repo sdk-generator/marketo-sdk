@@ -28,10 +28,10 @@ final class CloneJson extends \MarketoSDK\Client
      *
      * Clones the target landing page template. Required Permissions: Read-Write Assets
      */
-    public function post(int $id, \MarketoSDK\DTOs\CloneLpTemplateRequest $payload): \MarketoSDK\DTOs\ResponseOf\LpTemplate\Response
+    public function post(int $id, \MarketoSDK\DTOs\CloneLpTemplateRequest $body): \MarketoSDK\DTOs\ResponseOf\LpTemplate\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\LpTemplate\Response $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body);
         return $result;
     }
 }

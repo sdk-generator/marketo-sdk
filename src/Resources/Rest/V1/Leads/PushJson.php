@@ -23,10 +23,10 @@ final class PushJson extends \MarketoSDK\Client
      *
      * Upserts a lead and generates a Push Lead to Marketo activity. Required Permissions: Read-Write Lead
      */
-    public function post(\MarketoSDK\DTOs\PushLeadToMarketoRequest $payload): \MarketoSDK\DTOs\ResponseOf\PushLeadToMarketo
+    public function post(\MarketoSDK\DTOs\PushLeadToMarketoRequest $body): \MarketoSDK\DTOs\ResponseOf\PushLeadToMarketo
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\PushLeadToMarketo $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

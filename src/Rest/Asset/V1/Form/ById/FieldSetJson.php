@@ -12,8 +12,8 @@ final class FieldSetJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Adds a field set to the target form. Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\Add\FormFieldSet\Request $payload): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
+    public static function post(int $id, \MarketoSDK\DTOs\Add\FormFieldSet\Request $body): \MarketoSDK\DTOs\ResponseOf\LpFormField\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\FieldSetJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\FieldSetJson::class)->post($id, $body);
     }
 }

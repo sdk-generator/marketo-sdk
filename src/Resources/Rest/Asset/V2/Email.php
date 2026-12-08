@@ -45,10 +45,16 @@ final class Email extends \MarketoSDK\Client
      *
      * Creates a new email asset. Required Permissions: Read-Write Assets, Access Design Studio, Edit Email.
      */
-    public function post(\MarketoSDK\PostParams\Rest\Asset\V2\Email $params): \MarketoSDK\DTOs\EmailNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
+    public function post(\MarketoSDK\DTOs\Create\EmailV2\Request $body, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Email\Post $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Email\Post $headers = null): \MarketoSDK\DTOs\EmailNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\EmailNewResponse|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, query: $query, headers: $headers);
         return $result;
     }
 
@@ -85,10 +91,16 @@ final class Email extends \MarketoSDK\Client
      *
      * Retrieves an email asset by its ID. Required Permissions: Read-Only Assets, Access Design Studio, Access Email.
      */
-    public function getById(string $id, \MarketoSDK\GetParams\Rest\Asset\V2\Email\ById $params): \MarketoSDK\DTOs\EmailNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
+    public function getById(string $id, ?\MarketoSDK\Params\Query\Rest\Asset\V2\Email\ById\Get $query = null, ?\MarketoSDK\Headers\Rest\Asset\V2\Email\ById\Get $headers = null): \MarketoSDK\DTOs\EmailNewResponse|\MarketoSDK\DTOs\ErrorResponse|null
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \MarketoSDK\DTOs\EmailNewResponse|\MarketoSDK\DTOs\ErrorResponse|null $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id], query: $query, headers: $headers);
         return $result;
     }
 }

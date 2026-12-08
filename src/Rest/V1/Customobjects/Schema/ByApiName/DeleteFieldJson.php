@@ -12,8 +12,8 @@ final class DeleteFieldJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Deletes fields from custom object type. Required Permissions: Read-Write Custom Object Type
      */
-    public static function post(string $apiName, \MarketoSDK\DTOs\Delete\CustomObjectTypeFields\Request $payload): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
+    public static function post(string $apiName, \MarketoSDK\DTOs\Delete\CustomObjectTypeFields\Request $body): \MarketoSDK\DTOs\ResponseOf\CustomObjectType
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Customobjects\Schema\ByApiName\DeleteFieldJson::class)->post($apiName, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\Customobjects\Schema\ByApiName\DeleteFieldJson::class)->post($apiName, $body);
     }
 }

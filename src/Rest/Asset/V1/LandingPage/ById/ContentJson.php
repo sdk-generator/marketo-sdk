@@ -12,9 +12,9 @@ final class ContentJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves the list of content sections in the target landing page. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\LandingPage\ById\ContentJson $params = null): \MarketoSDK\DTOs\ResponseOf\LandingPageContent\Response
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\LandingPage\ById\ContentJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\LandingPageContent\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\ContentJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\ContentJson::class)->get($id, $query);
     }
 
     /** POST /rest/asset/v1/landingPage/{id}/content.json [operationId: addLandingPageContentUsingPOST] */
@@ -23,8 +23,8 @@ final class ContentJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Adds a content section to the target landing page. Parameters must be sent as application/x-www-form-urlencoded (not JSON). Required Permissions: Read-Write Assets
      */
-    public static function post(int $id, \MarketoSDK\DTOs\Create\LandingPageContent\Request $payload): \MarketoSDK\DTOs\ResponseOf\Id\Response
+    public static function post(int $id, \MarketoSDK\DTOs\Create\LandingPageContent\Request $body): \MarketoSDK\DTOs\ResponseOf\Id\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\ContentJson::class)->post($id, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\LandingPage\ById\ContentJson::class)->post($id, $body);
     }
 }

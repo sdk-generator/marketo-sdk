@@ -55,10 +55,10 @@ final class InviteJson extends \MarketoSDK\Client
      *
      * Send an email invitation to new user.  Required Permissions: Access User Management Api and Access Users
      */
-    public function post(\MarketoSDK\DTOs\InviteUserRequest $payload): ?string
+    public function post(\MarketoSDK\DTOs\InviteUserRequest $body): ?string
     {
         /** @var ?string $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

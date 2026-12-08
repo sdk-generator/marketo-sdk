@@ -12,8 +12,8 @@ final class VisibilityJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Adds a visibility rule to the target form field. Required Permissions: Read-Write Assets
      */
-    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\Form\ByFormId\Field\ByFieldId\VisibilityJson $identifier, \MarketoSDK\DTOs\Add\FormFieldVisibility\Request $payload): \MarketoSDK\DTOs\ResponseOf\FormVisibilityRule\Response
+    public static function post(\MarketoSDK\PathParams\Rest\Asset\V1\Form\ByFormId\Field\ByFieldId\VisibilityJson $identifier, \MarketoSDK\DTOs\Add\FormFieldVisibility\Request $body): \MarketoSDK\DTOs\ResponseOf\FormVisibilityRule\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ByFormId\Field\ByFieldId\VisibilityJson::class)->post($identifier, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ByFormId\Field\ByFieldId\VisibilityJson::class)->post($identifier, $body);
     }
 }

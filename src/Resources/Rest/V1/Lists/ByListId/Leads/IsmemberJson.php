@@ -15,9 +15,6 @@ final class IsmemberJson extends \MarketoSDK\Client
                 'format' => 'int32',
             ],
         ],
-        'querySerialization' => [
-            'id' => 'multi',
-        ],
         'requestBody' => [
             'type' => '\\MarketoSDK\\DTOs\\ListOperationRequest',
             'nullable' => false,
@@ -31,10 +28,10 @@ final class IsmemberJson extends \MarketoSDK\Client
      *
      * Checks if leads are members of a given static list. Required Permissions: Read-Write Lead
      */
-    public function get(int $listId, ?\MarketoSDK\GetParams\Rest\V1\Lists\ByListId\Leads\IsmemberJson $params = null): \MarketoSDK\DTOs\ResponseOf\ListOperationOutputData
+    public function get(int $listId, \MarketoSDK\DTOs\ListOperationRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\MarketoSDK\Params\Query\Rest\V1\Lists\ByListId\Leads\IsmemberJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\ListOperationOutputData
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\ListOperationOutputData $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['listId' => $listId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['listId' => $listId], body: $body, query: $query);
         return $result;
     }
 }

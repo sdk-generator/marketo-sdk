@@ -12,8 +12,8 @@ final class UsedByJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns a list of asset records which depend on a given form. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, ?\MarketoSDK\GetParams\Rest\Asset\V1\Form\ById\UsedByJson $params = null): \MarketoSDK\DTOs\ResponseOf\FormUsedBy\Response
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Form\ById\UsedByJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\FormUsedBy\Response
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\UsedByJson::class)->get($id, $params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Form\ById\UsedByJson::class)->get($id, $query);
     }
 }

@@ -12,8 +12,8 @@ final class CreateJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Add roles to a user.  Required Permissions: Access User Management Api and Access Users
      */
-    public static function post(string $userid, \MarketoSDK\DTOs\Add\Roles\Request $payload): ?\MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection
+    public static function post(string $userid, \MarketoSDK\DTOs\Add\Roles\Request $body): ?\MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection
     {
-        return self::client()->resource(\MarketoSDK\Resources\Userservice\Management\V1\Users\ByUserid\Roles\CreateJson::class)->post($userid, $payload);
+        return self::client()->resource(\MarketoSDK\Resources\Userservice\Management\V1\Users\ByUserid\Roles\CreateJson::class)->post($userid, $body);
     }
 }

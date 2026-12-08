@@ -12,9 +12,9 @@ final class NamedAccountListsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieves a list of named account list records based on the filter type and values given. Required Permissions: Read-Only Named Account List, Read-Write Named Account List
      */
-    public static function get(\MarketoSDK\GetParams\Rest\V1\NamedAccountListsJson $params): \MarketoSDK\DTOs\ResponseOf\NamedAccountList
+    public static function get(?\MarketoSDK\Params\Query\Rest\V1\NamedAccountListsJson\Get $query = null): \MarketoSDK\DTOs\ResponseOf\NamedAccountList
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\NamedAccountListsJson::class)->get($params);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\NamedAccountListsJson::class)->get($query);
     }
 
     /** POST /rest/v1/namedAccountLists.json [operationId: syncNamedAccountListsUsingPOST] */
@@ -23,8 +23,8 @@ final class NamedAccountListsJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Creates and/or updates named account list records. Required Permissions: Read-Write Named Account List
      */
-    public static function post(\MarketoSDK\DTOs\Sync\NamedAccountList\Request $payload): \MarketoSDK\DTOs\ResponseOf\NamedAccountList
+    public static function post(\MarketoSDK\DTOs\Sync\NamedAccountList\Request $body): \MarketoSDK\DTOs\ResponseOf\NamedAccountList
     {
-        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\NamedAccountListsJson::class)->post($payload);
+        return self::client()->resource(\MarketoSDK\Resources\Rest\V1\NamedAccountListsJson::class)->post($body);
     }
 }

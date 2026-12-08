@@ -25,7 +25,7 @@ final class IdJson extends \MarketoSDK\Client
     public function get(int $id): \MarketoSDK\DTOs\ResponseOf\File\Response
     {
         /** @var \MarketoSDK\DTOs\ResponseOf\File\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id]);
         return $result;
     }
 }
