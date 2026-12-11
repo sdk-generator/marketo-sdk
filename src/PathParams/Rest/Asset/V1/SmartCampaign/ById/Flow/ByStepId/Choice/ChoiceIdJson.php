@@ -4,21 +4,12 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice;
 
-final class ChoiceIdJson extends \SDKGenerator\Runtime\DTO
+final class ChoiceIdJson extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'choiceId',
         'id',
         'stepId',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'choiceId' => 'choiceId',
-            'id' => 'id',
-            'stepId' => 'stepId',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -50,5 +41,13 @@ final class ChoiceIdJson extends \SDKGenerator\Runtime\DTO
             $this->assigning('stepId', $value);
             $this->stepId = $value;
         }
+    }
+
+    public function __construct(int $choiceId, int $id, int $stepId)
+    {
+        $this->choiceId = $choiceId;
+        $this->id = $id;
+        $this->stepId = $stepId;
+        $this->validateLevel('request');
     }
 }

@@ -24,7 +24,7 @@ final class ErrorsData extends \SDKGenerator\Runtime\DTO
     /**
      * Counts for individual error codes
      */
-    public \MarketoSDK\Collections\ErrorsData\ErrorsCollection $errors;
+    public \MarketoSDK\Collections\ErrorCountArray $errors;
     /**
      * Total number of errors in the time period
      * Format: int32
@@ -40,7 +40,7 @@ final class ErrorsData extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'date' => is_string($value) ? $this->date = $value : parent::assignMember($name, $value),
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\ErrorsData\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\ErrorCount::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\ErrorCountArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\ErrorCount::class)) : parent::assignMember($name, $value),
             'total' => is_int($value) ? $this->total = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

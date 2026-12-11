@@ -9,7 +9,7 @@ final class WarningsJson extends \MarketoSDK\Client
     private const array GET = [
         'method' => 'GET',
         'path' => '/bulk/v1/customobjects/{apiName}/import/{batchId}/warnings.json',
-        'responseType' => '\\MarketoSDK\\DTOs\\ObservableOfInputStreamContent',
+        'responseType' => '\\stdClass',
         'validation' => [
             'batchId' => [
                 'format' => 'int32',
@@ -22,9 +22,9 @@ final class WarningsJson extends \MarketoSDK\Client
      *
      * Returns the list of warnings for the import batch job. Required Permissions: Read-Write Custom Object
      */
-    public function get(\MarketoSDK\PathParams\Bulk\V1\Customobjects\ByApiName\Import\ByBatchId\WarningsJson $identifier): \MarketoSDK\DTOs\ObservableOfInputStreamContent
+    public function get(\MarketoSDK\PathParams\Bulk\V1\Customobjects\ByApiName\Import\ByBatchId\WarningsJson $identifier): \stdClass
     {
-        /** @var \MarketoSDK\DTOs\ObservableOfInputStreamContent $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::GET), path: $identifier);
         return $result;
     }

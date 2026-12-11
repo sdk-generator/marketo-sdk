@@ -9,14 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'name',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'maxReturn' => 'maxReturn',
-            'name' => 'name',
-            'offset' => 'offset',
-            'status' => 'status',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'maxReturn' => [
@@ -40,9 +34,9 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->offset = $value;
         }
     }
-    public ?\MarketoSDK\Enums\Rest\Asset\V1\LandingPage\ByNameJson\Get\Query\QueryStatusEnum $status;
+    public ?\MarketoSDK\Enums\Status\ContentResponseEnum $status;
 
-    public function __construct(string $name, int|null|\SDKGenerator\Runtime\Omitted $maxReturn = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Rest\Asset\V1\LandingPage\ByNameJson\Get\Query\QueryStatusEnum|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string $name, int|null|\SDKGenerator\Runtime\Omitted $maxReturn = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Status\ContentResponseEnum|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($maxReturn !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->maxReturn = $maxReturn;

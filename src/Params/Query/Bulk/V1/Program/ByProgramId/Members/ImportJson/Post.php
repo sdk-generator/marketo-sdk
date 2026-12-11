@@ -10,17 +10,13 @@ final class Post extends \SDKGenerator\Runtime\QueryParams
         'format',
         'programMemberStatus',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'format' => 'format',
-            'programMemberStatus' => 'programMemberStatus',
-        ],
-    ];
 
-    public \MarketoSDK\Enums\Bulk\V1\Program\ByProgramId\Members\ImportJson\Post\Query\QueryFormatEnum $format;
+    protected const bool USES_WIRE_ATTRIBUTES = false;
+
+    public \MarketoSDK\Enums\Format\MembersImportJsonEnum $format;
     public string $programMemberStatus;
 
-    public function __construct(\MarketoSDK\Enums\Bulk\V1\Program\ByProgramId\Members\ImportJson\Post\Query\QueryFormatEnum $format, string $programMemberStatus)
+    public function __construct(\MarketoSDK\Enums\Format\MembersImportJsonEnum $format, string $programMemberStatus)
     {
         $this->format = $format;
         $this->programMemberStatus = $programMemberStatus;

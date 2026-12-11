@@ -13,9 +13,6 @@ final class Filter extends \MarketoSDK\Client
             200,
             'default',
         ],
-        'errors' => [
-            'default' => '\\MarketoSDK\\DTOs\\ErrorResponse',
-        ],
         'errorResponses' => [
             'default' => [
                 'type' => '\\MarketoSDK\\DTOs\\ErrorResponse',

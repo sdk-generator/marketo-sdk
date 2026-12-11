@@ -131,11 +131,11 @@ final class Response extends \SDKGenerator\Runtime\DTO
     /**
      * Type of qualification rule. Defaults to 'once'
      */
-    public \MarketoSDK\Enums\Smart\Campaign\Response\RuleTypeEnum $qualificationRuleType;
+    public \MarketoSDK\Enums\QualificationRuleTypeEnum $qualificationRuleType;
     /**
      * Unit of measure of qualification rule. Only set when qualificationRuleType is 'interval'
      */
-    public \MarketoSDK\Enums\Smart\Campaign\Response\RuleUnitEnum $qualificationRuleUnit;
+    public \MarketoSDK\Enums\QualificationRuleUnitEnum $qualificationRuleUnit;
     /**
      * Recurrence schedule of batch smart campaign
      */
@@ -153,11 +153,11 @@ final class Response extends \SDKGenerator\Runtime\DTO
     /**
      * Status of smart campaign
      */
-    public \MarketoSDK\Enums\Smart\Campaign\Response\StatusEnum $status;
+    public \MarketoSDK\Enums\Status\CampaignResponseEnum $status;
     /**
      * Type of the smart campaign. Batch: has at least one filter and no triggers. Trigger: has at least one trigger. Default: has no smart list rules
      */
-    public \MarketoSDK\Enums\Smart\Campaign\Response\TypeEnum $type;
+    public \MarketoSDK\Enums\Type\CampaignResponseEnum $type;
     /**
      * Datetime when the smart campaign was most recently updated
      * Format: date-time
@@ -185,12 +185,12 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'parentProgramId' => is_int($value) ? $this->parentProgramId = $value : parent::assignMember($name, $value),
             'qualificationRuleInterval' => is_int($value) ? $this->qualificationRuleInterval = $value : parent::assignMember($name, $value),
-            'qualificationRuleType' => is_string($value) ? $this->qualificationRuleType = \MarketoSDK\Enums\Smart\Campaign\Response\RuleTypeEnum::from($value) : parent::assignMember($name, $value),
-            'qualificationRuleUnit' => is_string($value) ? $this->qualificationRuleUnit = \MarketoSDK\Enums\Smart\Campaign\Response\RuleUnitEnum::from($value) : parent::assignMember($name, $value),
+            'qualificationRuleType' => is_string($value) ? $this->qualificationRuleType = \MarketoSDK\Enums\QualificationRuleTypeEnum::from($value) : parent::assignMember($name, $value),
+            'qualificationRuleUnit' => is_string($value) ? $this->qualificationRuleUnit = \MarketoSDK\Enums\QualificationRuleUnitEnum::from($value) : parent::assignMember($name, $value),
             'recurrence' => $value instanceof \stdClass ? $this->recurrence = new \MarketoSDK\DTOs\Recurrence($value) : parent::assignMember($name, $value),
             'smartListId' => is_int($value) ? $this->smartListId = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Smart\Campaign\Response\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Smart\Campaign\Response\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Status\CampaignResponseEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Type\CampaignResponseEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'workspace' => is_string($value) ? $this->workspace = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

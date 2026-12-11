@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Form\ById\Field;
 
-final class FieldIdJson extends \SDKGenerator\Runtime\DTO
+final class FieldIdJson extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'fieldId',
         'id',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'fieldId' => 'fieldId',
-            'id' => 'id',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -31,5 +23,12 @@ final class FieldIdJson extends \SDKGenerator\Runtime\DTO
             $this->assigning('id', $value);
             $this->id = $value;
         }
+    }
+
+    public function __construct(string $fieldId, int $id)
+    {
+        $this->fieldId = $fieldId;
+        $this->id = $id;
+        $this->validateLevel('request');
     }
 }

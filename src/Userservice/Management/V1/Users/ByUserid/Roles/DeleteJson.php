@@ -12,7 +12,7 @@ final class DeleteJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Delete roles from user.  Required Permissions: Access User Management Api and Access Users
      */
-    public static function post(string $userid, \MarketoSDK\DTOs\Delete\Roles\Request $body): \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection
+    public static function post(string $userid, \MarketoSDK\DTOs\Delete\Roles\Request $body): \MarketoSDK\Collections\User\RoleWorkspaceArray
     {
         return self::client()->resource(\MarketoSDK\Resources\Userservice\Management\V1\Users\ByUserid\Roles\DeleteJson::class)->post($userid, $body);
     }

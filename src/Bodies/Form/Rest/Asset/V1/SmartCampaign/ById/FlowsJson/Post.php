@@ -31,13 +31,4 @@ final class Post extends \SDKGenerator\Runtime\FormBody
             $this->index = $value;
         }
     }
-
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'activityType' => is_string($value) ? $this->activityType = $value : parent::assignMember($name, $value),
-            'index' => is_int($value) ? $this->index = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
 }

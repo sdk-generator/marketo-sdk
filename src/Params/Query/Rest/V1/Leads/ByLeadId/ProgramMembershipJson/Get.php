@@ -6,16 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\V1\Leads\ByLeadId\ProgramMembershipJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'batchSize' => 'batchSize',
-            'earliestUpdatedAt' => 'earliestUpdatedAt',
-            'filterType' => 'filterType',
-            'filterValues' => 'filterValues',
-            'latestUpdatedAt' => 'latestUpdatedAt',
-            'nextPageToken' => 'nextPageToken',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'filterValues' => 'multi',

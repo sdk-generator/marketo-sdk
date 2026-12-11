@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId;
 
-final class RemoveJson extends \SDKGenerator\Runtime\DTO
+final class RemoveJson extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'id',
         'stepId',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'id' => 'id',
-            'stepId' => 'stepId',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -39,5 +31,12 @@ final class RemoveJson extends \SDKGenerator\Runtime\DTO
             $this->assigning('stepId', $value);
             $this->stepId = $value;
         }
+    }
+
+    public function __construct(int $id, int $stepId)
+    {
+        $this->id = $id;
+        $this->stepId = $stepId;
+        $this->validateLevel('request');
     }
 }

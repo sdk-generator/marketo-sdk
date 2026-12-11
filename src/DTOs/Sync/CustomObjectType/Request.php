@@ -14,7 +14,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * Type of sync operation to perform. Default is createOrUpdate.
      */
-    public \MarketoSDK\Enums\Sync\CustomObjectType\Request\ActionEnum $action;
+    public \MarketoSDK\Enums\Action\CompanyRequestEnum $action;
     /**
      * API name of the custom object type
      */
@@ -39,7 +39,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \MarketoSDK\Enums\Sync\CustomObjectType\Request\ActionEnum::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \MarketoSDK\Enums\Action\CompanyRequestEnum::from($value) : parent::assignMember($name, $value),
             'apiName' => is_string($value) ? $this->apiName = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),

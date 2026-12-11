@@ -9,15 +9,12 @@ final class Post extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'format',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'format' => 'format',
-        ],
-    ];
 
-    public \MarketoSDK\Enums\Bulk\V1\Customobjects\ByApiName\ImportJson\Post\Query\QueryFormatEnum $format;
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
-    public function __construct(\MarketoSDK\Enums\Bulk\V1\Customobjects\ByApiName\ImportJson\Post\Query\QueryFormatEnum $format)
+    public \MarketoSDK\Enums\Format\NameImportJsonEnum $format;
+
+    public function __construct(\MarketoSDK\Enums\Format\NameImportJsonEnum $format)
     {
         $this->format = $format;
         $this->validateLevel('request');

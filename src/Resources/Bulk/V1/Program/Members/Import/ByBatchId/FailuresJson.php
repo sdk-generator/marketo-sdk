@@ -9,7 +9,7 @@ final class FailuresJson extends \MarketoSDK\Client
     private const array GET = [
         'method' => 'GET',
         'path' => '/bulk/v1/program/members/import/{batchId}/failures.json',
-        'responseType' => '\\MarketoSDK\\DTOs\\ObservableOfInputStreamContent',
+        'responseType' => '\\stdClass',
         'validation' => [
             'batchId' => [
                 'format' => 'int32',
@@ -22,9 +22,9 @@ final class FailuresJson extends \MarketoSDK\Client
      *
      * Returns the list of failures for the import batch job. Required Permissions: Read-Write Lead
      */
-    public function get(int $batchId): \MarketoSDK\DTOs\ObservableOfInputStreamContent
+    public function get(int $batchId): \stdClass
     {
-        /** @var \MarketoSDK\DTOs\ObservableOfInputStreamContent $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::GET), path: ['batchId' => $batchId]);
         return $result;
     }

@@ -6,17 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\V1\CampaignsJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'batchSize' => 'batchSize',
-            'id' => 'id',
-            'isTriggerable' => 'isTriggerable',
-            'name' => 'name',
-            'nextPageToken' => 'nextPageToken',
-            'programName' => 'programName',
-            'workspaceName' => 'workspaceName',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'id' => 'multi',

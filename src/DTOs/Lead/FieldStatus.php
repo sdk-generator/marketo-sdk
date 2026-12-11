@@ -21,13 +21,13 @@ final class FieldStatus extends \SDKGenerator\Runtime\DTO
     /**
      * Status of the operation performed on the record
      */
-    public \MarketoSDK\Enums\Lead\FieldStatus\StatusEnum $status;
+    public \MarketoSDK\Enums\Status\FieldStatusEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Lead\FieldStatus\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Status\FieldStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -9,22 +9,11 @@ final class Get extends \SDKGenerator\Runtime\Headers
     public const array REQUIRED_FIELDS = [
         'xAppType',
     ];
-    public const array OPERATION_FIELDS = [
-        'header' => [
-            'x-app-type' => 'xAppType',
-        ],
-    ];
 
-    protected const array PROPERTY_MAP = [
-        'x-app-type' => 'xAppType',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'xAppType' => 'x-app-type',
-    ];
+    #[\SDKGenerator\Runtime\Wire('x-app-type')]
+    public \MarketoSDK\Enums\XAppTypeEnum $xAppType;
 
-    public \MarketoSDK\Enums\Rest\Asset\V2\Fragment\Filter\Get\Header\AppTypeEnum $xAppType;
-
-    public function __construct(\MarketoSDK\Enums\Rest\Asset\V2\Fragment\Filter\Get\Header\AppTypeEnum $xAppType)
+    public function __construct(\MarketoSDK\Enums\XAppTypeEnum $xAppType)
     {
         $this->xAppType = $xAppType;
         $this->validateLevel('request');

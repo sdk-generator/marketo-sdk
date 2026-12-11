@@ -22,15 +22,4 @@ final class Post extends \SDKGenerator\Runtime\FormBody
      * Condition operator, for example 'is', 'is not', 'contains'
      */
     public string $operator;
-
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'attributes' => is_string($value) ? $this->attributes = $value : parent::assignMember($name, $value),
-            'conditionTypeId' => is_string($value) ? $this->conditionTypeId = $value : parent::assignMember($name, $value),
-            'conditionValues' => is_string($value) ? $this->conditionValues = $value : parent::assignMember($name, $value),
-            'operator' => is_string($value) ? $this->operator = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
 }

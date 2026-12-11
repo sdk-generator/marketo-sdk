@@ -10,16 +10,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'activityTypeIds',
         'nextPageToken',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'activityTypeIds' => 'activityTypeIds',
-            'assetIds' => 'assetIds',
-            'batchSize' => 'batchSize',
-            'leadIds' => 'leadIds',
-            'listId' => 'listId',
-            'nextPageToken' => 'nextPageToken',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'activityTypeIds' => 'multi',

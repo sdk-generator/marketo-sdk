@@ -6,15 +6,11 @@ namespace MarketoSDK\Params\Query\Rest\V1\Customobjects\Schema\ByApiName\Describ
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'state' => 'state',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
-    public ?\MarketoSDK\Enums\Rest\V1\Customobjects\Schema\ByApiName\DescribeJson\Get\Query\QueryStateEnum $state;
+    public ?\MarketoSDK\Enums\StateEnum $state;
 
-    public function __construct(\MarketoSDK\Enums\Rest\V1\Customobjects\Schema\ByApiName\DescribeJson\Get\Query\QueryStateEnum|null|\SDKGenerator\Runtime\Omitted $state = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\MarketoSDK\Enums\StateEnum|null|\SDKGenerator\Runtime\Omitted $state = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($state !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->state = $state;

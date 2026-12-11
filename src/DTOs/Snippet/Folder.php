@@ -28,7 +28,7 @@ final class Folder extends \SDKGenerator\Runtime\DTO
     /**
      * Type of folder
      */
-    public \MarketoSDK\Enums\Snippet\Folder\TypeEnum $type;
+    public \MarketoSDK\Enums\FolderType\TokenRequestEnum $type;
     /**
      * Id of the folder
      * Format: int32
@@ -44,7 +44,7 @@ final class Folder extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'folderName' => is_string($value) ? $this->folderName = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Snippet\Folder\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\FolderType\TokenRequestEnum::from($value) : parent::assignMember($name, $value),
             'value' => is_int($value) ? $this->value = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

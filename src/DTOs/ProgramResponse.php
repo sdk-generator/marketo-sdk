@@ -22,7 +22,7 @@ final class ProgramResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Lists of associated period costs
      */
-    public \MarketoSDK\Collections\ProgramResponse\CostsCollection $costs;
+    public \MarketoSDK\Collections\CostsArray $costs;
     /**
      * Datetime the asset was created
      * Format: date-time
@@ -66,15 +66,15 @@ final class ProgramResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Status of the program. Only valid for Email and engagement program types.
      */
-    public \MarketoSDK\Enums\ProgramResponse\StatusEnum $status;
+    public \MarketoSDK\Enums\Status\AllProgramsEnum $status;
     /**
      * List of associated program tags
      */
-    public \MarketoSDK\Collections\ProgramResponse\TagsCollection $tags;
+    public \MarketoSDK\Collections\TagsArray $tags;
     /**
      * Type of the program
      */
-    public \MarketoSDK\Enums\ProgramResponse\TypeEnum $type;
+    public \MarketoSDK\Enums\Type\ProgramResponseEnum $type;
     /**
      * Datetime the asset was most recently updated
      * Format: date-time
@@ -93,7 +93,7 @@ final class ProgramResponse extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'channel' => is_string($value) ? $this->channel = $value : parent::assignMember($name, $value),
-            'costs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->costs = new \MarketoSDK\Collections\ProgramResponse\CostsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Costs::class)) : parent::assignMember($name, $value),
+            'costs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->costs = new \MarketoSDK\Collections\CostsArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Costs::class)) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'endDate' => is_string($value) ? $this->endDate = $value : parent::assignMember($name, $value),
@@ -103,9 +103,9 @@ final class ProgramResponse extends \SDKGenerator\Runtime\DTO
             'sfdcId' => is_string($value) ? $this->sfdcId = $value : parent::assignMember($name, $value),
             'sfdcName' => is_string($value) ? $this->sfdcName = $value : parent::assignMember($name, $value),
             'startDate' => is_string($value) ? $this->startDate = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\ProgramResponse\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \MarketoSDK\Collections\ProgramResponse\TagsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Tags::class)) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\ProgramResponse\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Status\AllProgramsEnum::from($value) : parent::assignMember($name, $value),
+            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \MarketoSDK\Collections\TagsArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Tags::class)) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Type\ProgramResponseEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             'workspace' => is_string($value) ? $this->workspace = $value : parent::assignMember($name, $value),

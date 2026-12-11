@@ -6,15 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\Asset\V1\SmartCampaign\ById\UsedByJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'maxReturn' => 'maxReturn',
-            'offset' => 'offset',
-            'order' => 'order',
-            'query' => 'query',
-            'sortByColumn' => 'sortByColumn',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'maxReturn' => [
@@ -37,11 +29,11 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->offset = $value;
         }
     }
-    public ?\MarketoSDK\Enums\Rest\Asset\V1\SmartCampaign\ById\UsedByJson\Get\Query\QueryOrderEnum $order;
+    public ?\MarketoSDK\Enums\OrderEnum $order;
     public ?string $query;
-    public ?\MarketoSDK\Enums\Rest\Asset\V1\SmartCampaign\ById\UsedByJson\Get\Query\ByColumnEnum $sortByColumn;
+    public ?\MarketoSDK\Enums\SortByColumnEnum $sortByColumn;
 
-    public function __construct(int|null|\SDKGenerator\Runtime\Omitted $maxReturn = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Rest\Asset\V1\SmartCampaign\ById\UsedByJson\Get\Query\QueryOrderEnum|null|\SDKGenerator\Runtime\Omitted $order = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $query = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Rest\Asset\V1\SmartCampaign\ById\UsedByJson\Get\Query\ByColumnEnum|null|\SDKGenerator\Runtime\Omitted $sortByColumn = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(int|null|\SDKGenerator\Runtime\Omitted $maxReturn = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\OrderEnum|null|\SDKGenerator\Runtime\Omitted $order = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $query = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\SortByColumnEnum|null|\SDKGenerator\Runtime\Omitted $sortByColumn = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($maxReturn !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->maxReturn = $maxReturn;

@@ -11,15 +11,6 @@ final class Data extends \SDKGenerator\Runtime\DTO
         'FieldApiName',
     ];
 
-    protected const array PROPERTY_MAP = [
-        '{fieldApiName2}' => 'FieldApiName2',
-        '{fieldApiName}' => 'FieldApiName',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'FieldApiName2' => '{fieldApiName2}',
-        'FieldApiName' => '{fieldApiName}',
-    ];
-
     /**
      * Unique integer id of a lead record
      * Format: int64
@@ -28,10 +19,12 @@ final class Data extends \SDKGenerator\Runtime\DTO
     /**
      * API Name of another field to update (and so forth). Must be updateable as described by <a href="/rest-api/endpoint-reference/lead-database-endpoint-reference/#/Leads/describeProgramMemberUsingGET2">Describe Program Member</a> endpoint.
      */
+    #[\SDKGenerator\Runtime\Wire('{fieldApiName2}')]
     public string $FieldApiName2;
     /**
      * API Name of field to update. Must be updateable as described by <a href="/rest-api/endpoint-reference/lead-database-endpoint-reference/#/Leads/describeProgramMemberUsingGET2">Describe Program Member</a> endpoint.
      */
+    #[\SDKGenerator\Runtime\Wire('{fieldApiName}')]
     public string $FieldApiName;
 
     protected function assignMember(string $name, mixed $value): void

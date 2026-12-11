@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\Variable;
 
-final class VariableIdJson extends \SDKGenerator\Runtime\DTO
+final class VariableIdJson extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'id',
         'variableId',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'id' => 'id',
-            'variableId' => 'variableId',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -32,4 +24,11 @@ final class VariableIdJson extends \SDKGenerator\Runtime\DTO
         }
     }
     public string $variableId;
+
+    public function __construct(int $id, string $variableId)
+    {
+        $this->id = $id;
+        $this->variableId = $variableId;
+        $this->validateLevel('request');
+    }
 }

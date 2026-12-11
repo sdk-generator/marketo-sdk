@@ -6,15 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\Asset\V1\ProgramsJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'earliestUpdatedAt' => 'earliestUpdatedAt',
-            'filterType' => 'filterType',
-            'latestUpdatedAt' => 'latestUpdatedAt',
-            'maxReturn' => 'maxReturn',
-            'offset' => 'offset',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'maxReturn' => [
@@ -26,7 +18,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     ];
 
     public ?string $earliestUpdatedAt;
-    public ?\MarketoSDK\Enums\Rest\Asset\V1\ProgramsJson\Get\Query\FilterTypeEnum $filterType;
+    public ?\MarketoSDK\Enums\FilterTypeEnum $filterType;
     public ?string $latestUpdatedAt;
     public ?int $maxReturn {
         set {
@@ -41,7 +33,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         }
     }
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $earliestUpdatedAt = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Rest\Asset\V1\ProgramsJson\Get\Query\FilterTypeEnum|null|\SDKGenerator\Runtime\Omitted $filterType = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $latestUpdatedAt = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $maxReturn = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $earliestUpdatedAt = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\FilterTypeEnum|null|\SDKGenerator\Runtime\Omitted $filterType = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $latestUpdatedAt = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $maxReturn = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($earliestUpdatedAt !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->earliestUpdatedAt = $earliestUpdatedAt;

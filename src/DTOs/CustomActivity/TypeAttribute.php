@@ -18,7 +18,7 @@ final class TypeAttribute extends \SDKGenerator\Runtime\DTO
     /**
      * Data type of the attribute
      */
-    public \MarketoSDK\Enums\CustomActivity\TypeAttribute\DataTypeEnum $dataType;
+    public \MarketoSDK\Enums\DataType\TypeAttributeEnum $dataType;
     /**
      * Description of the attribute
      */
@@ -37,7 +37,7 @@ final class TypeAttribute extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'apiName' => is_string($value) ? $this->apiName = $value : parent::assignMember($name, $value),
-            'dataType' => is_string($value) ? $this->dataType = \MarketoSDK\Enums\CustomActivity\TypeAttribute\DataTypeEnum::from($value) : parent::assignMember($name, $value),
+            'dataType' => is_string($value) ? $this->dataType = \MarketoSDK\Enums\DataType\TypeAttributeEnum::from($value) : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'isPrimary' => is_bool($value) ? $this->isPrimary = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),

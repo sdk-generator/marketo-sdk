@@ -51,7 +51,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * Type of content to set for the section.
      */
-    public \MarketoSDK\Enums\Update\EmailDynamicContent\Request\TypeEnum $type;
+    public \MarketoSDK\Enums\Type\ComponentContentRequestEnum $type;
     /**
      * Value to set for the section. For type Text, the HTML content of the section. For type DynamicContent, the id of the segmentation to use for the content. For type Snippet, the id of the snippet to embed
      */
@@ -81,7 +81,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
             'linkUrl' => is_string($value) ? $this->linkUrl = $value : parent::assignMember($name, $value),
             'overWrite' => is_bool($value) ? $this->overWrite = $value : parent::assignMember($name, $value),
             'style' => is_string($value) ? $this->style = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Update\EmailDynamicContent\Request\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Type\ComponentContentRequestEnum::from($value) : parent::assignMember($name, $value),
             'value' => is_string($value) ? $this->value = $value : parent::assignMember($name, $value),
             'videoUrl' => is_string($value) ? $this->videoUrl = $value : parent::assignMember($name, $value),
             'width' => is_int($value) ? $this->width = $value : parent::assignMember($name, $value),

@@ -6,16 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\Asset\V1\RedirectRulesJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'earliestUpdatedAt' => 'earliestUpdatedAt',
-            'latestUpdatedAt' => 'latestUpdatedAt',
-            'maxReturn' => 'maxReturn',
-            'offset' => 'offset',
-            'redirectToPath' => 'redirectToPath',
-            'redirectTolandingPageId' => 'redirectTolandingPageId',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'maxReturn' => [

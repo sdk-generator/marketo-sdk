@@ -40,7 +40,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
     /**
      * Contents of the section
      */
-    public \MarketoSDK\DTOs\Email\Content\Response\ValueDTO $value;
+    public \stdClass $value;
 
     protected function assignMember(string $name, mixed $value): void
     {

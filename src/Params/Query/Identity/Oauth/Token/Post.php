@@ -11,19 +11,14 @@ final class Post extends \SDKGenerator\Runtime\QueryParams
         'client_secret',
         'grant_type',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'client_id' => 'client_id',
-            'client_secret' => 'client_secret',
-            'grant_type' => 'grant_type',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public string $client_id;
     public string $client_secret;
-    public \MarketoSDK\Enums\Identity\Oauth\Token\Get\Query\GrantTypeEnum $grant_type;
+    public \MarketoSDK\Enums\GrantTypeEnum $grant_type;
 
-    public function __construct(string $client_id, string $client_secret, \MarketoSDK\Enums\Identity\Oauth\Token\Get\Query\GrantTypeEnum $grant_type)
+    public function __construct(string $client_id, string $client_secret, \MarketoSDK\Enums\GrantTypeEnum $grant_type)
     {
         $this->client_id = $client_id;
         $this->client_secret = $client_secret;

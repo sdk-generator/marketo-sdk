@@ -56,7 +56,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
      * Template version type
      * Format: int32
      */
-    public \MarketoSDK\Enums\Email\Template\Response\VersionEnum $version {
+    public \MarketoSDK\Enums\VersionEnum $version {
         set {
             $this->assigning('version', $value);
             $this->version = $value;
@@ -78,7 +78,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'status' => is_string($value) ? $this->status = $value : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
-            'version' => is_int($value) ? $this->version = \MarketoSDK\Enums\Email\Template\Response\VersionEnum::from($value) : parent::assignMember($name, $value),
+            'version' => is_int($value) ? $this->version = \MarketoSDK\Enums\VersionEnum::from($value) : parent::assignMember($name, $value),
             'workspace' => is_string($value) ? $this->workspace = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

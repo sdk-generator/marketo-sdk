@@ -10,7 +10,7 @@ namespace MarketoSDK\DTOs;
 final class EmailNewResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $requestId;
-    public \MarketoSDK\Collections\EmailNewResponse\ResultCollection $result;
+    public \MarketoSDK\Collections\Email\DetailArray $result;
     public bool $success;
 
     protected function assignMember(string $name, mixed $value): void

@@ -12,7 +12,7 @@ final class DynamicContentJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Gets the list of dynamic content sections for the snippet. Required Permissions: Read-Only Assets, Read-Write Assets
      */
-    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Snippet\ById\DynamicContentJson\Get $query = null): \MarketoSDK\DTOs\ModelResponse
+    public static function get(int $id, ?\MarketoSDK\Params\Query\Rest\Asset\V1\Snippet\ById\DynamicContentJson\Get $query = null): \stdClass
     {
         return self::client()->resource(\MarketoSDK\Resources\Rest\Asset\V1\Snippet\ById\DynamicContentJson::class)->get($id, $query);
     }

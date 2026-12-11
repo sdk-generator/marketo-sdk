@@ -39,15 +39,4 @@ final class Post extends \SDKGenerator\Runtime\FormBody
      * Set true for a trigger rule. Default false
      */
     public bool $trigger;
-
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'index' => is_int($value) ? $this->index = $value : parent::assignMember($name, $value),
-            'negative' => is_bool($value) ? $this->negative = $value : parent::assignMember($name, $value),
-            'ruleId' => is_string($value) ? $this->ruleId = $value : parent::assignMember($name, $value),
-            'trigger' => is_bool($value) ? $this->trigger = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
 }

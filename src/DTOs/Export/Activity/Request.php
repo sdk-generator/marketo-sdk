@@ -18,7 +18,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * Array of strings containing field values. Used to reduce the number of fields contained in export file. Select one or more of: marketoGUID, leadId, activityDate, activityTypeId, campaignId, primaryAttributeValueId, primaryAttributeValue, actionResult
      */
-    public \MarketoSDK\Collections\StringCollection $fields;
+    public \TypedArray\StringArray $fields;
     /**
      * Record selection criteria. "createdAt" is required, "activityTypeIds", "primaryAttributeValueIds", and "primaryAttributeValues" are optional
      */
@@ -32,7 +32,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'columnHeaderNames' => $value instanceof \stdClass ? $this->columnHeaderNames = new \MarketoSDK\DTOs\ColumnHeaderNames($value) : parent::assignMember($name, $value),
-            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->fields = new \MarketoSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'fields' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->fields = $list : parent::assignMember($name, $value),
             'filter' => $value instanceof \stdClass ? $this->filter = new \MarketoSDK\DTOs\Export\ActivityFilter($value) : parent::assignMember($name, $value),
             'format' => is_string($value) ? $this->format = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

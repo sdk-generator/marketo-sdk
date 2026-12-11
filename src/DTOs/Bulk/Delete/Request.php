@@ -16,7 +16,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * Set of asset IDs to delete. Maximum 20 per request.
      */
-    public \MarketoSDK\Collections\StringCollection $assetIds;
+    public \TypedArray\StringArray $assetIds;
     /**
      * If true, deletes assets even if they are referenced by other assets.
      */
@@ -25,7 +25,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'assetIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->assetIds = new \MarketoSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'assetIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->assetIds = $list : parent::assignMember($name, $value),
             'ignoreUsedBy' => is_bool($value) ? $this->ignoreUsedBy = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

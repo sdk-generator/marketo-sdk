@@ -9,11 +9,6 @@ final class RolesJson extends \MarketoSDK\Client
     private const array GET = [
         'method' => 'GET',
         'path' => '/userservice/management/v1/users/{userid}/roles.json',
-        'errors' => [
-            401 => null,
-            403 => null,
-            404 => null,
-        ],
         'errorResponses' => [
             401 => [
                 'type' => null,
@@ -28,7 +23,7 @@ final class RolesJson extends \MarketoSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => '\\MarketoSDK\\Collections\\ResponseOf\\AllUsers\\RoleWorkspacesCollection',
+        'responseType' => '\\MarketoSDK\\Collections\\User\\RoleWorkspaceArray',
     ];
 
     /**
@@ -36,9 +31,9 @@ final class RolesJson extends \MarketoSDK\Client
      *
      * Get roles and workspaces for a given user.  Required Permissions: Access User Management Api and Access Users
      */
-    public function get(string $userid): \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection
+    public function get(string $userid): \MarketoSDK\Collections\User\RoleWorkspaceArray
     {
-        /** @var \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection $result */
+        /** @var \MarketoSDK\Collections\User\RoleWorkspaceArray $result */
         $result = $this->executeInputs(self::operation(self::GET), path: ['userid' => $userid]);
         return $result;
     }

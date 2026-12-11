@@ -9,11 +9,6 @@ final class RolesJson extends \MarketoSDK\Client
     private const array GET = [
         'method' => 'GET',
         'path' => '/userservice/management/v1/users/roles.json',
-        'errors' => [
-            401 => null,
-            403 => null,
-            404 => null,
-        ],
         'errorResponses' => [
             401 => [
                 'type' => null,
@@ -28,7 +23,7 @@ final class RolesJson extends \MarketoSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => '\\MarketoSDK\\Collections\\Userservice\\Management\\V1\\Users\\RolesJson\\Get\\UsersRolesJsonCollection',
+        'responseType' => '\\MarketoSDK\\Collections\\ResponseOf\\RoleArray',
     ];
 
     /**
@@ -36,9 +31,9 @@ final class RolesJson extends \MarketoSDK\Client
      *
      * Retrieve list of all role records.  Required Permissions: Access User Management Api and Access Users
      */
-    public function get(): \MarketoSDK\Collections\Userservice\Management\V1\Users\RolesJson\Get\UsersRolesJsonCollection
+    public function get(): \MarketoSDK\Collections\ResponseOf\RoleArray
     {
-        /** @var \MarketoSDK\Collections\Userservice\Management\V1\Users\RolesJson\Get\UsersRolesJsonCollection $result */
+        /** @var \MarketoSDK\Collections\ResponseOf\RoleArray $result */
         $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }

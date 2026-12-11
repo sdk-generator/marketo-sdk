@@ -6,13 +6,7 @@ namespace MarketoSDK\Params\Query\Bulk\V1\Leads\ExportJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'batchSize' => 'batchSize',
-            'nextPageToken' => 'nextPageToken',
-            'status' => 'status',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'status' => 'multi',

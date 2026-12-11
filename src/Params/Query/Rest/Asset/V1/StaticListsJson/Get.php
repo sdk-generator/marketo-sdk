@@ -6,15 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\Asset\V1\StaticListsJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'earliestUpdatedAt' => 'earliestUpdatedAt',
-            'folder' => 'folder',
-            'latestUpdatedAt' => 'latestUpdatedAt',
-            'maxReturn' => 'maxReturn',
-            'offset' => 'offset',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'maxReturn' => [

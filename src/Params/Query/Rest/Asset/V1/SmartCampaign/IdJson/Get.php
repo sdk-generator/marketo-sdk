@@ -6,11 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\Asset\V1\SmartCampaign\IdJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'includeFlowSteps' => 'includeFlowSteps',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?bool $includeFlowSteps;
 

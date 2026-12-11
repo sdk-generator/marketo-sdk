@@ -41,11 +41,11 @@ final class Response extends \SDKGenerator\Runtime\DTO
     /**
      * Status filter for draft or approved versions
      */
-    public \MarketoSDK\Enums\Lp\TemplateGetContent\Response\StatusEnum $status;
+    public \MarketoSDK\Enums\Status\ContentResponseEnum $status;
     /**
      * Type of template to create. Defaults to freeForm
      */
-    public \MarketoSDK\Enums\Lp\TemplateGetContent\Response\TemplateTypeEnum $templateType;
+    public \MarketoSDK\Enums\TemplateTypeEnum $templateType;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -53,8 +53,8 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'content' => is_string($value) ? $this->content = $value : parent::assignMember($name, $value),
             'enableMunchkin' => is_bool($value) ? $this->enableMunchkin = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Lp\TemplateGetContent\Response\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'templateType' => is_string($value) ? $this->templateType = \MarketoSDK\Enums\Lp\TemplateGetContent\Response\TemplateTypeEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Status\ContentResponseEnum::from($value) : parent::assignMember($name, $value),
+            'templateType' => is_string($value) ? $this->templateType = \MarketoSDK\Enums\TemplateTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

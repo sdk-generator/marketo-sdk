@@ -11,7 +11,7 @@ class ContentDTO extends \SDKGenerator\Runtime\DTO
 {
     public \MarketoSDK\DTOs\Email\AppDataResponseDTO $appData;
     public string $appType;
-    public \MarketoSDK\Collections\Email\ContentDTO\AssociatedStatesCollection $associatedStates;
+    public \MarketoSDK\Collections\AssociatedStateArray $associatedStates;
     public string $description;
     public \MarketoSDK\DTOs\EditorContextDto $editorContext;
     public string $externalId;
@@ -31,7 +31,7 @@ class ContentDTO extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'appData' => $value instanceof \stdClass ? $this->appData = new \MarketoSDK\DTOs\Email\AppDataResponseDTO($value) : parent::assignMember($name, $value),
             'appType' => is_string($value) ? $this->appType = $value : parent::assignMember($name, $value),
-            'associatedStates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->associatedStates = new \MarketoSDK\Collections\Email\ContentDTO\AssociatedStatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\AssociatedStateDTO::class)) : parent::assignMember($name, $value),
+            'associatedStates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->associatedStates = new \MarketoSDK\Collections\AssociatedStateArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\AssociatedStateDTO::class)) : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'editorContext' => $value instanceof \stdClass ? $this->editorContext = new \MarketoSDK\DTOs\EditorContextDto($value) : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),

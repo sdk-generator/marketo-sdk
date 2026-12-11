@@ -47,7 +47,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
     }
     public string $dataType;
     public string $defaultValue;
-    public \MarketoSDK\DTOs\Lp\FormField\Response\MetaDataDTO $fieldMetaData;
+    public \stdClass $fieldMetaData;
     /**
      * Format: int32
      */
@@ -57,7 +57,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
             $this->fieldWidth = $value;
         }
     }
-    public \MarketoSDK\Collections\StringCollection $fields;
+    public \TypedArray\StringArray $fields;
     public bool $formPrefill;
     public string $hintText;
     public string $id;
@@ -93,7 +93,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
         }
     }
     public string $text;
-    public \MarketoSDK\DTOs\Lp\FormField\Response\ValidationMessageDTO $validationMessage;
+    public \stdClass $validationMessage;
     public \MarketoSDK\DTOs\Form\FieldVisibilityRule\Response $visibilityRules;
 
     protected function assignMember(string $name, mixed $value): void
@@ -104,7 +104,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'dataType' => is_string($value) ? $this->dataType = $value : parent::assignMember($name, $value),
             'defaultValue' => is_string($value) ? $this->defaultValue = $value : parent::assignMember($name, $value),
             'fieldWidth' => is_int($value) ? $this->fieldWidth = $value : parent::assignMember($name, $value),
-            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->fields = new \MarketoSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'fields' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->fields = $list : parent::assignMember($name, $value),
             'formPrefill' => is_bool($value) ? $this->formPrefill = $value : parent::assignMember($name, $value),
             'hintText' => is_string($value) ? $this->hintText = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),

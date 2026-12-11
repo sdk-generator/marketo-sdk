@@ -34,7 +34,7 @@ final class FieldPosition extends \SDKGenerator\Runtime\DTO
     /**
      * List of positions inside the fields. Only valid if the target is a fieldset
      */
-    public \MarketoSDK\Collections\ReArrangeRequest\PositionsCollection $fieldList;
+    public \MarketoSDK\Collections\Update\FieldPositionArray $fieldList;
     /**
      * Id of the field
      */
@@ -54,7 +54,7 @@ final class FieldPosition extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'columnNumber' => is_int($value) ? $this->columnNumber = $value : parent::assignMember($name, $value),
-            'fieldList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fieldList = new \MarketoSDK\Collections\ReArrangeRequest\PositionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Update\FieldPosition::class)) : parent::assignMember($name, $value),
+            'fieldList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fieldList = new \MarketoSDK\Collections\Update\FieldPositionArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Update\FieldPosition::class)) : parent::assignMember($name, $value),
             'fieldName' => is_string($value) ? $this->fieldName = $value : parent::assignMember($name, $value),
             'rowNumber' => is_int($value) ? $this->rowNumber = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

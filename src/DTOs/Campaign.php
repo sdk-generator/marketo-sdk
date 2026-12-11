@@ -70,7 +70,7 @@ final class Campaign extends \SDKGenerator\Runtime\DTO
     /**
      * Type of the Smart Campaign
      */
-    public \MarketoSDK\Enums\Campaign\TypeEnum $type;
+    public \MarketoSDK\Enums\Type\CampaignEnum $type;
     /**
      * Datetime when the campaign was most recently updated
      */
@@ -90,7 +90,7 @@ final class Campaign extends \SDKGenerator\Runtime\DTO
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'programId' => is_int($value) ? $this->programId = $value : parent::assignMember($name, $value),
             'programName' => is_string($value) ? $this->programName = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Campaign\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Type\CampaignEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'workspaceName' => is_string($value) ? $this->workspaceName = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -6,13 +6,7 @@ namespace MarketoSDK\Params\Query\Userservice\Management\V1\Users\AllusersJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'includeRoleWorkspace' => 'includeRoleWorkspace',
-            'pageOffset' => 'pageOffset',
-            'pageSize' => 'pageSize',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'pageOffset' => [

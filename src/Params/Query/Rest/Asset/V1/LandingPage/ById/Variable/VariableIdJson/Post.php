@@ -9,11 +9,8 @@ final class Post extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'value',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'value' => 'value',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'value' => [

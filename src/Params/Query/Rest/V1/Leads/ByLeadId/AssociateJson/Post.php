@@ -9,11 +9,8 @@ final class Post extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'cookie',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'cookie' => 'cookie',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public string $cookie;
 

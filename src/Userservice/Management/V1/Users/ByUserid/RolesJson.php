@@ -12,7 +12,7 @@ final class RolesJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Get roles and workspaces for a given user.  Required Permissions: Access User Management Api and Access Users
      */
-    public static function get(string $userid): \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection
+    public static function get(string $userid): \MarketoSDK\Collections\User\RoleWorkspaceArray
     {
         return self::client()->resource(\MarketoSDK\Resources\Userservice\Management\V1\Users\ByUserid\RolesJson::class)->get($userid);
     }

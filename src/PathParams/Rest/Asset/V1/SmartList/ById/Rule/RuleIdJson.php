@@ -4,21 +4,20 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\SmartList\ById\Rule;
 
-final class RuleIdJson extends \SDKGenerator\Runtime\DTO
+final class RuleIdJson extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'id',
         'ruleId',
     ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'id' => 'id',
-            'ruleId' => 'ruleId',
-        ],
-        'query' => [],
-        'header' => [],
-    ];
 
     public int $id;
     public int $ruleId;
+
+    public function __construct(int $id, int $ruleId)
+    {
+        $this->id = $id;
+        $this->ruleId = $ruleId;
+        $this->validateLevel('request');
+    }
 }

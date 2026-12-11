@@ -28,7 +28,7 @@ final class Identity extends \SDKGenerator\Runtime\DTO
     /**
      * The OAuth authentication method
      */
-    public \MarketoSDK\Enums\ResponseOf\Identity\TokenTypeEnum $token_type;
+    public \MarketoSDK\Enums\TokenTypeEnum $token_type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -36,7 +36,7 @@ final class Identity extends \SDKGenerator\Runtime\DTO
             'access_token' => is_string($value) ? $this->access_token = $value : parent::assignMember($name, $value),
             'expires_in' => is_int($value) ? $this->expires_in = $value : parent::assignMember($name, $value),
             'scope' => is_string($value) ? $this->scope = $value : parent::assignMember($name, $value),
-            'token_type' => is_string($value) ? $this->token_type = \MarketoSDK\Enums\ResponseOf\Identity\TokenTypeEnum::from($value) : parent::assignMember($name, $value),
+            'token_type' => is_string($value) ? $this->token_type = \MarketoSDK\Enums\TokenTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

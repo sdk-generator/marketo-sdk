@@ -96,11 +96,11 @@ final class Response extends \SDKGenerator\Runtime\DTO
     /**
      * Status filter for draft or approved versions
      */
-    public \MarketoSDK\Enums\Lp\Form\Response\StatusEnum $status;
+    public \MarketoSDK\Enums\Status\ContentResponseEnum $status;
     /**
      * List of thank you page behaviors for the form
      */
-    public \MarketoSDK\Collections\Lp\Form\Response\YouListCollection $thankYouList;
+    public \MarketoSDK\Collections\Form\ThankYouPageArray $thankYouList;
     /**
      * CSS theme for the form to use
      */
@@ -136,8 +136,8 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'locale' => is_string($value) ? $this->locale = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'progressiveProfiling' => is_bool($value) ? $this->progressiveProfiling = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Lp\Form\Response\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'thankYouList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->thankYouList = new \MarketoSDK\Collections\Lp\Form\Response\YouListCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Form\ThankYouPageDTO::class)) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Status\ContentResponseEnum::from($value) : parent::assignMember($name, $value),
+            'thankYouList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->thankYouList = new \MarketoSDK\Collections\Form\ThankYouPageArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Form\ThankYouPageDTO::class)) : parent::assignMember($name, $value),
             'theme' => is_string($value) ? $this->theme = $value : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),

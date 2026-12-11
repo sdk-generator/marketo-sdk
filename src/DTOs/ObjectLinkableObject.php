@@ -19,7 +19,7 @@ final class ObjectLinkableObject extends \SDKGenerator\Runtime\DTO
     /**
      * List of fields available on the link object
      */
-    public \MarketoSDK\Collections\ObjectLinkableObject\FieldsCollection $fields;
+    public \MarketoSDK\Collections\ObjectLinkableObjectFieldArray $fields;
     /**
      * Link object API name
      */
@@ -29,7 +29,7 @@ final class ObjectLinkableObject extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
-            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \MarketoSDK\Collections\ObjectLinkableObject\FieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\ObjectLinkableObjectField::class)) : parent::assignMember($name, $value),
+            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \MarketoSDK\Collections\ObjectLinkableObjectFieldArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\ObjectLinkableObjectField::class)) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -6,13 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\V1\Leads\ByLeadId\MergeJson;
 
 final class Post extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'leadId' => 'leadId',
-            'leadIds' => 'leadIds',
-            'mergeInCRM' => 'mergeInCRM',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'leadIds' => 'multi',

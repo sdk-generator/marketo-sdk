@@ -17,14 +17,5 @@ final class Post extends \SDKGenerator\Runtime\FormBody
     /**
      * How rules are combined
      */
-    public \MarketoSDK\Enums\Rest\Asset\V1\SmartList\ById\FilterLogicJson\Post\MatchTypeEnum $matchType;
-
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'customRuleLogic' => is_string($value) ? $this->customRuleLogic = $value : parent::assignMember($name, $value),
-            'matchType' => is_string($value) ? $this->matchType = \MarketoSDK\Enums\Rest\Asset\V1\SmartList\ById\FilterLogicJson\Post\MatchTypeEnum::from($value) : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
+    public \MarketoSDK\Enums\FilterMatchTypeEnum $matchType;
 }

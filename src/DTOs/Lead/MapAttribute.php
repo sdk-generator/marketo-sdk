@@ -10,13 +10,6 @@ final class MapAttribute extends \SDKGenerator\Runtime\DTO
         'name',
     ];
 
-    protected const array PROPERTY_MAP = [
-        'readOnly' => 'readOnly_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'readOnly_' => 'readOnly',
-    ];
-
     /**
      * Name of the attribute
      */
@@ -25,13 +18,13 @@ final class MapAttribute extends \SDKGenerator\Runtime\DTO
      * Whether the attribute is read only
      * Example: false
      */
-    public bool $readOnly_;
+    public bool $readOnly;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'readOnly' => is_bool($value) ? $this->readOnly_ = $value : parent::assignMember($name, $value),
+            'readOnly' => is_bool($value) ? $this->readOnly = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

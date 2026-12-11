@@ -9,11 +9,6 @@ final class WorkspacesJson extends \MarketoSDK\Client
     private const array GET = [
         'method' => 'GET',
         'path' => '/userservice/management/v1/users/workspaces.json',
-        'errors' => [
-            401 => null,
-            403 => null,
-            404 => null,
-        ],
         'errorResponses' => [
             401 => [
                 'type' => null,
@@ -28,7 +23,7 @@ final class WorkspacesJson extends \MarketoSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => '\\MarketoSDK\\Collections\\Userservice\\Management\\V1\\Users\\WorkspacesJson\\Get\\UsersWorkspacesJsonCollection',
+        'responseType' => '\\MarketoSDK\\Collections\\ResponseOf\\WorkspaceArray',
     ];
 
     /**
@@ -36,9 +31,9 @@ final class WorkspacesJson extends \MarketoSDK\Client
      *
      * Retrieve list of workspace records.  Required Permissions: Access User Management Api and Access Users
      */
-    public function get(): \MarketoSDK\Collections\Userservice\Management\V1\Users\WorkspacesJson\Get\UsersWorkspacesJsonCollection
+    public function get(): \MarketoSDK\Collections\ResponseOf\WorkspaceArray
     {
-        /** @var \MarketoSDK\Collections\Userservice\Management\V1\Users\WorkspacesJson\Get\UsersWorkspacesJsonCollection $result */
+        /** @var \MarketoSDK\Collections\ResponseOf\WorkspaceArray $result */
         $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }

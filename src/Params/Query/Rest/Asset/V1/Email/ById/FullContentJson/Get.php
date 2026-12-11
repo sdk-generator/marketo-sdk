@@ -6,13 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\Asset\V1\Email\ById\FullContentJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'leadId' => 'leadId',
-            'status' => 'status',
-            'type' => 'type',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'leadId' => [
@@ -26,10 +20,10 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->leadId = $value;
         }
     }
-    public ?\MarketoSDK\Enums\Rest\Asset\V1\Email\ById\FullContentJson\Get\Query\QueryStatusEnum $status;
-    public ?\MarketoSDK\Enums\Rest\Asset\V1\Email\ById\FullContentJson\Get\Query\QueryTypeEnum $type;
+    public ?\MarketoSDK\Enums\Status\ContentResponseEnum $status;
+    public ?\MarketoSDK\Enums\Type\FullContentJsonEnum $type;
 
-    public function __construct(int|null|\SDKGenerator\Runtime\Omitted $leadId = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Rest\Asset\V1\Email\ById\FullContentJson\Get\Query\QueryStatusEnum|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Rest\Asset\V1\Email\ById\FullContentJson\Get\Query\QueryTypeEnum|null|\SDKGenerator\Runtime\Omitted $type = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(int|null|\SDKGenerator\Runtime\Omitted $leadId = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Status\ContentResponseEnum|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Type\FullContentJsonEnum|null|\SDKGenerator\Runtime\Omitted $type = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($leadId !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->leadId = $leadId;

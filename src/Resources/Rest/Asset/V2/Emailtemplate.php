@@ -13,9 +13,6 @@ final class Emailtemplate extends \MarketoSDK\Client
             200,
             'default',
         ],
-        'errors' => [
-            'default' => '\\MarketoSDK\\DTOs\\ErrorResponse',
-        ],
         'errorResponses' => [
             'default' => [
                 'type' => '\\MarketoSDK\\DTOs\\ErrorResponse',
@@ -64,9 +61,6 @@ final class Emailtemplate extends \MarketoSDK\Client
         'success' => [
             200,
             'default',
-        ],
-        'errors' => [
-            'default' => '\\MarketoSDK\\DTOs\\ErrorResponse',
         ],
         'errorResponses' => [
             'default' => [

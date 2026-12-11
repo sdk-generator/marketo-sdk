@@ -13,17 +13,10 @@ final class FolderResponse extends \SDKGenerator\Runtime\DTO
         'id',
         'isArchive',
         'name',
-        'parent_',
+        'parent',
         'path',
         'updatedAt',
         'url',
-    ];
-
-    protected const array PROPERTY_MAP = [
-        'parent' => 'parent_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'parent_' => 'parent',
     ];
 
     protected const array VALIDATION = [
@@ -60,7 +53,7 @@ final class FolderResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Type of folder
      */
-    public \MarketoSDK\Enums\FolderResponse\FolderTypeEnum $folderType;
+    public \MarketoSDK\Enums\FolderType\FolderResponseEnum $folderType;
     /**
      * Id of the folder
      * Format: int32
@@ -86,7 +79,7 @@ final class FolderResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Parent folder reference
      */
-    public \MarketoSDK\DTOs\Folder $parent_;
+    public \MarketoSDK\DTOs\Folder $parent;
     /**
      * Path of the folder
      */
@@ -112,12 +105,12 @@ final class FolderResponse extends \SDKGenerator\Runtime\DTO
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'folderId' => $value instanceof \stdClass ? $this->folderId = new \MarketoSDK\DTOs\Folder($value) : parent::assignMember($name, $value),
-            'folderType' => is_string($value) ? $this->folderType = \MarketoSDK\Enums\FolderResponse\FolderTypeEnum::from($value) : parent::assignMember($name, $value),
+            'folderType' => is_string($value) ? $this->folderType = \MarketoSDK\Enums\FolderType\FolderResponseEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'isArchive' => is_bool($value) ? $this->isArchive = $value : parent::assignMember($name, $value),
             'isSystem' => is_bool($value) ? $this->isSystem = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'parent' => $value instanceof \stdClass ? $this->parent_ = new \MarketoSDK\DTOs\Folder($value) : parent::assignMember($name, $value),
+            'parent' => $value instanceof \stdClass ? $this->parent = new \MarketoSDK\DTOs\Folder($value) : parent::assignMember($name, $value),
             'path' => is_string($value) ? $this->path = $value : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),

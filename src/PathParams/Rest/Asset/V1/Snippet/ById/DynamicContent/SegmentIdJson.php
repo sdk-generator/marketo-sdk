@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Snippet\ById\DynamicContent;
 
-final class SegmentIdJson extends \SDKGenerator\Runtime\DTO
+final class SegmentIdJson extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'id',
         'segmentId',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'id' => 'id',
-            'segmentId' => 'segmentId',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -39,5 +31,12 @@ final class SegmentIdJson extends \SDKGenerator\Runtime\DTO
             $this->assigning('segmentId', $value);
             $this->segmentId = $value;
         }
+    }
+
+    public function __construct(int $id, int $segmentId)
+    {
+        $this->id = $id;
+        $this->segmentId = $segmentId;
+        $this->validateLevel('request');
     }
 }
