@@ -6,11 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\V1\Lists\ByListId\LeadsJson;
 
 final class Post extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'id' => 'id',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'id' => 'multi',

@@ -6,15 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\Asset\V1\FoldersJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'maxDepth' => 'maxDepth',
-            'maxReturn' => 'maxReturn',
-            'offset' => 'offset',
-            'root' => 'root',
-            'workSpace' => 'workSpace',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'maxDepth' => [

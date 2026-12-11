@@ -6,12 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\V1\Customobjects\SchemaJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'names' => 'names',
-            'state' => 'state',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'names' => 'multi',
@@ -28,12 +23,12 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
 
     /** @var list<string>|null */
     public ?array $names;
-    public ?\MarketoSDK\Enums\Rest\V1\Customobjects\SchemaJson\Get\Query\QueryStateEnum $state;
+    public ?\MarketoSDK\Enums\StateEnum $state;
 
     /**
      * @param list<string>|null|\SDKGenerator\Runtime\Omitted $names
      */
-    public function __construct(array|null|\SDKGenerator\Runtime\Omitted $names = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Rest\V1\Customobjects\SchemaJson\Get\Query\QueryStateEnum|null|\SDKGenerator\Runtime\Omitted $state = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(array|null|\SDKGenerator\Runtime\Omitted $names = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\StateEnum|null|\SDKGenerator\Runtime\Omitted $state = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($names !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->names = $names;

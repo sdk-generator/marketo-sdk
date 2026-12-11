@@ -61,7 +61,7 @@ final class ListConditions extends \SDKGenerator\Runtime\DTO
     /**
      * List of values
      */
-    public \MarketoSDK\Collections\StringCollection $values;
+    public \TypedArray\StringArray $values;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -74,7 +74,7 @@ final class ListConditions extends \SDKGenerator\Runtime\DTO
             'isError' => is_bool($value) ? $this->isError = $value : parent::assignMember($name, $value),
             'isPrimary' => is_bool($value) ? $this->isPrimary = $value : parent::assignMember($name, $value),
             'operator' => is_string($value) ? $this->operator = $value : parent::assignMember($name, $value),
-            'values' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->values = new \MarketoSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'values' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->values = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

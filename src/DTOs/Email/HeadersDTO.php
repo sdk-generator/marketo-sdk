@@ -13,7 +13,7 @@ final class HeadersDTO extends \SDKGenerator\Runtime\DTO
         'subject',
     ];
 
-    public \MarketoSDK\Collections\StringCollection $ccEmails;
+    public \TypedArray\StringArray $ccEmails;
     public string $fromEmail;
     public string $fromName;
     public string $preheader;
@@ -23,7 +23,7 @@ final class HeadersDTO extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'ccEmails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->ccEmails = new \MarketoSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'ccEmails' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->ccEmails = $list : parent::assignMember($name, $value),
             'fromEmail' => is_string($value) ? $this->fromEmail = $value : parent::assignMember($name, $value),
             'fromName' => is_string($value) ? $this->fromName = $value : parent::assignMember($name, $value),
             'preheader' => is_string($value) ? $this->preheader = $value : parent::assignMember($name, $value),

@@ -23,7 +23,7 @@ final class ActivityType extends \SDKGenerator\Runtime\DTO
     /**
      * List of secondary attributes of the type
      */
-    public \MarketoSDK\Collections\ActivityType\AttributesCollection $attributes;
+    public \MarketoSDK\Collections\ActivityTypeAttributeArray $attributes;
     /**
      * Description of the activity type
      */
@@ -51,7 +51,7 @@ final class ActivityType extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'apiName' => is_string($value) ? $this->apiName = $value : parent::assignMember($name, $value),
-            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \MarketoSDK\Collections\ActivityType\AttributesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\ActivityTypeAttribute::class)) : parent::assignMember($name, $value),
+            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \MarketoSDK\Collections\ActivityTypeAttributeArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\ActivityTypeAttribute::class)) : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),

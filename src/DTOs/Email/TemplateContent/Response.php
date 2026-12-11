@@ -35,14 +35,14 @@ final class Response extends \SDKGenerator\Runtime\DTO
     /**
      * Status filter for draft or approved versions
      */
-    public \MarketoSDK\Enums\Email\TemplateContent\Response\StatusEnum $status;
+    public \MarketoSDK\Enums\Status\ContentResponseEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'content' => is_string($value) ? $this->content = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Email\TemplateContent\Response\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Status\ContentResponseEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

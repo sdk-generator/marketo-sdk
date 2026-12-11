@@ -21,13 +21,13 @@ final class ThankYouPageResponse extends \SDKGenerator\Runtime\DTO
             $this->id = $value;
         }
     }
-    public \MarketoSDK\Collections\Lp\Form\Response\YouListCollection $thankYouList;
+    public \MarketoSDK\Collections\Form\ThankYouPageArray $thankYouList;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'thankYouList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->thankYouList = new \MarketoSDK\Collections\Lp\Form\Response\YouListCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Form\ThankYouPageDTO::class)) : parent::assignMember($name, $value),
+            'thankYouList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->thankYouList = new \MarketoSDK\Collections\Form\ThankYouPageArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Form\ThankYouPageDTO::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

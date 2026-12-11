@@ -9,12 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'name',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'includeFlowSteps' => 'includeFlowSteps',
-            'name' => 'name',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?bool $includeFlowSteps;
     public string $name;

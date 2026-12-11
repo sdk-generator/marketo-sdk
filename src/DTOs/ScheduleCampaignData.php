@@ -18,14 +18,14 @@ final class ScheduleCampaignData extends \SDKGenerator\Runtime\DTO
     /**
      * List of my tokens to replace during the run of the target campaign. The tokens must be available in a parent program or folder to be replaced during the run
      */
-    public \MarketoSDK\Collections\ScheduleCampaignData\TokensCollection $tokens;
+    public \MarketoSDK\Collections\TokenArray $tokens;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'cloneToProgramName' => is_string($value) ? $this->cloneToProgramName = $value : parent::assignMember($name, $value),
             'runAt' => is_string($value) ? $this->runAt = $value : parent::assignMember($name, $value),
-            'tokens' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tokens = new \MarketoSDK\Collections\ScheduleCampaignData\TokensCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Token::class)) : parent::assignMember($name, $value),
+            'tokens' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tokens = new \MarketoSDK\Collections\TokenArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Token::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

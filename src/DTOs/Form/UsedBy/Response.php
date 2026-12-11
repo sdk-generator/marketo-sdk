@@ -26,7 +26,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
     /**
      * Status filter for draft or approved versions
      */
-    public \MarketoSDK\Enums\Form\UsedBy\Response\StatusEnum $status;
+    public \MarketoSDK\Enums\Status\ContentResponseEnum $status;
     /**
      * Type of asset
      */
@@ -42,7 +42,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Form\UsedBy\Response\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Status\ContentResponseEnum::from($value) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = $value : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -9,15 +9,12 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'type',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'type' => 'type',
-        ],
-    ];
 
-    public \MarketoSDK\Enums\Rest\Asset\V1\Folder\IdJson\Get\Query\QueryTypeEnum $type;
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
-    public function __construct(\MarketoSDK\Enums\Rest\Asset\V1\Folder\IdJson\Get\Query\QueryTypeEnum $type)
+    public \MarketoSDK\Enums\FolderType\TokenRequestEnum $type;
+
+    public function __construct(\MarketoSDK\Enums\FolderType\TokenRequestEnum $type)
     {
         $this->type = $type;
         $this->validateLevel('request');

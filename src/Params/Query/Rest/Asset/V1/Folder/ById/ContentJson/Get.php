@@ -9,13 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'type',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'maxReturn' => 'maxReturn',
-            'offset' => 'offset',
-            'type' => 'type',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'maxReturn' => [
@@ -38,9 +33,9 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->offset = $value;
         }
     }
-    public \MarketoSDK\Enums\Rest\Asset\V1\Folder\ById\ContentJson\Get\Query\QueryTypeEnum $type;
+    public \MarketoSDK\Enums\FolderType\TokenRequestEnum $type;
 
-    public function __construct(\MarketoSDK\Enums\Rest\Asset\V1\Folder\ById\ContentJson\Get\Query\QueryTypeEnum $type, int|null|\SDKGenerator\Runtime\Omitted $maxReturn = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\MarketoSDK\Enums\FolderType\TokenRequestEnum $type, int|null|\SDKGenerator\Runtime\Omitted $maxReturn = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($maxReturn !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->maxReturn = $maxReturn;

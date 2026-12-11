@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Form\ByFormId\Field\ByFieldId;
 
-final class VisibilityJson extends \SDKGenerator\Runtime\DTO
+final class VisibilityJson extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'fieldId',
         'formId',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'fieldId' => 'fieldId',
-            'formId' => 'formId',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -31,5 +23,12 @@ final class VisibilityJson extends \SDKGenerator\Runtime\DTO
             $this->assigning('formId', $value);
             $this->formId = $value;
         }
+    }
+
+    public function __construct(string $fieldId, int $formId)
+    {
+        $this->fieldId = $fieldId;
+        $this->formId = $formId;
+        $this->validateLevel('request');
     }
 }

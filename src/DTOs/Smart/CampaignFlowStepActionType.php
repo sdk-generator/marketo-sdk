@@ -17,7 +17,7 @@ final class CampaignFlowStepActionType extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \MarketoSDK\Collections\Smart\CampaignFlowStepActionType\ConstraintsCollection $constraints;
+    public \MarketoSDK\Collections\RuleConstraintArray $constraints;
     /**
      * Id of the flow step action type
      * Format: int32
@@ -36,7 +36,7 @@ final class CampaignFlowStepActionType extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'constraints' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->constraints = new \MarketoSDK\Collections\Smart\CampaignFlowStepActionType\ConstraintsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\RuleConstraint::class)) : parent::assignMember($name, $value),
+            'constraints' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->constraints = new \MarketoSDK\Collections\RuleConstraintArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\RuleConstraint::class)) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

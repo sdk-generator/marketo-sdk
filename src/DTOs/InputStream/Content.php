@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\InputStream;
 final class Content extends \SDKGenerator\Runtime\DTO
 {
     public string $contentType;
-    public \MarketoSDK\DTOs\InputStream $inputStream;
+    public \stdClass $inputStream;
 
     protected function assignMember(string $name, mixed $value): void
     {

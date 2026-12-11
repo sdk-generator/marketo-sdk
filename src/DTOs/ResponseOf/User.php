@@ -49,7 +49,7 @@ final class User extends \SDKGenerator\Runtime\DTO
     /**
      * Array of errors that occurred if the request was unsuccessful
      */
-    public \MarketoSDK\Collections\CustomActivity\ErrorsCollection $errors;
+    public \MarketoSDK\Collections\ErrorArray $errors;
     /**
      * Date and time when user login expires.  Example: yyyy-MM-dd'T'HH:mm:ss.SSS't'Z
      * Example: "yyyy-MM-dd'T'HH:mm:ss.SSS't'Z"
@@ -110,7 +110,7 @@ final class User extends \SDKGenerator\Runtime\DTO
      * Whether user has opted in
      */
     public bool $optedIn;
-    public \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection $userRoleWorkspaces;
+    public \MarketoSDK\Collections\User\RoleWorkspaceArray $userRoleWorkspaces;
     /**
      * Marketo Identity users should use an email address. Adobe Identity users should use the generated GUID.
      */
@@ -121,7 +121,7 @@ final class User extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'apiOnly' => is_bool($value) ? $this->apiOnly = $value : parent::assignMember($name, $value),
             'emailAddress' => is_string($value) ? $this->emailAddress = $value : parent::assignMember($name, $value),
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\CustomActivity\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\ErrorArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
             'expiresAt' => is_string($value) ? $this->expiresAt = $value : parent::assignMember($name, $value),
             'failedDeviceCode' => is_int($value) ? $this->failedDeviceCode = $value : parent::assignMember($name, $value),
             'failedLogins' => is_int($value) ? $this->failedLogins = $value : parent::assignMember($name, $value),
@@ -132,7 +132,7 @@ final class User extends \SDKGenerator\Runtime\DTO
             'lastName' => is_string($value) ? $this->lastName = $value : parent::assignMember($name, $value),
             'lockedReason' => is_string($value) ? $this->lockedReason = $value : parent::assignMember($name, $value),
             'optedIn' => is_bool($value) ? $this->optedIn = $value : parent::assignMember($name, $value),
-            'userRoleWorkspaces' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->userRoleWorkspaces = new \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\User\RoleWorkspace::class)) : parent::assignMember($name, $value),
+            'userRoleWorkspaces' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->userRoleWorkspaces = new \MarketoSDK\Collections\User\RoleWorkspaceArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\User\RoleWorkspace::class)) : parent::assignMember($name, $value),
             'userid' => is_string($value) ? $this->userid = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

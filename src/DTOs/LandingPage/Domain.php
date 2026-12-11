@@ -18,13 +18,13 @@ final class Domain extends \SDKGenerator\Runtime\DTO
     /**
      * Specifies type of hostname
      */
-    public \MarketoSDK\Enums\LandingPage\Domain\TypeEnum $type;
+    public \MarketoSDK\Enums\Type\PageDomainEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'hostname' => is_string($value) ? $this->hostname = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\LandingPage\Domain\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Type\PageDomainEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

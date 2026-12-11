@@ -14,7 +14,7 @@ final class ChangeLeadProgramStatusRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of leads for input
      */
-    public \MarketoSDK\Collections\ChangeLeadProgramStatusRequest\InputCollection $input;
+    public \MarketoSDK\Collections\Lead\LookupInputDataArray $input;
     /**
      * Program status of the record. Permissible values can be retrieve from the Get Channel by Name API for the designated program's channel
      */
@@ -23,7 +23,7 @@ final class ChangeLeadProgramStatusRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\ChangeLeadProgramStatusRequest\InputCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Lead\LookupInputData::class)) : parent::assignMember($name, $value),
+            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\Lead\LookupInputDataArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Lead\LookupInputData::class)) : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

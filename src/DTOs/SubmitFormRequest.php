@@ -33,7 +33,7 @@ final class SubmitFormRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Single array item that contains form fields and visitor data to use during a form submittal
      */
-    public \MarketoSDK\Collections\SubmitFormRequest\InputCollection $input;
+    public \MarketoSDK\Collections\FormArray $input;
     /**
      * Id of the program to add lead and/or program member custom fields to
      * Format: int32
@@ -49,7 +49,7 @@ final class SubmitFormRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'formId' => is_int($value) ? $this->formId = $value : parent::assignMember($name, $value),
-            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\SubmitFormRequest\InputCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Form::class)) : parent::assignMember($name, $value),
+            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\FormArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Form::class)) : parent::assignMember($name, $value),
             'programId' => is_int($value) ? $this->programId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

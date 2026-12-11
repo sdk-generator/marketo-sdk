@@ -6,12 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\V1\Leads\Schema\FieldsJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'batchSize' => 'batchSize',
-            'nextPageToken' => 'nextPageToken',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'batchSize' => [

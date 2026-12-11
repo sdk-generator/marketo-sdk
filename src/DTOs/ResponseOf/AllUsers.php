@@ -35,7 +35,7 @@ final class AllUsers extends \SDKGenerator\Runtime\DTO
     /**
      * Array of errors that occurred if the request was unsuccessful
      */
-    public \MarketoSDK\Collections\CustomActivity\ErrorsCollection $errors;
+    public \MarketoSDK\Collections\ErrorArray $errors;
     /**
      * User first name
      */
@@ -57,7 +57,7 @@ final class AllUsers extends \SDKGenerator\Runtime\DTO
     /**
      * Role and workspace assignments for the user.  Only included when includeRoleWorkspace is true.  Requires the Access Roles permission
      */
-    public \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection $userRoleWorkspaces;
+    public \MarketoSDK\Collections\User\RoleWorkspaceArray $userRoleWorkspaces;
     /**
      * Marketo Identity users should use an email address. Adobe Identity users should use the generated GUID.
      */
@@ -68,11 +68,11 @@ final class AllUsers extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'apiOnly' => is_bool($value) ? $this->apiOnly = $value : parent::assignMember($name, $value),
             'emailAddress' => is_string($value) ? $this->emailAddress = $value : parent::assignMember($name, $value),
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\CustomActivity\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\ErrorArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
             'firstName' => is_string($value) ? $this->firstName = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'lastName' => is_string($value) ? $this->lastName = $value : parent::assignMember($name, $value),
-            'userRoleWorkspaces' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->userRoleWorkspaces = new \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\User\RoleWorkspace::class)) : parent::assignMember($name, $value),
+            'userRoleWorkspaces' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->userRoleWorkspaces = new \MarketoSDK\Collections\User\RoleWorkspaceArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\User\RoleWorkspace::class)) : parent::assignMember($name, $value),
             'userid' => is_string($value) ? $this->userid = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

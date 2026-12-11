@@ -22,7 +22,7 @@ final class Attribute extends \SDKGenerator\Runtime\DTO
     /**
      * Value of the attribute
      */
-    public \MarketoSDK\DTOs\Attribute\ValueDTO $value;
+    public \stdClass $value;
 
     protected function assignMember(string $name, mixed $value): void
     {

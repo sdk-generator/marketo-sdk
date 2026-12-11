@@ -9,17 +9,13 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'name',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'name' => 'name',
-            'status' => 'status',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public string $name;
-    public ?\MarketoSDK\Enums\Rest\Asset\V1\EmailTemplate\ByNameJson\Get\Query\QueryStatusEnum $status;
+    public ?\MarketoSDK\Enums\Status\ContentResponseEnum $status;
 
-    public function __construct(string $name, \MarketoSDK\Enums\Rest\Asset\V1\EmailTemplate\ByNameJson\Get\Query\QueryStatusEnum|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string $name, \MarketoSDK\Enums\Status\ContentResponseEnum|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value)
     {
         $this->name = $name;
         if ($status !== \SDKGenerator\Runtime\Omitted::Value) {

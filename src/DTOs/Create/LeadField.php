@@ -18,7 +18,7 @@ final class LeadField extends \SDKGenerator\Runtime\DTO
     /**
      * Datatype of the field
      */
-    public \MarketoSDK\Enums\Create\LeadField\DataTypeEnum $dataType;
+    public \MarketoSDK\Enums\DataType\LeadFieldEnum $dataType;
     /**
      * Description of the field. Default is no description
      */
@@ -50,7 +50,7 @@ final class LeadField extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'dataType' => is_string($value) ? $this->dataType = \MarketoSDK\Enums\Create\LeadField\DataTypeEnum::from($value) : parent::assignMember($name, $value),
+            'dataType' => is_string($value) ? $this->dataType = \MarketoSDK\Enums\DataType\LeadFieldEnum::from($value) : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
             'isHidden' => is_bool($value) ? $this->isHidden = $value : parent::assignMember($name, $value),

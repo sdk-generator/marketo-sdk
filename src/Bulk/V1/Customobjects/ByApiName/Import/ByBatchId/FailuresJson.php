@@ -12,7 +12,7 @@ final class FailuresJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Returns the list of failures for the import batch job. Required Permissions: Read-Write Custom Object
      */
-    public static function get(\MarketoSDK\PathParams\Bulk\V1\Customobjects\ByApiName\Import\ByBatchId\FailuresJson $identifier): \MarketoSDK\DTOs\ObservableOfInputStreamContent
+    public static function get(\MarketoSDK\PathParams\Bulk\V1\Customobjects\ByApiName\Import\ByBatchId\FailuresJson $identifier): \stdClass
     {
         return self::client()->resource(\MarketoSDK\Resources\Bulk\V1\Customobjects\ByApiName\Import\ByBatchId\FailuresJson::class)->get($identifier);
     }

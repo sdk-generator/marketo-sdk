@@ -19,7 +19,7 @@ final class Type extends \SDKGenerator\Runtime\DTO
     /**
      * List of attributes for the activity type. May only be added or update through Create or Update Custom Activity Type Attributes
      */
-    public \MarketoSDK\Collections\CustomActivity\Type\AttributesCollection $attributes;
+    public \MarketoSDK\Collections\CustomActivity\TypeAttributeArray $attributes;
     /**
      * Datetime when the activity type was created
      */
@@ -52,7 +52,7 @@ final class Type extends \SDKGenerator\Runtime\DTO
     /**
      * State of the activity type
      */
-    public \MarketoSDK\Enums\CustomActivity\Type\StatusEnum $status;
+    public \MarketoSDK\Enums\Status\ActivityTypeEnum $status;
     /**
      * Human-readable name for the associated trigger of the activity type. Required on creation
      */
@@ -66,14 +66,14 @@ final class Type extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'apiName' => is_string($value) ? $this->apiName = $value : parent::assignMember($name, $value),
-            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \MarketoSDK\Collections\CustomActivity\Type\AttributesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\CustomActivity\TypeAttribute::class)) : parent::assignMember($name, $value),
+            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \MarketoSDK\Collections\CustomActivity\TypeAttributeArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\CustomActivity\TypeAttribute::class)) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'filterName' => is_string($value) ? $this->filterName = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'primaryAttribute' => $value instanceof \stdClass ? $this->primaryAttribute = new \MarketoSDK\DTOs\CustomActivity\TypeAttribute($value) : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\CustomActivity\Type\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Status\ActivityTypeEnum::from($value) : parent::assignMember($name, $value),
             'triggerName' => is_string($value) ? $this->triggerName = $value : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

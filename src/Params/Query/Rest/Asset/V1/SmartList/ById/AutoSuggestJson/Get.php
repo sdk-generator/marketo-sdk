@@ -10,13 +10,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'optionTypeId',
         'ruleTypeId',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'optionTypeId' => 'optionTypeId',
-            'primaryAttributeValue' => 'primaryAttributeValue',
-            'ruleTypeId' => 'ruleTypeId',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public string $optionTypeId;
     public ?string $primaryAttributeValue;

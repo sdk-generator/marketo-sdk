@@ -39,7 +39,7 @@ final class ObjectDependentAsset extends \SDKGenerator\Runtime\DTO
     /**
      * List of associated fields
      */
-    public \MarketoSDK\Collections\StringCollection $usedFields;
+    public \TypedArray\StringArray $usedFields;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -47,7 +47,7 @@ final class ObjectDependentAsset extends \SDKGenerator\Runtime\DTO
             'assetId' => is_int($value) ? $this->assetId = $value : parent::assignMember($name, $value),
             'assetName' => is_string($value) ? $this->assetName = $value : parent::assignMember($name, $value),
             'assetType' => is_string($value) ? $this->assetType = $value : parent::assignMember($name, $value),
-            'usedFields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->usedFields = new \MarketoSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'usedFields' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->usedFields = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

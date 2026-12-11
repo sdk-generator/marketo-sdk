@@ -6,14 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\Asset\V1\FormsJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'folder' => 'folder',
-            'maxReturn' => 'maxReturn',
-            'offset' => 'offset',
-            'status' => 'status',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'maxReturn' => [
@@ -29,9 +22,9 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         }
     }
     public ?string $offset;
-    public ?\MarketoSDK\Enums\Rest\Asset\V1\FormsJson\Get\Query\QueryStatusEnum $status;
+    public ?\MarketoSDK\Enums\Status\ContentResponseEnum $status;
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $folder = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $maxReturn = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Rest\Asset\V1\FormsJson\Get\Query\QueryStatusEnum|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $folder = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $maxReturn = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Status\ContentResponseEnum|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($folder !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->folder = $folder;

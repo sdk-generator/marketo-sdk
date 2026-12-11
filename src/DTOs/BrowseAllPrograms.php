@@ -50,11 +50,11 @@ final class BrowseAllPrograms extends \SDKGenerator\Runtime\DTO
     /**
      * Status of the program. Only valid for Email and engagement program types.
      */
-    public \MarketoSDK\Enums\BrowseAllPrograms\StatusEnum $status;
+    public \MarketoSDK\Enums\Status\AllProgramsEnum $status;
     /**
      * Type of the program
      */
-    public \MarketoSDK\Enums\BrowseAllPrograms\TypeEnum $type;
+    public \MarketoSDK\Enums\Type\AllProgramsEnum $type;
     /**
      * Datetime the asset was most recently updated
      * Format: date-time
@@ -80,8 +80,8 @@ final class BrowseAllPrograms extends \SDKGenerator\Runtime\DTO
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'sfdcId' => is_string($value) ? $this->sfdcId = $value : parent::assignMember($name, $value),
             'sfdcName' => is_string($value) ? $this->sfdcName = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\BrowseAllPrograms\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\BrowseAllPrograms\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Status\AllProgramsEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Type\AllProgramsEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             'workspace' => is_string($value) ? $this->workspace = $value : parent::assignMember($name, $value),

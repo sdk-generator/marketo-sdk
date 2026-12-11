@@ -10,29 +10,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'access_token',
         'workspaceId',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'access_token' => 'access_token',
-            'createdAtEnd' => 'createdAtEnd',
-            'createdAtStart' => 'createdAtStart',
-            'folderId' => 'folderId',
-            'folderType' => 'folderType',
-            'includeArchived' => 'includeArchived',
-            'isCreatedByMe' => 'isCreatedByMe',
-            'isModifiedByMe' => 'isModifiedByMe',
-            'isValueNonNullable' => 'isValueNonNullable',
-            'modifiedAtEnd' => 'modifiedAtEnd',
-            'modifiedAtStart' => 'modifiedAtStart',
-            'name' => 'name',
-            'pageIndex' => 'pageIndex',
-            'pageSize' => 'pageSize',
-            'scriptEngine' => 'scriptEngine',
-            'sortKey' => 'sortKey',
-            'sortOrder' => 'sortOrder',
-            'status' => 'status',
-            'workspaceId' => 'workspaceId',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'status' => 'multi',
@@ -57,7 +36,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public ?string $createdAtEnd;
     public ?string $createdAtStart;
     public ?string $folderId;
-    public ?\MarketoSDK\Enums\Rest\Asset\V2\Emailtemplate\Filter\Get\Query\FolderTypeEnum $folderType;
+    public ?\MarketoSDK\Enums\FolderType\TokenRequestEnum $folderType;
     public ?bool $includeArchived;
     public ?bool $isCreatedByMe;
     public ?bool $isModifiedByMe;
@@ -79,7 +58,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     }
     public ?string $scriptEngine;
     public ?string $sortKey;
-    public ?\MarketoSDK\Enums\Rest\Asset\V2\Emailtemplate\Filter\Get\Query\SortOrderEnum $sortOrder;
+    public ?\MarketoSDK\Enums\SortOrderEnum $sortOrder;
     /** @var list<string>|null */
     public ?array $status;
     public string $workspaceId;
@@ -87,7 +66,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     /**
      * @param list<string>|null|\SDKGenerator\Runtime\Omitted $status
      */
-    public function __construct(string $access_token, string $workspaceId, string|null|\SDKGenerator\Runtime\Omitted $createdAtEnd = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdAtStart = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $folderId = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Rest\Asset\V2\Emailtemplate\Filter\Get\Query\FolderTypeEnum|null|\SDKGenerator\Runtime\Omitted $folderType = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $includeArchived = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $isCreatedByMe = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $isModifiedByMe = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $isValueNonNullable = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $modifiedAtEnd = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $modifiedAtStart = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $name = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $pageIndex = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $pageSize = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $scriptEngine = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sortKey = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\Rest\Asset\V2\Emailtemplate\Filter\Get\Query\SortOrderEnum|null|\SDKGenerator\Runtime\Omitted $sortOrder = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string $access_token, string $workspaceId, string|null|\SDKGenerator\Runtime\Omitted $createdAtEnd = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdAtStart = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $folderId = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\FolderType\TokenRequestEnum|null|\SDKGenerator\Runtime\Omitted $folderType = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $includeArchived = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $isCreatedByMe = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $isModifiedByMe = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $isValueNonNullable = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $modifiedAtEnd = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $modifiedAtStart = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $name = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $pageIndex = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $pageSize = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $scriptEngine = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sortKey = \SDKGenerator\Runtime\Omitted::Value, \MarketoSDK\Enums\SortOrderEnum|null|\SDKGenerator\Runtime\Omitted $sortOrder = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value)
     {
         $this->access_token = $access_token;
         if ($createdAtEnd !== \SDKGenerator\Runtime\Omitted::Value) {

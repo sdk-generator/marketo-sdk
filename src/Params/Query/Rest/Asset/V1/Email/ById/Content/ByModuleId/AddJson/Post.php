@@ -10,12 +10,8 @@ final class Post extends \SDKGenerator\Runtime\QueryParams
         'index',
         'name',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'index' => 'index',
-            'name' => 'name',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'index' => [

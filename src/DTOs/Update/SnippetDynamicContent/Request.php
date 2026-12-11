@@ -9,7 +9,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * Type of dynamic content section
      */
-    public \MarketoSDK\Enums\Update\SnippetDynamicContent\Request\TypeEnum $type;
+    public \MarketoSDK\Enums\Type\DynamicContentRequestEnum $type;
     /**
      * Value of the dynamic content section
      */
@@ -18,7 +18,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Update\SnippetDynamicContent\Request\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Type\DynamicContentRequestEnum::from($value) : parent::assignMember($name, $value),
             'value' => is_string($value) ? $this->value = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

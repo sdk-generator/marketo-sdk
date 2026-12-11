@@ -9,11 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'access_token',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'access_token' => 'access_token',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public string $access_token;
 

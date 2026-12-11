@@ -12,7 +12,7 @@ final class WorkspacesJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieve list of workspace records.  Required Permissions: Access User Management Api and Access Users
      */
-    public static function get(): \MarketoSDK\Collections\Userservice\Management\V1\Users\WorkspacesJson\Get\UsersWorkspacesJsonCollection
+    public static function get(): \MarketoSDK\Collections\ResponseOf\WorkspaceArray
     {
         return self::client()->resource(\MarketoSDK\Resources\Userservice\Management\V1\Users\WorkspacesJson::class)->get();
     }

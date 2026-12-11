@@ -6,14 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\V1\Leads\ByLeadId\SmartCampaignMembership
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'batchSize' => 'batchSize',
-            'earliestUpdatedAt' => 'earliestUpdatedAt',
-            'latestUpdatedAt' => 'latestUpdatedAt',
-            'nextPageToken' => 'nextPageToken',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'batchSize' => [

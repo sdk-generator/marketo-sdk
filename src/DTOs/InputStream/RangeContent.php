@@ -8,7 +8,7 @@ final class RangeContent extends \SDKGenerator\Runtime\DTO
 {
     public string $contentType;
     public \MarketoSDK\DTOs\File\Range $fileRange;
-    public \MarketoSDK\DTOs\InputStream $inputStream;
+    public \stdClass $inputStream;
     /**
      * Format: int64
      */

@@ -10,17 +10,13 @@ final class Post extends \SDKGenerator\Runtime\QueryParams
         'content',
         'type',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'content' => 'content',
-            'type' => 'type',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public string $content;
-    public \MarketoSDK\Enums\Rest\Asset\V1\Snippet\ById\ContentJson\Post\Query\QueryTypeEnum $type;
+    public \MarketoSDK\Enums\Type\IdContentJsonEnum $type;
 
-    public function __construct(string $content, \MarketoSDK\Enums\Rest\Asset\V1\Snippet\ById\ContentJson\Post\Query\QueryTypeEnum $type)
+    public function __construct(string $content, \MarketoSDK\Enums\Type\IdContentJsonEnum $type)
     {
         $this->content = $content;
         $this->type = $type;

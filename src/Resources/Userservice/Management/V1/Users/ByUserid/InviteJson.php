@@ -9,11 +9,6 @@ final class InviteJson extends \MarketoSDK\Client
     private const array GET = [
         'method' => 'GET',
         'path' => '/userservice/management/v1/users/{userid}/invite.json',
-        'errors' => [
-            401 => null,
-            403 => null,
-            404 => null,
-        ],
         'errorResponses' => [
             401 => [
                 'type' => null,

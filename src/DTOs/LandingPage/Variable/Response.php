@@ -21,7 +21,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
     /**
      * Value of the variable
      */
-    public \MarketoSDK\DTOs\LandingPage\Variable\Response\ValueDTO $value;
+    public \stdClass $value;
 
     protected function assignMember(string $name, mixed $value): void
     {

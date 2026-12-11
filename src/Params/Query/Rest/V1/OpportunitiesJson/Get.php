@@ -10,15 +10,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'filterType',
         'filterValues',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'batchSize' => 'batchSize',
-            'fields' => 'fields',
-            'filterType' => 'filterType',
-            'filterValues' => 'filterValues',
-            'nextPageToken' => 'nextPageToken',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'fields' => 'multi',

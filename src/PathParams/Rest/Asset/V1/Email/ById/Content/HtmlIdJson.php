@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content;
 
-final class HtmlIdJson extends \SDKGenerator\Runtime\DTO
+final class HtmlIdJson extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'htmlId',
         'id',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'htmlId' => 'htmlId',
-            'id' => 'id',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -31,5 +23,12 @@ final class HtmlIdJson extends \SDKGenerator\Runtime\DTO
             $this->assigning('id', $value);
             $this->id = $value;
         }
+    }
+
+    public function __construct(string $htmlId, int $id)
+    {
+        $this->htmlId = $htmlId;
+        $this->id = $id;
+        $this->validateLevel('request');
     }
 }

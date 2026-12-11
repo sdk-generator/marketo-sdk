@@ -6,15 +6,11 @@ namespace MarketoSDK\Params\Query\Rest\Asset\V1\Folder\ById\TokensJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'folderType' => 'folderType',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
-    public ?\MarketoSDK\Enums\Rest\Asset\V1\Folder\ById\TokensJson\Get\Query\FolderTypeEnum $folderType;
+    public ?\MarketoSDK\Enums\FolderType\TokenRequestEnum $folderType;
 
-    public function __construct(\MarketoSDK\Enums\Rest\Asset\V1\Folder\ById\TokensJson\Get\Query\FolderTypeEnum|null|\SDKGenerator\Runtime\Omitted $folderType = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\MarketoSDK\Enums\FolderType\TokenRequestEnum|null|\SDKGenerator\Runtime\Omitted $folderType = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($folderType !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->folderType = $folderType;

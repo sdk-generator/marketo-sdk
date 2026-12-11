@@ -63,7 +63,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * Type of content section
      */
-    public \MarketoSDK\Enums\Create\LandingPageContent\Request\TypeEnum $type;
+    public \MarketoSDK\Enums\Type\CreateLandingPageContentRequestEnum $type;
     /**
      * Type of content section
      */
@@ -93,7 +93,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
             'linkUrl' => is_string($value) ? $this->linkUrl = $value : parent::assignMember($name, $value),
             'opacity' => is_string($value) ? $this->opacity = $value : parent::assignMember($name, $value),
             'top' => is_string($value) ? $this->top = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Create\LandingPageContent\Request\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Type\CreateLandingPageContentRequestEnum::from($value) : parent::assignMember($name, $value),
             'value' => is_string($value) ? $this->value = $value : parent::assignMember($name, $value),
             'width' => is_string($value) ? $this->width = $value : parent::assignMember($name, $value),
             'zIndex' => is_string($value) ? $this->zIndex = $value : parent::assignMember($name, $value),

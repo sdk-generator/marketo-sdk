@@ -35,7 +35,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
      * Setting to automatically copy HTML version to Text version
      */
     public bool $autoCopyToText;
-    public \MarketoSDK\Collections\Email\Response\CcFieldsCollection $ccFields;
+    public \MarketoSDK\Collections\Email\CCFieldsArray $ccFields;
     /**
      * Datetime the asset was created
      * Format: date-time
@@ -117,7 +117,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
      * The type version of the email
      * Format: int32
      */
-    public \MarketoSDK\Enums\Email\Response\VersionEnum $version {
+    public \MarketoSDK\Enums\VersionEnum $version {
         set {
             $this->assigning('version', $value);
             $this->version = $value;
@@ -136,7 +136,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'autoCopyToText' => is_bool($value) ? $this->autoCopyToText = $value : parent::assignMember($name, $value),
-            'ccFields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->ccFields = new \MarketoSDK\Collections\Email\Response\CcFieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Email\CCFields::class)) : parent::assignMember($name, $value),
+            'ccFields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->ccFields = new \MarketoSDK\Collections\Email\CCFieldsArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Email\CCFields::class)) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'folder' => $value instanceof \stdClass ? $this->folder = new \MarketoSDK\DTOs\Folder($value) : parent::assignMember($name, $value),
@@ -154,7 +154,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'textOnly' => is_bool($value) ? $this->textOnly = $value : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
-            'version' => is_int($value) ? $this->version = \MarketoSDK\Enums\Email\Response\VersionEnum::from($value) : parent::assignMember($name, $value),
+            'version' => is_int($value) ? $this->version = \MarketoSDK\Enums\VersionEnum::from($value) : parent::assignMember($name, $value),
             'webView' => is_bool($value) ? $this->webView = $value : parent::assignMember($name, $value),
             'workspace' => is_string($value) ? $this->workspace = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -13,7 +13,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * Lists of associated period costs that allow you to append, replace, or delete. To append new costs, simply add them to costs array. To replace costs (destructive update), pass new costs and set costsDestructiveUpdate to true. To delete costs, do not pass costs parameter and set costsDestructiveUpdate to true
      */
-    public \MarketoSDK\Collections\Create\Program\Request\CostsCollection $costs;
+    public \MarketoSDK\Collections\CostRequestArray $costs;
     /**
      * Set true to destroy existing costs and replace them with the specified costs
      */
@@ -37,19 +37,19 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * List of associated program tags
      */
-    public \MarketoSDK\Collections\Create\Program\Request\TagsCollection $tags;
+    public \MarketoSDK\Collections\Tag\RequestArray $tags;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'channel' => is_string($value) ? $this->channel = $value : parent::assignMember($name, $value),
-            'costs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->costs = new \MarketoSDK\Collections\Create\Program\Request\CostsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\CostRequest::class)) : parent::assignMember($name, $value),
+            'costs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->costs = new \MarketoSDK\Collections\CostRequestArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\CostRequest::class)) : parent::assignMember($name, $value),
             'costsDestructiveUpdate' => is_bool($value) ? $this->costsDestructiveUpdate = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'endDate' => is_string($value) ? $this->endDate = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'startDate' => is_string($value) ? $this->startDate = $value : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \MarketoSDK\Collections\Create\Program\Request\TagsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Tag\Request::class)) : parent::assignMember($name, $value),
+            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \MarketoSDK\Collections\Tag\RequestArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Tag\Request::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

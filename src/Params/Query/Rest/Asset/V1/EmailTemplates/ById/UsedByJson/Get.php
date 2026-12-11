@@ -6,12 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\Asset\V1\EmailTemplates\ById\UsedByJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'maxReturn' => 'maxReturn',
-            'offset' => 'offset',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'maxReturn' => [

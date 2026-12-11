@@ -13,12 +13,12 @@ final class RemoveNamedAccountListMemberRequest extends \SDKGenerator\Runtime\DT
     /**
      * List of input records
      */
-    public \MarketoSDK\Collections\Add\NamedAccountListMember\Request\InputCollection $input;
+    public \MarketoSDK\Collections\NamedAccountArray $input;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\Add\NamedAccountListMember\Request\InputCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\NamedAccount::class)) : parent::assignMember($name, $value),
+            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\NamedAccountArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\NamedAccount::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

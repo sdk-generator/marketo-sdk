@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\DynamicContent;
 
-final class ContentIdJson extends \SDKGenerator\Runtime\DTO
+final class ContentIdJson extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'contentId',
         'id',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'contentId' => 'contentId',
-            'id' => 'id',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -31,5 +23,12 @@ final class ContentIdJson extends \SDKGenerator\Runtime\DTO
             $this->assigning('id', $value);
             $this->id = $value;
         }
+    }
+
+    public function __construct(string $contentId, int $id)
+    {
+        $this->contentId = $contentId;
+        $this->id = $id;
+        $this->validateLevel('request');
     }
 }

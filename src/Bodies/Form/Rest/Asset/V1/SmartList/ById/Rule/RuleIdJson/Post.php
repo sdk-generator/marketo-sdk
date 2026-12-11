@@ -23,14 +23,4 @@ final class Post extends \SDKGenerator\Runtime\FormBody
      * Comma-separated list of values, for example San Francisco,Portland. Enclose a value that contains a comma in double quotes
      */
     public string $values;
-
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'attributeId' => is_string($value) ? $this->attributeId = $value : parent::assignMember($name, $value),
-            'operator' => is_string($value) ? $this->operator = $value : parent::assignMember($name, $value),
-            'values' => is_string($value) ? $this->values = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
 }

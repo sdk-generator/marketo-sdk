@@ -12,7 +12,7 @@ final class RolesJson extends \MarketoSDK\MarketoEngageRESTAPISDK
      *
      * Retrieve list of all role records.  Required Permissions: Access User Management Api and Access Users
      */
-    public static function get(): \MarketoSDK\Collections\Userservice\Management\V1\Users\RolesJson\Get\UsersRolesJsonCollection
+    public static function get(): \MarketoSDK\Collections\ResponseOf\RoleArray
     {
         return self::client()->resource(\MarketoSDK\Resources\Userservice\Management\V1\Users\RolesJson::class)->get();
     }

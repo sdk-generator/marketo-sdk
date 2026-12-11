@@ -10,7 +10,7 @@ namespace MarketoSDK\DTOs;
 final class FragmentNewResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $requestId;
-    public \MarketoSDK\Collections\FragmentNewResponse\ResultCollection $result;
+    public \MarketoSDK\Collections\Fragment\DetailArray $result;
     public bool $success;
 
     protected function assignMember(string $name, mixed $value): void

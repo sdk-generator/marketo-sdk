@@ -46,7 +46,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
     /**
      * Type of template to create. Defaults to freeForm
      */
-    public \MarketoSDK\Enums\Lp\Template\Response\TemplateTypeEnum $templateType;
+    public \MarketoSDK\Enums\TemplateTypeEnum $templateType;
     /**
      * Datetime the asset was most recently updated
      * Format: date-time
@@ -71,7 +71,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = $value : parent::assignMember($name, $value),
-            'templateType' => is_string($value) ? $this->templateType = \MarketoSDK\Enums\Lp\Template\Response\TemplateTypeEnum::from($value) : parent::assignMember($name, $value),
+            'templateType' => is_string($value) ? $this->templateType = \MarketoSDK\Enums\TemplateTypeEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             'workspace' => is_string($value) ? $this->workspace = $value : parent::assignMember($name, $value),

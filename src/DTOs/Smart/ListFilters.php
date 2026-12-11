@@ -29,7 +29,7 @@ final class ListFilters extends \SDKGenerator\Runtime\DTO
     /**
      * List of smart list conditions
      */
-    public \MarketoSDK\Collections\Smart\ListFilters\ConditionsCollection $conditions;
+    public \MarketoSDK\Collections\Smart\ListConditionsArray $conditions;
     /**
      * Id of the filter
      * Format: int32
@@ -51,7 +51,7 @@ final class ListFilters extends \SDKGenerator\Runtime\DTO
     /**
      * Type of rule
      */
-    public \MarketoSDK\Enums\Smart\ListFilters\RuleTypeEnum $ruleType;
+    public \MarketoSDK\Enums\RuleType\ChoiceRuleEnum $ruleType;
     /**
      * Id of the rule type
      * Format: int32
@@ -66,11 +66,11 @@ final class ListFilters extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'conditions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->conditions = new \MarketoSDK\Collections\Smart\ListFilters\ConditionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Smart\ListConditions::class)) : parent::assignMember($name, $value),
+            'conditions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->conditions = new \MarketoSDK\Collections\Smart\ListConditionsArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Smart\ListConditions::class)) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'operator' => is_string($value) ? $this->operator = $value : parent::assignMember($name, $value),
-            'ruleType' => is_string($value) ? $this->ruleType = \MarketoSDK\Enums\Smart\ListFilters\RuleTypeEnum::from($value) : parent::assignMember($name, $value),
+            'ruleType' => is_string($value) ? $this->ruleType = \MarketoSDK\Enums\RuleType\ChoiceRuleEnum::from($value) : parent::assignMember($name, $value),
             'ruleTypeId' => is_int($value) ? $this->ruleTypeId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

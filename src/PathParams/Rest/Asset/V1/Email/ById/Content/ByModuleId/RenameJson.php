@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId;
 
-final class RenameJson extends \SDKGenerator\Runtime\DTO
+final class RenameJson extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'id',
         'moduleId',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'id' => 'id',
-            'moduleId' => 'moduleId',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -32,4 +24,11 @@ final class RenameJson extends \SDKGenerator\Runtime\DTO
         }
     }
     public string $moduleId;
+
+    public function __construct(int $id, string $moduleId)
+    {
+        $this->id = $id;
+        $this->moduleId = $moduleId;
+        $this->validateLevel('request');
+    }
 }

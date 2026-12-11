@@ -18,7 +18,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * Comma-separated list of custom object attributes to include in the file
      */
-    public \MarketoSDK\Collections\StringCollection $fields;
+    public \TypedArray\StringArray $fields;
     /**
      * Custom object record selection criteria. Can be one of the following: "updatedAt", "staticListName", "staticListId", "smartListName", "smartListId"
      */
@@ -32,7 +32,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'columnHeaderNames' => $value instanceof \stdClass ? $this->columnHeaderNames = new \MarketoSDK\DTOs\ColumnHeaderNames($value) : parent::assignMember($name, $value),
-            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->fields = new \MarketoSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'fields' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->fields = $list : parent::assignMember($name, $value),
             'filter' => $value instanceof \stdClass ? $this->filter = new \MarketoSDK\DTOs\Export\CustomObjectFilter($value) : parent::assignMember($name, $value),
             'format' => is_string($value) ? $this->format = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

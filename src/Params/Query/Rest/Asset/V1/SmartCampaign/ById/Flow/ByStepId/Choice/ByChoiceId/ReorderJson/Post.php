@@ -9,11 +9,8 @@ final class Post extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'newSeqNumZeroBased',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'newSeqNumZeroBased' => 'newSeqNumZeroBased',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'newSeqNumZeroBased' => [

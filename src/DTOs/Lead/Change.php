@@ -38,12 +38,12 @@ final class Change extends \SDKGenerator\Runtime\DTO
     /**
      * List of secondary attributes
      */
-    public \MarketoSDK\Collections\Activity\AttributesCollection $attributes;
+    public \MarketoSDK\Collections\AttributeArray $attributes;
     /**
      * Format: int64
      */
     public int $campaignId;
-    public \MarketoSDK\Collections\Lead\Change\FieldsCollection $fields;
+    public \MarketoSDK\Collections\Lead\ChangeFieldArray $fields;
     /**
      * Integer id of the activity. For instances which have been migrated to Activity Service, this field may not be present, and should not be treated as unique.
      * Format: int64
@@ -64,9 +64,9 @@ final class Change extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'activityDate' => is_string($value) ? $this->activityDate = $value : parent::assignMember($name, $value),
             'activityTypeId' => is_int($value) ? $this->activityTypeId = $value : parent::assignMember($name, $value),
-            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \MarketoSDK\Collections\Activity\AttributesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Attribute::class)) : parent::assignMember($name, $value),
+            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \MarketoSDK\Collections\AttributeArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Attribute::class)) : parent::assignMember($name, $value),
             'campaignId' => is_int($value) ? $this->campaignId = $value : parent::assignMember($name, $value),
-            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \MarketoSDK\Collections\Lead\Change\FieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Lead\ChangeField::class)) : parent::assignMember($name, $value),
+            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \MarketoSDK\Collections\Lead\ChangeFieldArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Lead\ChangeField::class)) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'leadId' => is_int($value) ? $this->leadId = $value : parent::assignMember($name, $value),
             'marketoGUID' => is_string($value) ? $this->marketoGUID = $value : parent::assignMember($name, $value),

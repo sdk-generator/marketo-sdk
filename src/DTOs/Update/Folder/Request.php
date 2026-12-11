@@ -25,7 +25,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * Type of folder. 'Folder' or 'Program'
      */
-    public \MarketoSDK\Enums\Update\Folder\Request\TypeEnum $type;
+    public \MarketoSDK\Enums\FolderType\TokenRequestEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -33,7 +33,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'isArchive' => is_bool($value) ? $this->isArchive = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Update\Folder\Request\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\FolderType\TokenRequestEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

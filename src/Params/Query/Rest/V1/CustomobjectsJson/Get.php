@@ -6,11 +6,7 @@ namespace MarketoSDK\Params\Query\Rest\V1\CustomobjectsJson;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'names' => 'names',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'names' => 'multi',

@@ -30,7 +30,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     /**
      * Type of template to create. Defaults to freeForm
      */
-    public \MarketoSDK\Enums\Create\LpTemplate\Request\TemplateTypeEnum $templateType;
+    public \MarketoSDK\Enums\TemplateTypeEnum $templateType;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -39,7 +39,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
             'enableMunchkin' => is_bool($value) ? $this->enableMunchkin = $value : parent::assignMember($name, $value),
             'folder' => $value instanceof \stdClass ? $this->folder = new \MarketoSDK\DTOs\Folder($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'templateType' => is_string($value) ? $this->templateType = \MarketoSDK\Enums\Create\LpTemplate\Request\TemplateTypeEnum::from($value) : parent::assignMember($name, $value),
+            'templateType' => is_string($value) ? $this->templateType = \MarketoSDK\Enums\TemplateTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

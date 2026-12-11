@@ -9,11 +9,6 @@ final class DeleteJson extends \MarketoSDK\Client
     private const array POST = [
         'method' => 'POST',
         'path' => '/userservice/management/v1/users/{userid}/delete.json',
-        'errors' => [
-            401 => null,
-            403 => null,
-            404 => null,
-        ],
         'errorResponses' => [
             401 => [
                 'type' => null,

@@ -22,7 +22,7 @@ final class SegmentContent extends \SDKGenerator\Runtime\DTO
     /**
      * Type of content section
      */
-    public \MarketoSDK\DTOs\SegmentContent\ContentDTO $content;
+    public \stdClass $content;
     public string $followupType;
     public string $followupValue;
     /**

@@ -13,11 +13,6 @@ final class UpdateJson extends \MarketoSDK\Client
             200,
             201,
         ],
-        'errors' => [
-            401 => null,
-            403 => null,
-            404 => null,
-        ],
         'errorResponses' => [
             401 => [
                 'type' => null,

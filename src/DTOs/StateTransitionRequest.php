@@ -17,13 +17,13 @@ final class StateTransitionRequest extends \SDKGenerator\Runtime\DTO
     /**
      * The state transition action to perform on the asset
      */
-    public \MarketoSDK\Enums\StateTransitionRequest\ActionEnum $action;
+    public \MarketoSDK\Enums\Action\TransitionRequestEnum $action;
     public string $contentId;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \MarketoSDK\Enums\StateTransitionRequest\ActionEnum::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \MarketoSDK\Enums\Action\TransitionRequestEnum::from($value) : parent::assignMember($name, $value),
             'contentId' => is_string($value) ? $this->contentId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

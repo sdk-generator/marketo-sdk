@@ -10,14 +10,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'tagType',
         'tagValue',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'maxReturn' => 'maxReturn',
-            'offset' => 'offset',
-            'tagType' => 'tagType',
-            'tagValue' => 'tagValue',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'maxReturn' => [
