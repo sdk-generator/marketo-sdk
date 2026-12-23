@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfEmailTemplateUsedByResponse;
+use \MarketoSDK\DTOs\ResponseOfEmailTemplateUsedByResponse;
 use \MarketoSDK\Path\IdPath25597cc8;
 use \MarketoSDK\Query\MaxReturnOffsetQueryfd1d1da7;
 use \SDKClient\Methods;

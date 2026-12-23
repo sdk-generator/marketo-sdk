@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfSubmitForm, SubmitFormRequest};
+use \MarketoSDK\DTOs\{ResponseOfSubmitForm, SubmitFormRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

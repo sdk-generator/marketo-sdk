@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{CloneEmailRequest, ResponseOfEmailResponse};
+use \MarketoSDK\DTOs\{CloneEmailRequest, ResponseOfEmailResponse};
 use \MarketoSDK\Path\IdPathdb55e3c2;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

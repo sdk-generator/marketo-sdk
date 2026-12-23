@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\Token;
+use \MarketoSDK\DTOs\Token;
 use \TypedArray\TypedCollection;
 
 final class TriggerCampaignDataTokens extends TypedCollection

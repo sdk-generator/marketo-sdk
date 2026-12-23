@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{CreateLandingPageRedirectRuleRequest, ResponseOfLandingPageRedirectRules};
+use \MarketoSDK\DTOs\{CreateLandingPageRedirectRuleRequest, ResponseOfLandingPageRedirectRules};
 use \MarketoSDK\Query\GetLandingPageRedirectRulesUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

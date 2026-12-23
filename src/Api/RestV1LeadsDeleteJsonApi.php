@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{DeleteLeadRequest, ResponseOfLead};
+use \MarketoSDK\DTOs\{DeleteLeadRequest, ResponseOfLead};
 use \MarketoSDK\Query\DeleteLeadsUsingPOSTQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

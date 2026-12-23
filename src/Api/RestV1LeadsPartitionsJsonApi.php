@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfLead, ResponseOfLeadPartition, UpdateLeadPartitionRequest};
+use \MarketoSDK\DTOs\{ResponseOfLead, ResponseOfLeadPartition, UpdateLeadPartitionRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

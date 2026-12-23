@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfProgramResponse, UpdateProgramRequest};
+use \MarketoSDK\DTOs\{ResponseOfProgramResponse, UpdateProgramRequest};
 use \MarketoSDK\Path\IdPathdb55e3c2;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

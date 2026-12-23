@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{
+use \MarketoSDK\DTOs\{
     ResponseOfGetEmailFullContentResponse, ResponseOfUpdateEmailFullContentResponse, UpdateEmailFullContentRequest
 };
 use \MarketoSDK\Path\IdPathf56f89c8;

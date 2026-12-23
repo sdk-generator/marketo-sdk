@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\LandingPageContentResponse;
+use \MarketoSDK\DTOs\LandingPageContentResponse;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfLandingPageContentResponseResult extends TypedCollection

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\LeadAttribute;
+use \MarketoSDK\DTOs\LeadAttribute;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfLeadAttributeResult extends TypedCollection

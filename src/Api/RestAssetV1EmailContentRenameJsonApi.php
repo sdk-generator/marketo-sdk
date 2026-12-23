@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfEmailModuleResponse;
+use \MarketoSDK\DTOs\ResponseOfEmailModuleResponse;
 use \MarketoSDK\Path\IdModuleIdPath;
 use \MarketoSDK\Query\RenameUsingPOSTQuery;
 use \SDKClient\Methods;

@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfSegmentsResponse;
+use \MarketoSDK\DTOs\ResponseOfSegmentsResponse;
 use \MarketoSDK\Path\IdPathdb55e3c2;
 use \MarketoSDK\Query\MaxReturnOffsetStatusQuery;
 use \SDKClient\Methods;

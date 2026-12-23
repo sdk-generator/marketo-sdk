@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfLandingPageDomains;
+use \MarketoSDK\DTOs\ResponseOfLandingPageDomains;
 use \MarketoSDK\Query\GetLandingPageDomainsUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

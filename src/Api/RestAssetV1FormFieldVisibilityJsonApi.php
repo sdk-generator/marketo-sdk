@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{AddFormFieldVisibilityRequest, ResponseOfFormVisibilityRuleResponse};
+use \MarketoSDK\DTOs\{AddFormFieldVisibilityRequest, ResponseOfFormVisibilityRuleResponse};
 use \MarketoSDK\Path\FieldIdFormIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfSegmentationResponse;
+use \MarketoSDK\DTOs\ResponseOfSegmentationResponse;
 use \MarketoSDK\Query\StatusQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

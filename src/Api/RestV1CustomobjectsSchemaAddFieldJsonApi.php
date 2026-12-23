@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{AddCustomObjectTypeFieldsRequest, ResponseOfCustomObjectType};
+use \MarketoSDK\DTOs\{AddCustomObjectTypeFieldsRequest, ResponseOfCustomObjectType};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

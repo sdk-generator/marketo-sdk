@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfSmartCampaignUsedBy;
+use \MarketoSDK\DTOs\ResponseOfSmartCampaignUsedBy;
 use \MarketoSDK\Path\IdPatha367d127;
 use \MarketoSDK\Query\GetSmartCampaignUsedByUsingGETQuery;
 use \SDKClient\Methods;

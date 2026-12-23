@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfFieldsMetaDataResponse;
+use \MarketoSDK\DTOs\ResponseOfFieldsMetaDataResponse;
 use \MarketoSDK\Query\MaxReturnOffsetQueryc2c3a214;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

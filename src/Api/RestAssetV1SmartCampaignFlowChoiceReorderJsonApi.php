@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfSmartCampaignResponseWithFlow;
+use \MarketoSDK\DTOs\ResponseOfSmartCampaignResponseWithFlow;
 use \MarketoSDK\Path\ChoiceIdIdStepIdPath;
 use \MarketoSDK\Query\ReorderSmartCampaignFlowStepChoiceUsingPOSTQuery;
 use \SDKClient\Methods;

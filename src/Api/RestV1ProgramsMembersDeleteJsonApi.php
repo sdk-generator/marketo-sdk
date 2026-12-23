@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{DeleteProgramMemberRequest, ResponseOfProgramMemberDelete};
+use \MarketoSDK\DTOs\{DeleteProgramMemberRequest, ResponseOfProgramMemberDelete};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

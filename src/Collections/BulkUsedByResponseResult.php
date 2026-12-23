@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\BulkUsedByItemDTO;
+use \MarketoSDK\DTOs\BulkUsedByItemDTO;
 use \TypedArray\TypedCollection;
 
 final class BulkUsedByResponseResult extends TypedCollection

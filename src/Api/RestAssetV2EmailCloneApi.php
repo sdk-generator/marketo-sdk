@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{CloneAssetRequest, EmailNewResponse, ErrorResponse};
+use \MarketoSDK\DTOs\{CloneAssetRequest, EmailNewResponse, ErrorResponse};
 use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;

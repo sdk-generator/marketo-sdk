@@ -1,0 +1,76 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\DTOs;
+
+use \MarketoSDK\Enums\{QualificationRuleType, QualificationRuleUnit, Status9, Type11};
+use \SDKRuntime\Attributes\{Format, Required};
+use \SDKRuntime\Models\DTO;
+
+final class SmartCampaignResponse extends DTO
+{
+    public string $computedUrl;
+
+    #[Required]
+    public string $createdAt;
+
+    #[Required]
+    public string $description;
+
+    #[Required, Format('int32')]
+    public int $flowId;
+
+    #[Required]
+    public Folder $folder;
+
+    #[Required, Format('int32')]
+    public int $id;
+
+    #[Required]
+    public bool $isActive;
+
+    #[Required]
+    public bool $isCommunicationLimitEnabled;
+
+    #[Required]
+    public bool $isRequestable;
+
+    #[Required]
+    public bool $isSystem;
+
+    #[Required, Format('int32')]
+    public int $maxMembers;
+
+    #[Required]
+    public string $name;
+
+    #[Format('int32')]
+    public int $parentProgramId;
+
+    #[Required]
+    public int $qualificationRuleInterval;
+
+    #[Required]
+    public QualificationRuleType $qualificationRuleType;
+
+    #[Required]
+    public QualificationRuleUnit $qualificationRuleUnit;
+
+    #[Required]
+    public Recurrence $recurrence;
+
+    #[Required, Format('int32')]
+    public int $smartListId;
+
+    #[Required]
+    public Status9 $status;
+
+    #[Required]
+    public Type11 $type;
+
+    #[Required]
+    public string $updatedAt;
+
+    #[Required]
+    public string $workspace;
+}

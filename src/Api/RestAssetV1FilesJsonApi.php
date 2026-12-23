@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{CreateFileRequest, ResponseOfFileResponse};
+use \MarketoSDK\DTOs\{CreateFileRequest, ResponseOfFileResponse};
 use \MarketoSDK\Query\GetFilesUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

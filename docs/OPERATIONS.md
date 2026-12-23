@@ -1,8 +1,16 @@
 # Marketo SDK for PHP: operations
 
+## DTO imports
+
+In the Runtime 4 preview, named DTOs follow the schema hierarchy. Inline DTOs follow the route and HTTP verb. See [`Post`](../src/DTOs/Rest/Asset/V1/SmartList/ById/FilterLogicJson/Post.php) in this SDK.
+
+```php
+use \MarketoSDK\DTOs\Rest\Asset\V1\SmartList\ById\FilterLogicJson\Post;
+```
+
 ## Enum example
 
-For [`UpdateSmartListFilterLogicUsingPOSTBody`](../src/DTO/UpdateSmartListFilterLogicUsingPOSTBody.php), check that `matchType` is set before comparing it with [`MatchType`](../src/Enums/MatchType.php). The following Runtime 4 example uses the wire value `all`.
+For [`Post`](../src/DTOs/Rest/Asset/V1/SmartList/ById/FilterLogicJson/Post.php), check that `matchType` is set before comparing it with [`MatchType`](../src/Enums/MatchType.php). The following Runtime 4 example uses the wire value `all`.
 
 ```php
 use \MarketoSDK\Enums\MatchType;

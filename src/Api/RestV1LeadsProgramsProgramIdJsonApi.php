@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfLead;
+use \MarketoSDK\DTOs\ResponseOfLead;
 use \MarketoSDK\Path\ProgramIdPathd692e10b;
 use \MarketoSDK\Query\GetLeadsByProgramIdUsingGETQuery;
 use \SDKClient\Methods;

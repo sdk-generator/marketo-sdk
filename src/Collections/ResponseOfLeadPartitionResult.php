@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\LeadPartition;
+use \MarketoSDK\DTOs\LeadPartition;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfLeadPartitionResult extends TypedCollection

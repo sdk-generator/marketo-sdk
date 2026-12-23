@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfExportResponseWithToken;
+use \MarketoSDK\DTOs\ResponseOfExportResponseWithToken;
 use \MarketoSDK\Query\BatchSizeNextPageTokenStatusQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

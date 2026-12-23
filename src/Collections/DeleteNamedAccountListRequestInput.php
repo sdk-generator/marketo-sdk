@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\NamedAccountList;
+use \MarketoSDK\DTOs\NamedAccountList;
 use \TypedArray\TypedCollection;
 
 final class DeleteNamedAccountListRequestInput extends TypedCollection

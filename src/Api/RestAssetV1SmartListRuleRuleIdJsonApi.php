@@ -5,7 +5,8 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfSmartListResponseWithRules, UpdateSmartListRuleUsingPOSTBody};
+use \MarketoSDK\DTOs\ResponseOfSmartListResponseWithRules;
+use \MarketoSDK\DTOs\Rest\Asset\V1\SmartList\ById\Rule\RuleIdJson\Post;
 use \MarketoSDK\Path\IdRuleIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -14,7 +15,7 @@ final class RestAssetV1SmartListRuleRuleIdJsonApi extends MarketoSDK
 {
     public static function postById(
         IdRuleIdPath $path,
-        UpdateSmartListRuleUsingPOSTBody $body,
+        Post $body,
         ?Connector $connector = null,
     ): ResponseOfSmartListResponseWithRules {
         return self::call(

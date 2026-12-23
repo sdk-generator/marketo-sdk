@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\Form;
+use \MarketoSDK\DTOs\Form;
 use \TypedArray\TypedCollection;
 
 final class SubmitFormRequestInput extends TypedCollection

@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfSmartListResponseWithRules;
+use \MarketoSDK\DTOs\ResponseOfSmartListResponseWithRules;
 use \MarketoSDK\Query\IncludeRulesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

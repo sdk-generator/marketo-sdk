@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfGetLandingPageFullContentResponse;
+use \MarketoSDK\DTOs\ResponseOfGetLandingPageFullContentResponse;
 use \MarketoSDK\Path\IdPathcf310ea9;
 use \MarketoSDK\Query\GetLandingPageFullContentUsingGETQuery;
 use \SDKClient\Methods;

@@ -5,7 +5,8 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{AddSmartCampaignFlowStepUsingPOSTBody, ResponseOfSmartCampaignResponseWithFlow};
+use \MarketoSDK\DTOs\ResponseOfSmartCampaignResponseWithFlow;
+use \MarketoSDK\DTOs\Rest\Asset\V1\SmartCampaign\ById\FlowsJson\Post;
 use \MarketoSDK\Path\IdPatha367d127;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -14,7 +15,7 @@ final class RestAssetV1SmartCampaignFlowsJsonApi extends MarketoSDK
 {
     public static function postById(
         IdPatha367d127 $path,
-        AddSmartCampaignFlowStepUsingPOSTBody $body,
+        Post $body,
         ?Connector $connector = null,
     ): ResponseOfSmartCampaignResponseWithFlow {
         return self::call(

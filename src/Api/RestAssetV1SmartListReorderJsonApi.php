@@ -5,7 +5,8 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ReorderSmartListRulesUsingPOSTBody, ResponseOfSmartListResponseWithRules};
+use \MarketoSDK\DTOs\ResponseOfSmartListResponseWithRules;
+use \MarketoSDK\DTOs\Rest\Asset\V1\SmartList\ById\ReorderJson\Post;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -14,7 +15,7 @@ final class RestAssetV1SmartListReorderJsonApi extends MarketoSDK
 {
     public static function postById(
         int $id,
-        ReorderSmartListRulesUsingPOSTBody $body,
+        Post $body,
         ?Connector $connector = null,
     ): ResponseOfSmartListResponseWithRules {
         return self::call(

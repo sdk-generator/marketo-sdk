@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfExportResponse;
+use \MarketoSDK\DTOs\ResponseOfExportResponse;
 use \MarketoSDK\Path\ApiNameExportIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfAutoSuggestValue;
+use \MarketoSDK\DTOs\ResponseOfAutoSuggestValue;
 use \MarketoSDK\Path\IdPatha367d127;
 use \MarketoSDK\Query\OptionTypeIdPrimaryAttributeValueRuleTypeIdQuery;
 use \SDKClient\Methods;

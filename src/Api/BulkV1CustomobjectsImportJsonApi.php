@@ -5,7 +5,8 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ImportCustomObjectUsingPOSTBody, ResponseOfImportCustomObjectResponse};
+use \MarketoSDK\DTOs\ResponseOfImportCustomObjectResponse;
+use \MarketoSDK\DTOs\Bulk\V1\Customobjects\ByApiName\ImportJson\Post;
 use \MarketoSDK\Query\ImportCustomObjectUsingPOSTQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -16,7 +17,7 @@ final class BulkV1CustomobjectsImportJsonApi extends MarketoSDK
     public static function postByApiName(
         string $apiName,
         ImportCustomObjectUsingPOSTQuery $query,
-        ImportCustomObjectUsingPOSTBody $body,
+        Post $body,
         ?Connector $connector = null,
     ): ResponseOfImportCustomObjectResponse {
         return self::call(

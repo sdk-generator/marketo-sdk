@@ -6,7 +6,7 @@ namespace MarketoSDK\Api;
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\Collections\DeleteRolesUsingPOSTResponse200;
-use \MarketoSDK\DTO\DeleteRolesRequest;
+use \MarketoSDK\DTOs\DeleteRolesRequest;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

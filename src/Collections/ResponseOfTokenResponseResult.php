@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\TokenResponse;
+use \MarketoSDK\DTOs\TokenResponse;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfTokenResponseResult extends TypedCollection

@@ -5,7 +5,8 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfSmartListResponseWithRules, UpdateSmartListFilterLogicUsingPOSTBody};
+use \MarketoSDK\DTOs\ResponseOfSmartListResponseWithRules;
+use \MarketoSDK\DTOs\Rest\Asset\V1\SmartList\ById\FilterLogicJson\Post;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -14,7 +15,7 @@ final class RestAssetV1SmartListFilterLogicJsonApi extends MarketoSDK
 {
     public static function postById(
         int $id,
-        UpdateSmartListFilterLogicUsingPOSTBody $body,
+        Post $body,
         ?Connector $connector = null,
     ): ResponseOfSmartListResponseWithRules {
         return self::call(

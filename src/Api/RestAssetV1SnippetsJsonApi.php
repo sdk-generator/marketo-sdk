@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{CreateSnippetRequest, ResponseOfSnippetResponse};
+use \MarketoSDK\DTOs\{CreateSnippetRequest, ResponseOfSnippetResponse};
 use \MarketoSDK\Query\MaxReturnOffsetStatusQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

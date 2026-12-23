@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\IdResponse;
+use \MarketoSDK\DTOs\IdResponse;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfIdResponseResult extends TypedCollection

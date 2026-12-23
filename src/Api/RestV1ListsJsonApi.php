@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfStaticList;
+use \MarketoSDK\DTOs\ResponseOfStaticList;
 use \MarketoSDK\Query\GetListsUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

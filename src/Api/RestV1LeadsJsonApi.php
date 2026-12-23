@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfLead, SyncLeadRequest};
+use \MarketoSDK\DTOs\{ResponseOfLead, SyncLeadRequest};
 use \MarketoSDK\Query\GetLeadsByFilterUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

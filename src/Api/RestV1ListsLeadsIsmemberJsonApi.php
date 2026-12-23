@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ListOperationRequest, ResponseOfListOperationOutputData};
+use \MarketoSDK\DTOs\{ListOperationRequest, ResponseOfListOperationOutputData};
 use \MarketoSDK\Path\ListIdPath1b11b0b6;
 use \MarketoSDK\Query\AreLeadsMemberOfListUsingGETQuery;
 use \SDKClient\Methods;

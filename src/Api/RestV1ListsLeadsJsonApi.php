@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ListOperationRequest, ResponseOfLead, ResponseOfListOperationOutputData};
+use \MarketoSDK\DTOs\{ListOperationRequest, ResponseOfLead, ResponseOfListOperationOutputData};
 use \MarketoSDK\Path\{ListIdPath2f418fce, ListIdPath6d3f5ac7, ListIdPathe81c3e9c};
 use \MarketoSDK\Query\{
     AddLeadsToListUsingPOSTQuery, BatchSizeFieldsNextPageTokenQuery, RemoveLeadsFromListUsingDELETEQuery

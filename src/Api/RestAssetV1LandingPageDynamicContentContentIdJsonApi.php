@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{
+use \MarketoSDK\DTOs\{
     ResponseOfIdResponse, ResponseOfLandingPageDynamicContentResponse, UpdateLandingPageDynamicContentRequest
 };
 use \MarketoSDK\Path\{ContentIdIdPath1d1e9c89, ContentIdIdPath3b658671};

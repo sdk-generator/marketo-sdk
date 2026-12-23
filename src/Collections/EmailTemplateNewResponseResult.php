@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\EmailTemplateDetailDTO;
+use \MarketoSDK\DTOs\EmailTemplateDetailDTO;
 use \TypedArray\TypedCollection;
 
 final class EmailTemplateNewResponseResult extends TypedCollection

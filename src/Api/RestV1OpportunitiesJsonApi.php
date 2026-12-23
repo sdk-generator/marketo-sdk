@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{LookupCustomObjectRequest, ResponseOfCustomObject, SyncCustomObjectRequest};
+use \MarketoSDK\DTOs\{LookupCustomObjectRequest, ResponseOfCustomObject, SyncCustomObjectRequest};
 use \MarketoSDK\Query\GetOpportunitiesUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

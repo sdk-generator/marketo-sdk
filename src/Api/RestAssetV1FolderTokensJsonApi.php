@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{CreateTokenRequest, ResponseOfTokenResponse};
+use \MarketoSDK\DTOs\{CreateTokenRequest, ResponseOfTokenResponse};
 use \MarketoSDK\Path\{IdPath08959b47, IdPathdb55e3c2};
 use \MarketoSDK\Query\GetTokensByFolderIdUsingGETQuery;
 use \SDKClient\Methods;

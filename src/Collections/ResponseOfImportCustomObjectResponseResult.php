@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\ImportCustomObjectResponse;
+use \MarketoSDK\DTOs\ImportCustomObjectResponse;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfImportCustomObjectResponseResult extends TypedCollection

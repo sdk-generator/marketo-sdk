@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\Collections\AddRolesUsingPOSTResponse200;
-use \MarketoSDK\DTO\AddRolesRequest;
+use \MarketoSDK\DTOs\AddRolesRequest;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

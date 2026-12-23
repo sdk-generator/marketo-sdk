@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseWithoutResult;
+use \MarketoSDK\DTOs\ResponseWithoutResult;
 use \MarketoSDK\Query\AssociateLeadUsingPOSTQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\ProgramMemberStatus;
+use \MarketoSDK\DTOs\ProgramMemberStatus;
 use \TypedArray\TypedCollection;
 
 final class SyncProgramMemberStatusRequestInput extends TypedCollection

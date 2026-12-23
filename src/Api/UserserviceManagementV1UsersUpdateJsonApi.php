@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfUser, UpdateUserAttributesRequest};
+use \MarketoSDK\DTOs\{ResponseOfUser, UpdateUserAttributesRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

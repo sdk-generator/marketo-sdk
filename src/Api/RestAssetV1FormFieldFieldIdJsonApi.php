@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfLpFormFieldResponse, UpdateFormFieldRequest};
+use \MarketoSDK\DTOs\{ResponseOfLpFormFieldResponse, UpdateFormFieldRequest};
 use \MarketoSDK\Path\FieldIdIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

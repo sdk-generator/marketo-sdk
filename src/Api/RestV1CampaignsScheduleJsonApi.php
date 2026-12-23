@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfCampaign, ScheduleCampaignRequest};
+use \MarketoSDK\DTOs\{ResponseOfCampaign, ScheduleCampaignRequest};
 use \MarketoSDK\Path\CampaignIdPath565c3df2;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

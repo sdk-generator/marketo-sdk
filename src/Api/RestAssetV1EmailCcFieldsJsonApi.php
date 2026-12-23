@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfEmailCCFieldsResponse;
+use \MarketoSDK\DTOs\ResponseOfEmailCCFieldsResponse;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

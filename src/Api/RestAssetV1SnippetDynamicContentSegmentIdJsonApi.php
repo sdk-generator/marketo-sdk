@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfIdResponse, UpdateSnippetDynamicContentRequest};
+use \MarketoSDK\DTOs\{ResponseOfIdResponse, UpdateSnippetDynamicContentRequest};
 use \MarketoSDK\Path\IdSegmentIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

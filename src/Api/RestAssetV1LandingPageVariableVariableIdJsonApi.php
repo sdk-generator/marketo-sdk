@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfLandingPageVariableResponse;
+use \MarketoSDK\DTOs\ResponseOfLandingPageVariableResponse;
 use \MarketoSDK\Path\IdVariableIdPath;
 use \MarketoSDK\Query\UpdateLandingPageVariableUsingPOSTQuery;
 use \SDKClient\Methods;

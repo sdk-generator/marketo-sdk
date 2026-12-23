@@ -5,7 +5,8 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{DeleteFolderUsingPOSTBody, ResponseOfIdResponse};
+use \MarketoSDK\DTOs\ResponseOfIdResponse;
+use \MarketoSDK\DTOs\Rest\Asset\V1\Folder\ById\DeleteJson\Post;
 use \MarketoSDK\Path\IdPath161eaa91;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -14,7 +15,7 @@ final class RestAssetV1FolderDeleteJsonApi extends MarketoSDK
 {
     public static function postById(
         IdPath161eaa91 $path,
-        DeleteFolderUsingPOSTBody $body,
+        Post $body,
         ?Connector $connector = null,
     ): ResponseOfIdResponse {
         return self::call(

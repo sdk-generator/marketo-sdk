@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\FlowStepChoice;
+use \MarketoSDK\DTOs\FlowStepChoice;
 use \TypedArray\TypedCollection;
 
 final class FlowStepStepChoice extends TypedCollection

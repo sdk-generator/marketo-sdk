@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\SalesPerson;
+use \MarketoSDK\DTOs\SalesPerson;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfSalesPersonResult extends TypedCollection

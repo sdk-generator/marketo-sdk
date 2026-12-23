@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfLpFormResponse;
+use \MarketoSDK\DTOs\ResponseOfLpFormResponse;
 use \MarketoSDK\Query\GetLpFormByNameUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

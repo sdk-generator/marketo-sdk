@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfEmailTemplateContentResponse;
+use \MarketoSDK\DTOs\ResponseOfEmailTemplateContentResponse;
 use \MarketoSDK\Path\IdPathdb55e3c2;
 use \MarketoSDK\Query\StatusQuery;
 use \SDKClient\Methods;

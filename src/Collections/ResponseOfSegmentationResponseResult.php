@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\SegmentationResponse;
+use \MarketoSDK\DTOs\SegmentationResponse;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfSegmentationResponseResult extends TypedCollection

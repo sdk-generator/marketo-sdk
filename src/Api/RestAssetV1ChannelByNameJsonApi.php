@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfChannelResponse;
+use \MarketoSDK\DTOs\ResponseOfChannelResponse;
 use \MarketoSDK\Query\GetChannelByNameUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

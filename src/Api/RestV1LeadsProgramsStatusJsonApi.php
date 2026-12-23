@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ChangeLeadProgramStatusRequest, ResponseOfChangeLeadProgramStatusOutputData};
+use \MarketoSDK\DTOs\{ChangeLeadProgramStatusRequest, ResponseOfChangeLeadProgramStatusOutputData};
 use \MarketoSDK\Path\ProgramIdPath547d727f;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

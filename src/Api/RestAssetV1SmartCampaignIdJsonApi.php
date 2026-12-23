@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{
+use \MarketoSDK\DTOs\{
     ResponseOfSmartCampaignResponse, ResponseOfSmartCampaignResponseWithFlow, UpdateSmartCampaignRequest
 };
 use \MarketoSDK\Path\IdPath61b1d435;

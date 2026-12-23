@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfLpTemplateResponse;
+use \MarketoSDK\DTOs\ResponseOfLpTemplateResponse;
 use \MarketoSDK\Query\GetLandingPageTemplateByNameUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

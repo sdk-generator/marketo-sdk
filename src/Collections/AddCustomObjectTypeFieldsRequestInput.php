@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\AddCustomObjectTypeField;
+use \MarketoSDK\DTOs\AddCustomObjectTypeField;
 use \TypedArray\TypedCollection;
 
 final class AddCustomObjectTypeFieldsRequestInput extends TypedCollection

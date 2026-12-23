@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfSmartCampaigns;
+use \MarketoSDK\DTOs\ResponseOfSmartCampaigns;
 use \MarketoSDK\Query\GetSmartCampaignMembershipUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

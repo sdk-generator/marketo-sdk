@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfCustomActivityType;
+use \MarketoSDK\DTOs\ResponseOfCustomActivityType;
 use \MarketoSDK\Query\DescribeCustomActivityTypeUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{AddNamedAccountListMemberRequest, ResponseOfNamedAccount};
+use \MarketoSDK\DTOs\{AddNamedAccountListMemberRequest, ResponseOfNamedAccount};
 use \MarketoSDK\Query\GetNamedAccountListMembersUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

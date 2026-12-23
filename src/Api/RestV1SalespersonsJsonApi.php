@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ResponseOfSalesPerson, SyncSalesPersonRequest};
+use \MarketoSDK\DTOs\{ResponseOfSalesPerson, SyncSalesPersonRequest};
 use \MarketoSDK\Query\GetSalesPersonUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\UserRoleWorkspace;
+use \MarketoSDK\DTOs\UserRoleWorkspace;
 use \TypedArray\TypedCollection;
 
 final class DeleteRolesUsingPOSTResponse200 extends TypedCollection

@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfVoid;
+use \MarketoSDK\DTOs\ResponseOfVoid;
 use \MarketoSDK\Query\GetActivitiesPagingTokenUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

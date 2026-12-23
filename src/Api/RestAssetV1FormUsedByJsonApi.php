@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfFormUsedByResponse;
+use \MarketoSDK\DTOs\ResponseOfFormUsedByResponse;
 use \MarketoSDK\Path\IdPath1de7d658;
 use \MarketoSDK\Query\GetFormUsedByUsingGETQuery;
 use \SDKClient\Methods;

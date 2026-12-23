@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\SmartCampaignRules;
+use \MarketoSDK\DTOs\SmartCampaignRules;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfSmartCampaignRuleTypeResult extends TypedCollection

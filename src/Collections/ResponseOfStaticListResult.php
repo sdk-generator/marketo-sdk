@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\StaticList;
+use \MarketoSDK\DTOs\StaticList;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfStaticListResult extends TypedCollection

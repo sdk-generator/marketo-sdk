@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\EmailDynamicContentItem;
+use \MarketoSDK\DTOs\EmailDynamicContentItem;
 use \TypedArray\TypedCollection;
 
 final class EmailDynamicContentResponseContent extends TypedCollection

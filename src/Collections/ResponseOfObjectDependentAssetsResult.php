@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\ObjectDependentAsset;
+use \MarketoSDK\DTOs\ObjectDependentAsset;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfObjectDependentAssetsResult extends TypedCollection

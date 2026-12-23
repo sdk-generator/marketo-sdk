@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\RuleConstraint;
+use \MarketoSDK\DTOs\RuleConstraint;
 use \TypedArray\TypedCollection;
 
 final class SmartListRuleTypeConstraints extends TypedCollection

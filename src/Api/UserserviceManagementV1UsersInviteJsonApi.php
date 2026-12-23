@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{InviteUserRequest, ResponseOfInvitedUser};
+use \MarketoSDK\DTOs\{InviteUserRequest, ResponseOfInvitedUser};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

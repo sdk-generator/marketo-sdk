@@ -5,7 +5,8 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ImportProgramMemberUsingPOSTBody, ResponseOfImportProgramMemberResponse};
+use \MarketoSDK\DTOs\ResponseOfImportProgramMemberResponse;
+use \MarketoSDK\DTOs\Bulk\V1\Program\ByProgramId\Members\ImportJson\Post;
 use \MarketoSDK\Query\ImportProgramMemberUsingPOSTQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -16,7 +17,7 @@ final class BulkV1ProgramMembersImportJsonApi extends MarketoSDK
     public static function postByProgramId(
         string $programId,
         ImportProgramMemberUsingPOSTQuery $query,
-        ImportProgramMemberUsingPOSTBody $body,
+        Post $body,
         ?Connector $connector = null,
     ): ResponseOfImportProgramMemberResponse {
         return self::call(

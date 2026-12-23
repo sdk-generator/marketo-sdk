@@ -5,7 +5,8 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ImportLeadUsingPOSTBody, ResponseOfImportLeadResponse};
+use \MarketoSDK\DTOs\ResponseOfImportLeadResponse;
+use \MarketoSDK\DTOs\Bulk\V1\LeadsJson\Post;
 use \MarketoSDK\Query\ImportLeadUsingPOSTQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -14,7 +15,7 @@ final class BulkV1LeadsJsonApi extends MarketoSDK
 {
     public static function post(
         ImportLeadUsingPOSTQuery $query,
-        ImportLeadUsingPOSTBody $body,
+        Post $body,
         ?Connector $connector = null,
     ): ResponseOfImportLeadResponse {
         return self::call(

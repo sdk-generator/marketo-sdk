@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{ErrorResponse, FragmentFilterResponse};
+use \MarketoSDK\DTOs\{ErrorResponse, FragmentFilterResponse};
 use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
 use \MarketoSDK\Query\FilterContentUsingGETFragmentQuery;
 use \SDKClient\Methods;

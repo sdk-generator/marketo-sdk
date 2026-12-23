@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfEmailResponse;
+use \MarketoSDK\DTOs\ResponseOfEmailResponse;
 use \MarketoSDK\Query\GetEmailByNameUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

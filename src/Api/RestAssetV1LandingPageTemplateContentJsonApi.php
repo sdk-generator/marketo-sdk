@@ -5,9 +5,8 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{
-    ResponseOfIdResponse, ResponseOfLpTemplateGetContentResponse, UpdateLandingPageTemplateContentUsingPOSTBody
-};
+use \MarketoSDK\DTOs\{ResponseOfIdResponse, ResponseOfLpTemplateGetContentResponse};
+use \MarketoSDK\DTOs\Rest\Asset\V1\LandingPageTemplate\ById\ContentJson\Post;
 use \MarketoSDK\Path\IdPathdb55e3c2;
 use \MarketoSDK\Query\StatusQuery;
 use \SDKClient\Methods;
@@ -33,7 +32,7 @@ final class RestAssetV1LandingPageTemplateContentJsonApi extends MarketoSDK
 
     public static function postById(
         IdPathdb55e3c2 $path,
-        UpdateLandingPageTemplateContentUsingPOSTBody $body,
+        Post $body,
         ?Connector $connector = null,
     ): ResponseOfIdResponse {
         return self::call(

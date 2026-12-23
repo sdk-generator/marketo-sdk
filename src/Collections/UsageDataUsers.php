@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\UserCount;
+use \MarketoSDK\DTOs\UserCount;
 use \TypedArray\TypedCollection;
 
 final class UsageDataUsers extends TypedCollection

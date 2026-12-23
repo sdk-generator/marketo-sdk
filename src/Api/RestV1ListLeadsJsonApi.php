@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfLeadByListId;
+use \MarketoSDK\DTOs\ResponseOfLeadByListId;
 use \MarketoSDK\Path\ListIdPath6d3f5ac7;
 use \MarketoSDK\Query\BatchSizeFieldsNextPageTokenQuery;
 use \SDKClient\Methods;

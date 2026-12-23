@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{BulkUsedByRequest, BulkUsedByResponse, ErrorResponse};
+use \MarketoSDK\DTOs\{BulkUsedByRequest, BulkUsedByResponse, ErrorResponse};
 use \MarketoSDK\Headers\XAppTypeHeadersf29667e1;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;

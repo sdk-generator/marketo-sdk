@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{EmailFilterResponse, ErrorResponse};
+use \MarketoSDK\DTOs\{EmailFilterResponse, ErrorResponse};
 use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
 use \MarketoSDK\Query\FilterContentUsingGETEmailQuery;
 use \SDKClient\Methods;

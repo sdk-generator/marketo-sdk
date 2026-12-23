@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\ResponseOfLandingPageVariableResponse;
+use \MarketoSDK\DTOs\ResponseOfLandingPageVariableResponse;
 use \MarketoSDK\Path\IdPathe8c382b7;
 use \MarketoSDK\Query\StatusQuery;
 use \SDKClient\Methods;

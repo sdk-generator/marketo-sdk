@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
-use \MarketoSDK\DTO\{AddFormFieldRequest, ResponseOfFieldsMetaDataResponse, ResponseOfLpFormFieldResponse};
+use \MarketoSDK\DTOs\{AddFormFieldRequest, ResponseOfFieldsMetaDataResponse, ResponseOfLpFormFieldResponse};
 use \MarketoSDK\Path\IdPathdb55e3c2;
 use \MarketoSDK\Query\{MaxReturnOffsetQueryc2c3a214, StatusQuery};
 use \SDKClient\Methods;

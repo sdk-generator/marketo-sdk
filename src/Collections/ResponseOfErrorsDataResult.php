@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\ErrorsData;
+use \MarketoSDK\DTOs\ErrorsData;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfErrorsDataResult extends TypedCollection

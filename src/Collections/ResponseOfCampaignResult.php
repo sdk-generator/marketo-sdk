@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-use \MarketoSDK\DTO\Campaign;
+use \MarketoSDK\DTOs\Campaign;
 use \TypedArray\TypedCollection;
 
 final class ResponseOfCampaignResult extends TypedCollection
