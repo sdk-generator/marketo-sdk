@@ -5,7 +5,6 @@ namespace MarketoSDK\Enums;
 
 enum Type10: string
 {
-    case Batch = 'batch';
-    case DefaultModel = 'default';
-    case Trigger = 'trigger';
+    case LandingPageId = 'landingPageId';
+    case Url = 'url';
 }

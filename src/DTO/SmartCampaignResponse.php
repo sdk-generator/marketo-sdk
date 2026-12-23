@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTO;
 
-use \MarketoSDK\Enums\{QualificationRuleType, QualificationRuleUnit, Status9, Type10};
+use \MarketoSDK\Enums\{QualificationRuleType, QualificationRuleUnit, Status9, Type11};
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -66,7 +66,7 @@ final class SmartCampaignResponse extends DTO
     public Status9 $status;
 
     #[Required]
-    public Type10 $type;
+    public Type11 $type;
 
     #[Required]
     public string $updatedAt;

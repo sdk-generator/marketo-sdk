@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\DTO;
 
 use \MarketoSDK\Collections\SmartListRuleTypeConstraints;
-use \MarketoSDK\Enums\Type11;
+use \MarketoSDK\Enums\Type12;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -19,5 +19,5 @@ final class SmartListRuleType extends DTO
     public string $name;
 
     #[Required]
-    public Type11 $type;
+    public Type12 $type;
 }

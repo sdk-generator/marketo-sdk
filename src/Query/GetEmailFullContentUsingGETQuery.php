@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Query;
 
-use \MarketoSDK\Enums\{Status4, Type15};
+use \MarketoSDK\Enums\{Status4, Type16};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Request\QueryParams;
 
@@ -14,5 +14,5 @@ final class GetEmailFullContentUsingGETQuery extends QueryParams
 
     public Status4 $status;
 
-    public Type15 $type;
+    public Type16 $type;
 }

@@ -6,10 +6,6 @@ namespace MarketoSDK\Enums;
 enum Type13: string
 {
     case DynamicContent = 'DynamicContent';
-    case Form = 'Form';
-    case HTML = 'HTML';
-    case Image = 'Image';
-    case Rectangle = 'Rectangle';
-    case RichText = 'RichText';
     case Snippet = 'Snippet';
+    case Text = 'Text';
 }

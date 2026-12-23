@@ -5,5 +5,11 @@ namespace MarketoSDK\Enums;
 
 enum Type14: string
 {
-    case TypeofcontentEitherHTMLOrText = 'Typeofcontent.Either\'HTML\'or\'Text\'';
+    case DynamicContent = 'DynamicContent';
+    case Form = 'Form';
+    case HTML = 'HTML';
+    case Image = 'Image';
+    case Rectangle = 'Rectangle';
+    case RichText = 'RichText';
+    case Snippet = 'Snippet';
 }

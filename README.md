@@ -11,6 +11,10 @@
 
 > Unofficial. Not affiliated with, endorsed by or supported by Adobe (Marketo Engage). See [NOTICE.md](NOTICE.md).
 
+## Runtime 4 preview
+
+Use [`MatchType`](docs/OPERATIONS.md#enum-example) for `UpdateSmartListFilterLogicUsingPOSTBody::$matchType`. The sections below describe the published Runtime 3 package.
+
 ## Why this SDK
 
 - Bulk extract and import jobs, lead and custom-object queries, assets (emails, forms, landing pages), identity and user management.

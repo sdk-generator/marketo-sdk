@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\DTO;
 
 use \stdClass;
-use \MarketoSDK\Enums\{FollowupType, Type5};
+use \MarketoSDK\Enums\{FollowupType, Type6};
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -25,5 +25,5 @@ final class LandingPageContentResponse extends DTO
     public int $index;
 
     #[Required]
-    public Type5 $type;
+    public Type6 $type;
 }

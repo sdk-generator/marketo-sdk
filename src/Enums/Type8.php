@@ -5,6 +5,8 @@ namespace MarketoSDK\Enums;
 
 enum Type8: string
 {
-    case LandingPageId = 'landingPageId';
-    case Path = 'path';
+    case DefaultModel = 'default';
+    case Event = 'event';
+    case Nurture = 'nurture';
+    case Webinar = 'webinar';
 }

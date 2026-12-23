@@ -5,6 +5,5 @@ namespace MarketoSDK\Enums;
 
 enum Type15: string
 {
-    case HTML = 'HTML';
-    case Text = 'Text';
+    case TypeofcontentEitherHTMLOrText = 'Typeofcontent.Either\'HTML\'or\'Text\'';
 }

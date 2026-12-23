@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTO;
 
-use \MarketoSDK\Enums\Type13;
+use \MarketoSDK\Enums\Type14;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -37,7 +37,7 @@ final class UpdateLandingPageContentRequest extends DTO
     public string $top;
 
     #[Required]
-    public Type13 $type;
+    public Type14 $type;
 
     public string $value;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Query;
 
-use \MarketoSDK\Enums\Type16;
+use \MarketoSDK\Enums\Type17;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Request\QueryParams;
 
@@ -13,5 +13,5 @@ final class UpdateContentUsingPOST1Query extends QueryParams
     public string $content;
 
     #[Required]
-    public Type16 $type;
+    public Type17 $type;
 }

@@ -5,7 +5,6 @@ namespace MarketoSDK\Enums;
 
 enum Type16: string
 {
-    case DynamicContent = 'DynamicContent';
     case HTML = 'HTML';
     case Text = 'Text';
 }

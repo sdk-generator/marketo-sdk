@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTO;
 
-use \MarketoSDK\Enums\Type12;
+use \MarketoSDK\Enums\Type13;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -25,7 +25,7 @@ final class UpdateEmailDynamicContentRequest extends DTO
     public string $style;
 
     #[Required]
-    public Type12 $type;
+    public Type13 $type;
 
     #[Required]
     public string $value;

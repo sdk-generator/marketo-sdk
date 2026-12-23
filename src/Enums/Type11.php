@@ -5,6 +5,7 @@ namespace MarketoSDK\Enums;
 
 enum Type11: string
 {
-    case Activity = 'activity';
-    case Attribute = 'attribute';
+    case Batch = 'batch';
+    case DefaultModel = 'default';
+    case Trigger = 'trigger';
 }

@@ -1,5 +1,17 @@
 # Marketo SDK for PHP: operations
 
+## Enum example
+
+For [`UpdateSmartListFilterLogicUsingPOSTBody`](../src/DTO/UpdateSmartListFilterLogicUsingPOSTBody.php), check that `matchType` is set before comparing it with [`MatchType`](../src/Enums/MatchType.php). The following Runtime 4 example uses the wire value `all`.
+
+```php
+use \MarketoSDK\Enums\MatchType;
+
+$matches = isset($record->matchType) && $record->matchType === MatchType::All;
+```
+
+## Published Runtime 3 operations
+
 381 operations. Each is a static method of a facade class (`MarketoSDK\...`); configure the SDK once with `MarketoEngageRESTAPISDK::configure()`, then call them. The same operations are available on a connection object: `Client::connect($configuration)->resource(ResourceClass::class)`.
 
 | Operation | HTTP | Path | Call |

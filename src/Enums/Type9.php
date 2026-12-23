@@ -6,5 +6,5 @@ namespace MarketoSDK\Enums;
 enum Type9: string
 {
     case LandingPageId = 'landingPageId';
-    case Url = 'url';
+    case Path = 'path';
 }

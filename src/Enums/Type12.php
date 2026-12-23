@@ -5,7 +5,6 @@ namespace MarketoSDK\Enums;
 
 enum Type12: string
 {
-    case DynamicContent = 'DynamicContent';
-    case Snippet = 'Snippet';
-    case Text = 'Text';
+    case Activity = 'activity';
+    case Attribute = 'attribute';
 }
