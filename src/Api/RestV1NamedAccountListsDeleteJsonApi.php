@@ -1,0 +1,28 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\Api;
+
+use \UnexpectedValueException;
+use \MarketoSDK\MarketoSDK;
+use \MarketoSDK\DTO\{DeleteNamedAccountListRequest, ResponseOfNamedAccountList};
+use \SDKClient\Methods;
+use \SDKRuntime\Connector;
+
+final class RestV1NamedAccountListsDeleteJsonApi extends MarketoSDK
+{
+    public static function post(
+        DeleteNamedAccountListRequest $body,
+        ?Connector $connector = null,
+    ): ResponseOfNamedAccountList {
+        return self::call(
+            method: Methods::POST,
+            uri: '/rest/v1/namedAccountLists/delete.json',
+            body: $body,
+            contentType: 'application/json',
+            auth: [],
+            responses: [200 => ResponseOfNamedAccountList::class],
+            connector: self::connection($connector),
+        ) ?? throw new UnexpectedValueException('Missing response body.');
+    }
+}

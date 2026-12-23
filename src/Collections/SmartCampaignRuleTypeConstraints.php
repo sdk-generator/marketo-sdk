@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\Collections;
+
+use \MarketoSDK\DTO\RuleConstraint;
+use \TypedArray\TypedCollection;
+
+final class SmartCampaignRuleTypeConstraints extends TypedCollection
+{
+    protected RuleConstraint $type;
+}

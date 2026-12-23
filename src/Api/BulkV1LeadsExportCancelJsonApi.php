@@ -1,0 +1,28 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\Api;
+
+use \UnexpectedValueException;
+use \MarketoSDK\MarketoSDK;
+use \MarketoSDK\DTO\ResponseOfExportResponse;
+use \SDKClient\Methods;
+use \SDKRuntime\Connector;
+use \SDKRuntime\Request\UriParams;
+
+final class BulkV1LeadsExportCancelJsonApi extends MarketoSDK
+{
+    public static function postByExportId(
+        string $exportId,
+        ?Connector $connector = null,
+    ): ResponseOfExportResponse {
+        return self::call(
+            method: Methods::POST,
+            uri: '/bulk/v1/leads/export/{exportId}/cancel.json',
+            path: new UriParams(['exportId' => $exportId]),
+            auth: [],
+            responses: [200 => ResponseOfExportResponse::class],
+            connector: self::connection($connector),
+        ) ?? throw new UnexpectedValueException('Missing response body.');
+    }
+}

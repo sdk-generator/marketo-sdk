@@ -1,0 +1,25 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\Api;
+
+use \UnexpectedValueException;
+use \MarketoSDK\MarketoSDK;
+use \MarketoSDK\DTO\ResponseOfErrorsData;
+use \SDKClient\Methods;
+use \SDKRuntime\Connector;
+
+final class RestV1StatsErrorsLast7daysJsonApi extends MarketoSDK
+{
+    public static function get(
+        ?Connector $connector = null,
+    ): ResponseOfErrorsData {
+        return self::call(
+            method: Methods::GET,
+            uri: '/rest/v1/stats/errors/last7days.json',
+            auth: [],
+            responses: [200 => ResponseOfErrorsData::class],
+            connector: self::connection($connector),
+        ) ?? throw new UnexpectedValueException('Missing response body.');
+    }
+}

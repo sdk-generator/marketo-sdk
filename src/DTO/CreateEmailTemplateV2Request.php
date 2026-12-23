@@ -1,0 +1,22 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\DTO;
+
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
+
+final class CreateEmailTemplateV2Request extends DTO
+{
+    #[Required]
+    public AppDataDTO $appData;
+
+    public DataDTO $data;
+
+    public string $description;
+
+    public EditorContextDto $editorContext;
+
+    #[Required]
+    public string $name;
+}

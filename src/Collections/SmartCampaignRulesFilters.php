@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\Collections;
+
+use \MarketoSDK\DTO\SmartCampaignRuleType;
+use \TypedArray\TypedCollection;
+
+final class SmartCampaignRulesFilters extends TypedCollection
+{
+    protected SmartCampaignRuleType $type;
+}

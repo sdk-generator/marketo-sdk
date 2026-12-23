@@ -1,0 +1,22 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\DTO;
+
+use \MarketoSDK\Collections\NamedAccountReasons;
+use \MarketoSDK\Enums\Status2;
+use \SDKRuntime\Attributes\{Format, Required};
+use \SDKRuntime\Models\DTO;
+
+final class NamedAccount extends DTO
+{
+    #[Required]
+    public string $marketoGUID;
+
+    public NamedAccountReasons $reasons;
+
+    #[Required, Format('int32')]
+    public int $seq;
+
+    public Status2 $status;
+}

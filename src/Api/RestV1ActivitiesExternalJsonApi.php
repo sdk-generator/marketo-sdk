@@ -1,0 +1,28 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\Api;
+
+use \UnexpectedValueException;
+use \MarketoSDK\MarketoSDK;
+use \MarketoSDK\DTO\{CustomActivityRequest, ResponseOfCustomActivity};
+use \SDKClient\Methods;
+use \SDKRuntime\Connector;
+
+final class RestV1ActivitiesExternalJsonApi extends MarketoSDK
+{
+    public static function post(
+        CustomActivityRequest $body,
+        ?Connector $connector = null,
+    ): ResponseOfCustomActivity {
+        return self::call(
+            method: Methods::POST,
+            uri: '/rest/v1/activities/external.json',
+            body: $body,
+            contentType: 'application/json',
+            auth: [],
+            responses: [200 => ResponseOfCustomActivity::class],
+            connector: self::connection($connector),
+        ) ?? throw new UnexpectedValueException('Missing response body.');
+    }
+}
