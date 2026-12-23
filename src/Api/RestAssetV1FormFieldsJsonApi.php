@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{AddFormFieldRequest, ResponseOfFieldsMetaDataResponse, ResponseOfLpFormFieldResponse};
 use \MarketoSDK\Path\IdPathdb55e3c2;
-use \MarketoSDK\Query\{MaxReturnOffsetQueryc2c3a214, StatusQuery};
+use \MarketoSDK\Query\{GetFormFieldByFormVidUsingGETQuery, MaxReturnOffsetQueryc2c3a214};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -29,7 +29,7 @@ final class RestAssetV1FormFieldsJsonApi extends MarketoSDK
 
     public static function getById(
         IdPathdb55e3c2 $path,
-        ?StatusQuery $query = null,
+        ?GetFormFieldByFormVidUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): ResponseOfLpFormFieldResponse {
         return self::call(

@@ -10,12 +10,12 @@ use \MarketoSDK\DTOs\Rest\Asset\V1\SmartList\ById\FilterLogicJson\Post;
 
 ## Enum example
 
-For [`Post`](../src/DTOs/Rest/Asset/V1/SmartList/ById/FilterLogicJson/Post.php), check that `matchType` is set before comparing it with [`MatchType`](../src/Enums/MatchType.php). The following Runtime 4 example uses the wire value `all`.
+For [`Post`](../src/DTOs/Rest/Asset/V1/SmartList/ById/FilterLogicJson/Post.php), check that `matchType` is set before comparing it with [`PostMatchType`](../src/Enums/Rest/Asset/V1/SmartList/ById/FilterLogicJson/PostMatchType.php). The following Runtime 4 example uses the wire value `all`.
 
 ```php
-use \MarketoSDK\Enums\MatchType;
+use \MarketoSDK\Enums\Rest\Asset\V1\SmartList\ById\FilterLogicJson\PostMatchType;
 
-$matches = isset($record->matchType) && $record->matchType === MatchType::All;
+$matches = isset($record->matchType) && $record->matchType === PostMatchType::All;
 ```
 
 ## Published Runtime 3 operations

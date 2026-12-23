@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\Type10;
+use \MarketoSDK\Enums\RedirectToType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class RedirectTo extends DTO
 {
     #[Required]
-    public Type10 $type;
+    public RedirectToType $type;
 
     #[Required]
     public string $value;

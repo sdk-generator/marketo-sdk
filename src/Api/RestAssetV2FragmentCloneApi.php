@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{CloneAssetRequest, ErrorResponse, FragmentNewResponse};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\CloneContentUsingPOSTFragmentHeaders;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -15,7 +15,7 @@ final class RestAssetV2FragmentCloneApi extends MarketoSDK
     public static function post(
         AccessTokenQuery $query,
         CloneAssetRequest $body,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        CloneContentUsingPOSTFragmentHeaders $headers = new CloneContentUsingPOSTFragmentHeaders(),
         ?Connector $connector = null,
     ): FragmentNewResponse|ErrorResponse|null {
         /** @var FragmentNewResponse|ErrorResponse|null $result */

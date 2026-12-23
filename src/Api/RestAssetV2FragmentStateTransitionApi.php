@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{ErrorResponse, FragmentNewResponse, StateTransitionRequest};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\StateTransitionUsingPOSTFragmentHeaders;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -15,7 +15,7 @@ final class RestAssetV2FragmentStateTransitionApi extends MarketoSDK
     public static function post(
         AccessTokenQuery $query,
         StateTransitionRequest $body,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        StateTransitionUsingPOSTFragmentHeaders $headers = new StateTransitionUsingPOSTFragmentHeaders(),
         ?Connector $connector = null,
     ): FragmentNewResponse|ErrorResponse|null {
         /** @var FragmentNewResponse|ErrorResponse|null $result */

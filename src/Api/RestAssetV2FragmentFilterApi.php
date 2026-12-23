@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{ErrorResponse, FragmentFilterResponse};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\FilterContentUsingGETFragmentHeaders;
 use \MarketoSDK\Query\FilterContentUsingGETFragmentQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -14,7 +14,7 @@ final class RestAssetV2FragmentFilterApi extends MarketoSDK
 {
     public static function get(
         FilterContentUsingGETFragmentQuery $query,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        FilterContentUsingGETFragmentHeaders $headers = new FilterContentUsingGETFragmentHeaders(),
         ?Connector $connector = null,
     ): FragmentFilterResponse|ErrorResponse|null {
         /** @var FragmentFilterResponse|ErrorResponse|null $result */

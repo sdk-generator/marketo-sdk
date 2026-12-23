@@ -6,7 +6,7 @@ namespace MarketoSDK\DTOs;
 use \MarketoSDK\Collections\{
     ObjectMetaDataFields, ObjectMetaDataRelationships, ObjectMetaDataSearchableFields, Strings
 };
-use \MarketoSDK\Enums\{State, Version2};
+use \MarketoSDK\Enums\{ObjectMetaDataState, ObjectMetaDataVersion};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -42,11 +42,11 @@ final class ObjectMetaData extends DTO
     #[Required]
     public ObjectMetaDataSearchableFields $searchableFields;
 
-    public State $state;
+    public ObjectMetaDataState $state;
 
     #[Required]
     public string $updatedAt;
 
     #[Required]
-    public Version2 $version;
+    public ObjectMetaDataVersion $version;
 }

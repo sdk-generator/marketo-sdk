@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Collections\{ProgramResponseCosts, ProgramResponseTags};
-use \MarketoSDK\Enums\{Status, Type8};
+use \MarketoSDK\Enums\{ProgramResponseStatus, ProgramResponseType};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -36,13 +36,13 @@ final class ProgramResponse extends DTO
     public string $startDate;
 
     #[Required]
-    public Status $status;
+    public ProgramResponseStatus $status;
 
     #[Required]
     public ProgramResponseTags $tags;
 
     #[Required]
-    public Type8 $type;
+    public ProgramResponseType $type;
 
     public string $updatedAt;
 

@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{EmailNewResponse, ErrorResponse, StateTransitionRequest};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\StateTransitionUsingPOSTEmailHeaders;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -15,7 +15,7 @@ final class RestAssetV2EmailStateTransitionApi extends MarketoSDK
     public static function post(
         AccessTokenQuery $query,
         StateTransitionRequest $body,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        StateTransitionUsingPOSTEmailHeaders $headers = new StateTransitionUsingPOSTEmailHeaders(),
         ?Connector $connector = null,
     ): EmailNewResponse|ErrorResponse|null {
         /** @var EmailNewResponse|ErrorResponse|null $result */

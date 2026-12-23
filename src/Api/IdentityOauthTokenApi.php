@@ -6,14 +6,14 @@ namespace MarketoSDK\Api;
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\ResponseOfIdentity;
-use \MarketoSDK\Query\ClientIdClientSecretGrantTypeQuery;
+use \MarketoSDK\Query\{IdentityUsingGETQuery, IdentityUsingPOSTQuery};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
 final class IdentityOauthTokenApi extends MarketoSDK
 {
     public static function get(
-        ClientIdClientSecretGrantTypeQuery $query,
+        IdentityUsingGETQuery $query,
         ?Connector $connector = null,
     ): ResponseOfIdentity {
         return self::call(
@@ -27,7 +27,7 @@ final class IdentityOauthTokenApi extends MarketoSDK
     }
 
     public static function post(
-        ClientIdClientSecretGrantTypeQuery $query,
+        IdentityUsingPOSTQuery $query,
         ?Connector $connector = null,
     ): ResponseOfIdentity {
         return self::call(

@@ -15,7 +15,7 @@
 
 Import [`Post`](docs/OPERATIONS.md#dto-imports) from `MarketoSDK\DTOs\Rest\Asset\V1\SmartList\ById\FilterLogicJson`.
 
-Use [`MatchType`](docs/OPERATIONS.md#enum-example) for `Rest\Asset\V1\SmartList\ById\FilterLogicJson\Post::$matchType`. The sections below describe the published Runtime 3 package.
+Use [`PostMatchType`](docs/OPERATIONS.md#enum-example) for `Rest\Asset\V1\SmartList\ById\FilterLogicJson\Post::$matchType`. The sections below describe the published Runtime 3 package.
 
 ## Why this SDK
 

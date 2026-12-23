@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Collections\FormResponseReasons;
-use \MarketoSDK\Enums\Status5;
+use \MarketoSDK\Enums\FormResponseStatus;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class FormResponse extends DTO
     public FormResponseReasons $reasons;
 
     #[Required]
-    public Status5 $status;
+    public FormResponseStatus $status;
 }

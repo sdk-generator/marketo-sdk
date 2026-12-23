@@ -6,14 +6,14 @@ namespace MarketoSDK\Api;
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{CreateSnippetRequest, ResponseOfSnippetResponse};
-use \MarketoSDK\Query\MaxReturnOffsetStatusQuery;
+use \MarketoSDK\Query\GetSnippetUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
 final class RestAssetV1SnippetsJsonApi extends MarketoSDK
 {
     public static function get(
-        ?MaxReturnOffsetStatusQuery $query = null,
+        ?GetSnippetUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): ResponseOfSnippetResponse {
         return self::call(

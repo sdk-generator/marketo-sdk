@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\Type5;
+use \MarketoSDK\Enums\FolderType;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -13,5 +13,5 @@ final class Folder extends DTO
     public int $id;
 
     #[Required]
-    public Type5 $type;
+    public FolderType $type;
 }

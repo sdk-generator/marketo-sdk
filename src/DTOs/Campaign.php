@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\Type2;
+use \MarketoSDK\Enums\CampaignType;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -28,7 +28,7 @@ final class Campaign extends DTO
     public string $programName;
 
     #[Required]
-    public Type2 $type;
+    public CampaignType $type;
 
     #[Required]
     public string $updatedAt;

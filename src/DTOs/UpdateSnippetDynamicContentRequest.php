@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\Type15;
+use \MarketoSDK\Enums\UpdateSnippetDynamicContentRequestType;
 use \SDKRuntime\Models\DTO;
 
 final class UpdateSnippetDynamicContentRequest extends DTO
 {
-    public Type15 $type;
+    public UpdateSnippetDynamicContentRequestType $type;
 
     public string $value;
 }

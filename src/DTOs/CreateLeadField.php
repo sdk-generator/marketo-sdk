@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\DataType;
+use \MarketoSDK\Enums\CreateLeadFieldDataType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class CreateLeadField extends DTO
 {
     #[Required]
-    public DataType $dataType;
+    public CreateLeadFieldDataType $dataType;
 
     public string $description;
 

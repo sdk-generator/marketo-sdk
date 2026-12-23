@@ -3,20 +3,20 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\{FolderType, Type4};
+use \MarketoSDK\Enums\{CreateTokenRequestFolderType, CreateTokenRequestType};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class CreateTokenRequest extends DTO
 {
     #[Required]
-    public FolderType $folderType;
+    public CreateTokenRequestFolderType $folderType;
 
     #[Required]
     public string $name;
 
     #[Required]
-    public Type4 $type;
+    public CreateTokenRequestType $type;
 
     #[Required]
     public string $value;

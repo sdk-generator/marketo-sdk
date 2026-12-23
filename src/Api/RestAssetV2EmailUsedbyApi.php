@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{ErrorResponse, UsedByRequestDto, UsedByResponse};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\GetContentUsedByUsingPOSTEmailHeaders;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -15,7 +15,7 @@ final class RestAssetV2EmailUsedbyApi extends MarketoSDK
     public static function post(
         AccessTokenQuery $query,
         UsedByRequestDto $body,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        GetContentUsedByUsingPOSTEmailHeaders $headers = new GetContentUsedByUsingPOSTEmailHeaders(),
         ?Connector $connector = null,
     ): UsedByResponse|ErrorResponse|null {
         /** @var UsedByResponse|ErrorResponse|null $result */

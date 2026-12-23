@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{CreateFragmentRequest, ErrorResponse, FragmentNewResponse};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\{CreateContentUsingPOSTFragmentHeaders, GetContentUsingGETFragmentHeaders};
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -16,7 +16,7 @@ final class RestAssetV2FragmentApi extends MarketoSDK
     public static function post(
         AccessTokenQuery $query,
         CreateFragmentRequest $body,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        CreateContentUsingPOSTFragmentHeaders $headers = new CreateContentUsingPOSTFragmentHeaders(),
         ?Connector $connector = null,
     ): FragmentNewResponse|ErrorResponse|null {
         /** @var FragmentNewResponse|ErrorResponse|null $result */
@@ -37,7 +37,7 @@ final class RestAssetV2FragmentApi extends MarketoSDK
     public static function getById(
         string $id,
         AccessTokenQuery $query,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        GetContentUsingGETFragmentHeaders $headers = new GetContentUsingGETFragmentHeaders(),
         ?Connector $connector = null,
     ): FragmentNewResponse|ErrorResponse|null {
         /** @var FragmentNewResponse|ErrorResponse|null $result */

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Query;
 
-use \MarketoSDK\Enums\Type5;
+use \MarketoSDK\Enums\Rest\Asset\V1\Folder\ById\ContentJson\Get\QueryType;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Request\QueryParams;
 
@@ -16,5 +16,5 @@ final class GetFolderContentUsingGETQuery extends QueryParams
     public int $offset;
 
     #[Required]
-    public Type5 $type;
+    public QueryType $type;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\FolderType2;
+use \MarketoSDK\Enums\FolderResponseFolderType;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -21,7 +21,7 @@ final class FolderResponse extends DTO
     public Folder $folderId;
 
     #[Required]
-    public FolderType2 $folderType;
+    public FolderResponseFolderType $folderType;
 
     #[Required, Format('int32')]
     public int $id;

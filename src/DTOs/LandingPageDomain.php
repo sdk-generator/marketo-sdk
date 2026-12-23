@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\Type7;
+use \MarketoSDK\Enums\LandingPageDomainType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,5 +13,5 @@ final class LandingPageDomain extends DTO
     public string $hostname;
 
     #[Required]
-    public Type7 $type;
+    public LandingPageDomainType $type;
 }

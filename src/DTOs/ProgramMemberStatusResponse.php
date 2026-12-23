@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Collections\ProgramMemberStatusResponseReasons;
-use \MarketoSDK\Enums\Status8;
+use \MarketoSDK\Enums\ProgramMemberStatusResponseStatus;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -19,5 +19,5 @@ final class ProgramMemberStatusResponse extends DTO
     public int $seq;
 
     #[Required]
-    public Status8 $status;
+    public ProgramMemberStatusResponseStatus $status;
 }

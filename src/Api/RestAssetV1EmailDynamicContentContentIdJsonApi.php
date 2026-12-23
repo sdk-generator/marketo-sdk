@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{ResponseOfEmailDynamicContentResponse, ResponseOfIdResponse, UpdateEmailDynamicContentRequest};
 use \MarketoSDK\Path\ContentIdIdPath04947149;
-use \MarketoSDK\Query\StatusQuery;
+use \MarketoSDK\Query\GetEmailDynamicContentUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -15,7 +15,7 @@ final class RestAssetV1EmailDynamicContentContentIdJsonApi extends MarketoSDK
 {
     public static function getById(
         ContentIdIdPath04947149 $path,
-        ?StatusQuery $query = null,
+        ?GetEmailDynamicContentUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): ResponseOfEmailDynamicContentResponse {
         return self::call(

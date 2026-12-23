@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Collections\SyncLeadRequestInput;
-use \MarketoSDK\Enums\Action3;
+use \MarketoSDK\Enums\SyncLeadRequestAction;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class SyncLeadRequest extends DTO
 {
-    public Action3 $action;
+    public SyncLeadRequestAction $action;
 
     public bool $asyncProcessing;
 

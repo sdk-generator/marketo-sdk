@@ -6,14 +6,14 @@ namespace MarketoSDK\Api;
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\ResponseOfSegmentationResponse;
-use \MarketoSDK\Query\StatusQuery;
+use \MarketoSDK\Query\GetSegmentationUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
 final class RestAssetV1SegmentationJsonApi extends MarketoSDK
 {
     public static function get(
-        ?StatusQuery $query = null,
+        ?GetSegmentationUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): ResponseOfSegmentationResponse {
         return self::call(

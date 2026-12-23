@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\ResponseOfLandingPageVariableResponse;
 use \MarketoSDK\Path\IdPathe8c382b7;
-use \MarketoSDK\Query\StatusQuery;
+use \MarketoSDK\Query\GetVariablesUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -15,7 +15,7 @@ final class RestAssetV1LandingPageVariablesJsonApi extends MarketoSDK
 {
     public static function getById(
         IdPathe8c382b7 $path,
-        ?StatusQuery $query = null,
+        ?GetVariablesUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): ResponseOfLandingPageVariableResponse {
         return self::call(

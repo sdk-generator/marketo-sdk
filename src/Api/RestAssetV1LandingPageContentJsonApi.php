@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{CreateLandingPageContentRequest, ResponseOfIdResponse, ResponseOfLandingPageContentResponse};
 use \MarketoSDK\Path\IdPathdb55e3c2;
-use \MarketoSDK\Query\StatusQuery;
+use \MarketoSDK\Query\GetLandingPageContentUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -15,7 +15,7 @@ final class RestAssetV1LandingPageContentJsonApi extends MarketoSDK
 {
     public static function getById(
         IdPathdb55e3c2 $path,
-        ?StatusQuery $query = null,
+        ?GetLandingPageContentUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): ResponseOfLandingPageContentResponse {
         return self::call(

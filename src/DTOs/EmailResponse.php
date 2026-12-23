@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Collections\EmailResponseCcFields;
-use \MarketoSDK\Enums\Version;
+use \MarketoSDK\Enums\EmailResponseVersion;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -61,7 +61,7 @@ final class EmailResponse extends DTO
     public string $url;
 
     #[Format('int32')]
-    public Version $version;
+    public EmailResponseVersion $version;
 
     #[Required]
     public bool $webView;

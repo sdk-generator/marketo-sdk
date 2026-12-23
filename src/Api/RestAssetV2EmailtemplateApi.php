@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{CreateEmailTemplateV2Request, EmailTemplateNewResponse, ErrorResponse};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\{CreateContentUsingPOSTEmailtemplateHeaders, GetContentUsingGETEmailtemplateHeaders};
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -16,7 +16,7 @@ final class RestAssetV2EmailtemplateApi extends MarketoSDK
     public static function post(
         AccessTokenQuery $query,
         CreateEmailTemplateV2Request $body,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        CreateContentUsingPOSTEmailtemplateHeaders $headers = new CreateContentUsingPOSTEmailtemplateHeaders(),
         ?Connector $connector = null,
     ): EmailTemplateNewResponse|ErrorResponse|null {
         /** @var EmailTemplateNewResponse|ErrorResponse|null $result */
@@ -37,7 +37,7 @@ final class RestAssetV2EmailtemplateApi extends MarketoSDK
     public static function getById(
         string $id,
         AccessTokenQuery $query,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        GetContentUsingGETEmailtemplateHeaders $headers = new GetContentUsingGETEmailtemplateHeaders(),
         ?Connector $connector = null,
     ): EmailTemplateNewResponse|ErrorResponse|null {
         /** @var EmailTemplateNewResponse|ErrorResponse|null $result */

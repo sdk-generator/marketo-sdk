@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\Status4;
+use \MarketoSDK\Enums\EmailTemplateContentResponseStatus;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class EmailTemplateContentResponse extends DTO
     public int $id;
 
     #[Required]
-    public Status4 $status;
+    public EmailTemplateContentResponseStatus $status;
 }

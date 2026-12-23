@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\Query;
 
 use \MarketoSDK\Collections\Strings;
-use \MarketoSDK\Enums\{FolderType, SortOrder};
+use \MarketoSDK\Enums\Rest\Asset\V2\Fragment\Filter\Get\{QueryFolderType, QuerySortOrder};
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Request\QueryParams;
 
@@ -19,7 +19,7 @@ final class FilterContentUsingGETFragmentQuery extends QueryParams
 
     public string $folderId;
 
-    public FolderType $folderType;
+    public QueryFolderType $folderType;
 
     public string $fragmentType;
 
@@ -47,7 +47,7 @@ final class FilterContentUsingGETFragmentQuery extends QueryParams
 
     public string $sortKey;
 
-    public SortOrder $sortOrder;
+    public QuerySortOrder $sortOrder;
 
     public Strings $status;
 

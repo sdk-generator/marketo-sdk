@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{BulkUsedByRequest, BulkUsedByResponse, ErrorResponse};
-use \MarketoSDK\Headers\XAppTypeHeadersf29667e1;
+use \MarketoSDK\Headers\XAppTypeHeaders;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -15,7 +15,7 @@ final class RestAssetV2EmailBulkUsedbyApi extends MarketoSDK
     public static function post(
         AccessTokenQuery $query,
         BulkUsedByRequest $body,
-        XAppTypeHeadersf29667e1 $headers = new XAppTypeHeadersf29667e1(),
+        XAppTypeHeaders $headers = new XAppTypeHeaders(),
         ?Connector $connector = null,
     ): BulkUsedByResponse|ErrorResponse|null {
         /** @var BulkUsedByResponse|ErrorResponse|null $result */

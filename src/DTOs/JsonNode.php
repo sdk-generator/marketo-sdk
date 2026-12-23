@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\NodeType;
+use \MarketoSDK\Enums\JsonNodeNodeType;
 use \SDKRuntime\Models\DTO;
 
 final class JsonNode extends DTO
@@ -34,7 +34,7 @@ final class JsonNode extends DTO
 
     public bool $missingNode;
 
-    public NodeType $nodeType;
+    public JsonNodeNodeType $nodeType;
 
     public bool $null;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Query;
 
-use \MarketoSDK\Enums\Status4;
+use \MarketoSDK\Enums\Rest\Asset\V1\FormsJson\Get\QueryStatus;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Request\QueryParams;
 
@@ -16,5 +16,5 @@ final class BrowseForms2UsingGETQuery extends QueryParams
 
     public string $offset;
 
-    public Status4 $status;
+    public QueryStatus $status;
 }

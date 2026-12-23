@@ -6,14 +6,14 @@ namespace MarketoSDK\Api;
 use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{CreateEmailTemplateRequest, ResponseOfEmailTemplateResponse};
-use \MarketoSDK\Query\MaxReturnOffsetStatusQuery;
+use \MarketoSDK\Query\GetEmailTemplatesUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
 final class RestAssetV1EmailTemplatesJsonApi extends MarketoSDK
 {
     public static function get(
-        ?MaxReturnOffsetStatusQuery $query = null,
+        ?GetEmailTemplatesUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): ResponseOfEmailTemplateResponse {
         return self::call(

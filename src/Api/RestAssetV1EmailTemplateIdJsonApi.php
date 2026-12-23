@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{ResponseOfEmailTemplateResponse, UpdateEmailTemplateMetaDataRequest};
 use \MarketoSDK\Path\IdPathdb55e3c2;
-use \MarketoSDK\Query\StatusQuery;
+use \MarketoSDK\Query\GetTemplateByIdUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -15,7 +15,7 @@ final class RestAssetV1EmailTemplateIdJsonApi extends MarketoSDK
 {
     public static function get(
         IdPathdb55e3c2 $path,
-        ?StatusQuery $query = null,
+        ?GetTemplateByIdUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): ResponseOfEmailTemplateResponse {
         return self::call(

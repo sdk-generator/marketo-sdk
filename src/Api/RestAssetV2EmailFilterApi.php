@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{EmailFilterResponse, ErrorResponse};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\FilterContentUsingGETEmailHeaders;
 use \MarketoSDK\Query\FilterContentUsingGETEmailQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -14,7 +14,7 @@ final class RestAssetV2EmailFilterApi extends MarketoSDK
 {
     public static function get(
         FilterContentUsingGETEmailQuery $query,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        FilterContentUsingGETEmailHeaders $headers = new FilterContentUsingGETEmailHeaders(),
         ?Connector $connector = null,
     ): EmailFilterResponse|ErrorResponse|null {
         /** @var EmailFilterResponse|ErrorResponse|null $result */

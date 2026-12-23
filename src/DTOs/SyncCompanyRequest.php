@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Collections\SyncCompanyRequestInput;
-use \MarketoSDK\Enums\Action2;
+use \MarketoSDK\Enums\SyncCompanyRequestAction;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class SyncCompanyRequest extends DTO
 {
-    public Action2 $action;
+    public SyncCompanyRequestAction $action;
 
     public string $dedupeBy;
 

@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\ResponseOfEmailTemplateContentResponse;
 use \MarketoSDK\Path\IdPathdb55e3c2;
-use \MarketoSDK\Query\StatusQuery;
+use \MarketoSDK\Query\GetTemplateContentByIdUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -15,7 +15,7 @@ final class RestAssetV1EmailTemplateContentApi extends MarketoSDK
 {
     public static function getById(
         IdPathdb55e3c2 $path,
-        ?StatusQuery $query = null,
+        ?GetTemplateContentByIdUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): ResponseOfEmailTemplateContentResponse {
         return self::call(

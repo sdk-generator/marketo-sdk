@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{ResponseOfIdResponse, ResponseOfSnippetContentResponse};
 use \MarketoSDK\Path\IdPathdb55e3c2;
-use \MarketoSDK\Query\{StatusQuery, UpdateContentUsingPOST1Query};
+use \MarketoSDK\Query\{GetSnippetContentByIdUsingGETQuery, UpdateContentUsingPOST1Query};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -15,7 +15,7 @@ final class RestAssetV1SnippetContentJsonApi extends MarketoSDK
 {
     public static function getById(
         IdPathdb55e3c2 $path,
-        ?StatusQuery $query = null,
+        ?GetSnippetContentByIdUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): ResponseOfSnippetContentResponse {
         return self::call(

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Collections\CompanyResponseReasons;
-use \MarketoSDK\Enums\Status2;
+use \MarketoSDK\Enums\CompanyResponseStatus;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -18,5 +18,5 @@ final class CompanyResponse extends DTO
     #[Required, Format('int32')]
     public int $seq;
 
-    public Status2 $status;
+    public CompanyResponseStatus $status;
 }

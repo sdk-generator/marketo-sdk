@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \stdClass;
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\Path\IdPathdb55e3c2;
-use \MarketoSDK\Query\StatusQuery;
+use \MarketoSDK\Query\GetDynamicContentUsingGETQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -15,7 +15,7 @@ final class RestAssetV1SnippetDynamicContentJsonApi extends MarketoSDK
 {
     public static function getById(
         IdPathdb55e3c2 $path,
-        ?StatusQuery $query = null,
+        ?GetDynamicContentUsingGETQuery $query = null,
         ?Connector $connector = null,
     ): stdClass {
         return self::call(

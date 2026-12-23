@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\TemplateType;
+use \MarketoSDK\Enums\CreateLpTemplateRequestTemplateType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -19,5 +19,5 @@ final class CreateLpTemplateRequest extends DTO
     #[Required]
     public string $name;
 
-    public TemplateType $templateType;
+    public CreateLpTemplateRequestTemplateType $templateType;
 }

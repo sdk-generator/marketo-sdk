@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Collections\Strings;
-use \MarketoSDK\Enums\{DayOfWeek, IntervalType};
+use \MarketoSDK\Enums\{RecurrenceDayOfWeek, RecurrenceIntervalType};
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -14,7 +14,7 @@ final class Recurrence extends DTO
     public int $dayOfMonth;
 
     #[Required]
-    public DayOfWeek $dayOfWeek;
+    public RecurrenceDayOfWeek $dayOfWeek;
 
     #[Required]
     public string $endAt;
@@ -23,7 +23,7 @@ final class Recurrence extends DTO
     public int $interval;
 
     #[Required]
-    public IntervalType $intervalType;
+    public RecurrenceIntervalType $intervalType;
 
     #[Required]
     public string $startAt;

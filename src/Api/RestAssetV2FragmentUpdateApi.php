@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{ErrorResponse, FragmentNewResponse, UpdateFragmentRequest};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\UpdateContentUsingPOSTFragmentHeaders;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -17,7 +17,7 @@ final class RestAssetV2FragmentUpdateApi extends MarketoSDK
         string $id,
         AccessTokenQuery $query,
         UpdateFragmentRequest|null $body = null,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        UpdateContentUsingPOSTFragmentHeaders $headers = new UpdateContentUsingPOSTFragmentHeaders(),
         ?Connector $connector = null,
     ): FragmentNewResponse|ErrorResponse|null {
         /** @var FragmentNewResponse|ErrorResponse|null $result */

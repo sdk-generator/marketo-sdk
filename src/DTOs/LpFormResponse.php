@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Collections\LpFormResponseThankYouList;
-use \MarketoSDK\Enums\Status4;
+use \MarketoSDK\Enums\LpFormResponseStatus;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -49,7 +49,7 @@ final class LpFormResponse extends DTO
     public bool $progressiveProfiling;
 
     #[Required]
-    public Status4 $status;
+    public LpFormResponseStatus $status;
 
     #[Required]
     public LpFormResponseThankYouList $thankYouList;

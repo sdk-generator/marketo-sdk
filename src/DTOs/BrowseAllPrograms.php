@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\{Status, Type};
+use \MarketoSDK\Enums\{BrowseAllProgramsStatus, BrowseAllProgramsType};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -28,10 +28,10 @@ final class BrowseAllPrograms extends DTO
     public string $sfdcName;
 
     #[Required]
-    public Status $status;
+    public BrowseAllProgramsStatus $status;
 
     #[Required]
-    public Type $type;
+    public BrowseAllProgramsType $type;
 
     public string $updatedAt;
 

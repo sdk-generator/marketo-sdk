@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Collections\NamedAccountListReasons;
-use \MarketoSDK\Enums\Status2;
+use \MarketoSDK\Enums\NamedAccountListStatus;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -22,7 +22,7 @@ final class NamedAccountList extends DTO
     #[Required, Format('int32')]
     public int $seq;
 
-    public Status2 $status;
+    public NamedAccountListStatus $status;
 
     public string $type;
 

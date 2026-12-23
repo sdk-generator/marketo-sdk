@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{CloneAssetRequest, EmailTemplateNewResponse, ErrorResponse};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\CloneContentUsingPOSTEmailtemplateHeaders;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -15,7 +15,7 @@ final class RestAssetV2EmailtemplateCloneApi extends MarketoSDK
     public static function post(
         AccessTokenQuery $query,
         CloneAssetRequest $body,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        CloneContentUsingPOSTEmailtemplateHeaders $headers = new CloneContentUsingPOSTEmailtemplateHeaders(),
         ?Connector $connector = null,
     ): EmailTemplateNewResponse|ErrorResponse|null {
         /** @var EmailTemplateNewResponse|ErrorResponse|null $result */

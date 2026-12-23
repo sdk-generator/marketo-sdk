@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\DataType2;
+use \MarketoSDK\Enums\CustomActivityTypeAttributeDataType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +12,7 @@ final class CustomActivityTypeAttribute extends DTO
     #[Required]
     public string $apiName;
 
-    public DataType2 $dataType;
+    public CustomActivityTypeAttributeDataType $dataType;
 
     public string $description;
 

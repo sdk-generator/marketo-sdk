@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{EmailTemplateNewResponse, ErrorResponse, UpdateEmailTemplateRequest};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\UpdateContentUsingPOSTEmailtemplateHeaders;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -17,7 +17,7 @@ final class RestAssetV2EmailtemplateUpdateApi extends MarketoSDK
         string $id,
         AccessTokenQuery $query,
         UpdateEmailTemplateRequest|null $body = null,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        UpdateContentUsingPOSTEmailtemplateHeaders $headers = new UpdateContentUsingPOSTEmailtemplateHeaders(),
         ?Connector $connector = null,
     ): EmailTemplateNewResponse|ErrorResponse|null {
         /** @var EmailTemplateNewResponse|ErrorResponse|null $result */

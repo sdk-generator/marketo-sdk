@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{EmailTemplateFilterResponse, ErrorResponse};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\FilterContentUsingGETEmailtemplateHeaders;
 use \MarketoSDK\Query\FilterContentUsingGETEmailtemplateQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -14,7 +14,7 @@ final class RestAssetV2EmailtemplateFilterApi extends MarketoSDK
 {
     public static function get(
         FilterContentUsingGETEmailtemplateQuery $query,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        FilterContentUsingGETEmailtemplateHeaders $headers = new FilterContentUsingGETEmailtemplateHeaders(),
         ?Connector $connector = null,
     ): EmailTemplateFilterResponse|ErrorResponse|null {
         /** @var EmailTemplateFilterResponse|ErrorResponse|null $result */

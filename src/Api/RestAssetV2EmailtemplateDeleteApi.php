@@ -5,7 +5,7 @@ namespace MarketoSDK\Api;
 
 use \MarketoSDK\MarketoSDK;
 use \MarketoSDK\DTOs\{DeleteResponse, ErrorResponse};
-use \MarketoSDK\Headers\XAppTypeHeadersc943665c;
+use \MarketoSDK\Headers\DeleteContentUsingPOSTEmailtemplateHeaders;
 use \MarketoSDK\Query\AccessTokenQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -16,7 +16,7 @@ final class RestAssetV2EmailtemplateDeleteApi extends MarketoSDK
     public static function postById(
         string $id,
         AccessTokenQuery $query,
-        XAppTypeHeadersc943665c $headers = new XAppTypeHeadersc943665c(),
+        DeleteContentUsingPOSTEmailtemplateHeaders $headers = new DeleteContentUsingPOSTEmailtemplateHeaders(),
         ?Connector $connector = null,
     ): DeleteResponse|ErrorResponse|null {
         /** @var DeleteResponse|ErrorResponse|null $result */
