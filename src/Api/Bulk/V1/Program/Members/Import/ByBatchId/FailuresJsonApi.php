@@ -1,0 +1,28 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\Api\Bulk\V1\Program\Members\Import\ByBatchId;
+
+use \UnexpectedValueException;
+use \stdClass;
+use \MarketoSDK\MarketoSDK;
+use \MarketoSDK\Path\Bulk\V1\Program\Members\Import\ByBatchId\FailuresJson;
+use \SDKClient\Methods;
+use \SDKRuntime\Connector;
+
+final class FailuresJsonApi extends MarketoSDK
+{
+    public static function getByBatchId(
+        FailuresJson $path,
+        ?Connector $connector = null,
+    ): stdClass {
+        return self::call(
+            method: Methods::GET,
+            uri: '/bulk/v1/program/members/import/{batchId}/failures.json',
+            path: $path,
+            auth: [],
+            responses: [200 => stdClass::class],
+            connector: self::connection($connector),
+        ) ?? throw new UnexpectedValueException('Missing response body.');
+    }
+}

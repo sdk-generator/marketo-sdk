@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\PushLead> */
-final class PushLeadArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\PushLead;
+use \TypedArray\TypedCollection;
+
+final class PushLeadArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\PushLead::class;
+    protected PushLead $type;
 }

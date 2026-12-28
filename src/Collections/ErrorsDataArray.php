@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\ErrorsData> */
-final class ErrorsDataArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\ErrorsData;
+use \TypedArray\TypedCollection;
+
+final class ErrorsDataArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\ErrorsData::class;
+    protected ErrorsData $type;
 }

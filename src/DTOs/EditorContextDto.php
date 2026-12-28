@@ -1,13 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-/**
- * EditorContextDto
- */
-final class EditorContextDto extends \SDKGenerator\Runtime\DTO
+use \stdClass;
+use \SDKRuntime\Models\DTO;
+
+final class EditorContextDto extends DTO
 {
-    public \stdClass $dynamicContent;
+    public stdClass $dynamicContent;
 }

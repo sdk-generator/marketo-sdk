@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\ObjectDependentAsset> */
-final class ObjectDependentAssetArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\ObjectDependentAsset;
+use \TypedArray\TypedCollection;
+
+final class ObjectDependentAssetArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\ObjectDependentAsset::class;
+    protected ObjectDependentAsset $type;
 }

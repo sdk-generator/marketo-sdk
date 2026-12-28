@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\FolderContentResponse> */
-final class FolderContentResponseArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\FolderContentResponse;
+use \TypedArray\TypedCollection;
+
+final class FolderContentResponseArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\FolderContentResponse::class;
+    protected FolderContentResponse $type;
 }

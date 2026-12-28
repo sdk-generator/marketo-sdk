@@ -1,29 +1,13 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-/**
- * Lead record containing only lead id
- */
-final class InputLead extends \SDKGenerator\Runtime\DTO
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
+
+final class InputLead extends DTO
 {
-    public const array REQUIRED_FIELDS = [
-        'id',
-    ];
-
-    /**
-     * Unique integer id of a lead record
-     * Format: int64
-     */
+    #[Required]
     public int $id;
-
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
 }

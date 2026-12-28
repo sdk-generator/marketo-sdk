@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\ObjectMetaData> */
-final class ObjectMetaDataArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\ObjectMetaData;
+use \TypedArray\TypedCollection;
+
+final class ObjectMetaDataArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\ObjectMetaData::class;
+    protected ObjectMetaData $type;
 }

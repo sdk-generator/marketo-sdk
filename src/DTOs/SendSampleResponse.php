@@ -1,31 +1,16 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class SendSampleResponse extends \SDKGenerator\Runtime\DTO
+use \SDKRuntime\Attributes\{Required, Wire};
+use \SDKRuntime\Models\DTO;
+
+final class SendSampleResponse extends DTO
 {
-    public const array REQUIRED_FIELDS = [
-        'result',
-        'service',
-    ];
-
-    /**
-     * Whether call was successful
-     */
+    #[Required]
     public bool $result;
-    /**
-     * API call name
-     */
-    public \MarketoSDK\Enums\ServiceEnum $service;
 
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'result' => is_bool($value) ? $this->result = $value : parent::assignMember($name, $value),
-            'service' => is_string($value) ? $this->service = \MarketoSDK\Enums\ServiceEnum::from($value) : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
+    #[Wire('service')]
+    public const string SERVICE = 'sendTestEmail';
 }

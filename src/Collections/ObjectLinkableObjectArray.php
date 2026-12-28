@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\ObjectLinkableObject> */
-final class ObjectLinkableObjectArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\ObjectLinkableObject;
+use \TypedArray\TypedCollection;
+
+final class ObjectLinkableObjectArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\ObjectLinkableObject::class;
+    protected ObjectLinkableObject $type;
 }

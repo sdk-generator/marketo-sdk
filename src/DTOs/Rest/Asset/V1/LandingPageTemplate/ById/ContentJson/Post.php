@@ -1,25 +1,13 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Rest\Asset\V1\LandingPageTemplate\ById\ContentJson;
 
-final class Post extends \SDKGenerator\Runtime\DTO
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
+
+final class Post extends DTO
 {
-    public const array REQUIRED_FIELDS = [
-        'content',
-    ];
-
-    /**
-     * content
-     */
+    #[Required]
     public string $content;
-
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'content' => is_string($value) ? $this->content = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
 }

@@ -1,106 +1,39 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class Recurrence extends \SDKGenerator\Runtime\DTO
+use \MarketoSDK\Collections\Strings;
+use \MarketoSDK\Enums\{RecurrenceDayOfWeek, RecurrenceIntervalType};
+use \SDKRuntime\Attributes\{Format, Required};
+use \SDKRuntime\Models\DTO;
+
+final class Recurrence extends DTO
 {
-    public const array REQUIRED_FIELDS = [
-        'dayOfMonth',
-        'dayOfWeek',
-        'endAt',
-        'interval',
-        'intervalType',
-        'startAt',
-        'weekOfMonth',
-        'weekdayMask',
-        'weekdayOnly',
-    ];
+    #[Required, Format('int32')]
+    public int $dayOfMonth;
 
-    protected const array VALIDATION = [
-        'dayOfMonth' => [
-            'format' => 'int32',
-        ],
-        'interval' => [
-            'format' => 'int32',
-        ],
-        'weekOfMonth' => [
-            'format' => 'int32',
-        ],
-    ];
+    #[Required]
+    public RecurrenceDayOfWeek $dayOfWeek;
 
-    /**
-     * Day of the month to recur. Permissible range 1-31. May only be set if intervalType is 'Monthly' and dayOfWeek and weekOfMonth are unset.
-     * Format: int32
-     */
-    public int $dayOfMonth {
-        set {
-            $this->assigning('dayOfMonth', $value);
-            $this->dayOfMonth = $value;
-        }
-    }
-    /**
-     * Day of the week to recur. May only be set if dayOfMonth is not set, and weekOfMonth is set
-     * Format: int32
-     */
-    public \MarketoSDK\Enums\DayOfWeekEnum $dayOfWeek;
-    /**
-     * Datetime after which no further runs will be automatically scheduled
-     * Format: date-time
-     */
+    #[Required]
     public string $endAt;
-    /**
-     * Number of interval units between recurrences
-     * Format: int32
-     */
-    public int $interval {
-        set {
-            $this->assigning('interval', $value);
-            $this->interval = $value;
-        }
-    }
-    /**
-     * Recurrence interval. Not required to create a smart campaign that has no recurrence
-     */
-    public \MarketoSDK\Enums\IntervalTypeEnum $intervalType;
-    /**
-     * Datetime of the first scheduled campaign to run. Required if setting recurrence. Not required to create a smart campaign that has no recurrence
-     * Format: date-time
-     */
-    public string $startAt;
-    /**
-     * Week of the month to recur. Permissible range 1-4. May only be set if dayOfMonth is not set, and dayOfWeek is set
-     * Format: int32
-     */
-    public int $weekOfMonth {
-        set {
-            $this->assigning('weekOfMonth', $value);
-            $this->weekOfMonth = $value;
-        }
-    }
-    /**
-     * String array of empty or one or more of 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'. May only be set if intervalType is 'Weekly'
-     */
-    public \TypedArray\StringArray $weekdayMask;
-    /**
-     * Only run smart campaign on weekdays. May only be set if intervalType is 'Daily'. Defaults to false
-     */
-    public bool $weekdayOnly;
 
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'dayOfMonth' => is_int($value) ? $this->dayOfMonth = $value : parent::assignMember($name, $value),
-            'dayOfWeek' => is_string($value) ? $this->dayOfWeek = \MarketoSDK\Enums\DayOfWeekEnum::from($value) : parent::assignMember($name, $value),
-            'endAt' => is_string($value) ? $this->endAt = $value : parent::assignMember($name, $value),
-            'interval' => is_int($value) ? $this->interval = $value : parent::assignMember($name, $value),
-            'intervalType' => is_string($value) ? $this->intervalType = \MarketoSDK\Enums\IntervalTypeEnum::from($value) : parent::assignMember($name, $value),
-            'startAt' => is_string($value) ? $this->startAt = $value : parent::assignMember($name, $value),
-            'weekOfMonth' => is_int($value) ? $this->weekOfMonth = $value : parent::assignMember($name, $value),
-            'weekdayMask' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->weekdayMask = $list : parent::assignMember($name, $value),
-            'weekdayOnly' => is_bool($value) ? $this->weekdayOnly = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
+    #[Required, Format('int32')]
+    public int $interval;
+
+    #[Required]
+    public RecurrenceIntervalType $intervalType;
+
+    #[Required]
+    public string $startAt;
+
+    #[Required, Format('int32')]
+    public int $weekOfMonth;
+
+    #[Required]
+    public Strings $weekdayMask;
+
+    #[Required]
+    public bool $weekdayOnly;
 }

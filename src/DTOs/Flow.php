@@ -1,21 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-/**
- * Flow steps of a smart campaign
- */
-final class Flow extends \SDKGenerator\Runtime\DTO
-{
-    public \MarketoSDK\Collections\FlowStepArray $steps;
+use \MarketoSDK\Collections\FlowStepArray;
+use \SDKRuntime\Models\DTO;
 
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'steps' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->steps = new \MarketoSDK\Collections\FlowStepArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\FlowStep::class)) : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
+final class Flow extends DTO
+{
+    public FlowStepArray $steps;
 }

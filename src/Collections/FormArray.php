@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\Form> */
-final class FormArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\Form;
+use \TypedArray\TypedCollection;
+
+final class FormArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\Form::class;
+    protected Form $type;
 }

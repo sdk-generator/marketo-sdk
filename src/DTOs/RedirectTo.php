@@ -1,34 +1,17 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-/**
- * JSON representation of 'to' redirect landing page rule
- */
-final class RedirectTo extends \SDKGenerator\Runtime\DTO
+use \MarketoSDK\Enums\RedirectToType;
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
+
+final class RedirectTo extends DTO
 {
-    public const array REQUIRED_FIELDS = [
-        'type',
-        'value',
-    ];
+    #[Required]
+    public RedirectToType $type;
 
-    /**
-     * Type of redirect landing page
-     */
-    public \MarketoSDK\Enums\Type\RedirectToEnum $type;
-    /**
-     * Value for redirect landing page
-     */
+    #[Required]
     public string $value;
-
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Type\RedirectToEnum::from($value) : parent::assignMember($name, $value),
-            'value' => is_string($value) ? $this->value = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
 }

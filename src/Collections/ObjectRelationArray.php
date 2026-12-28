@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\ObjectRelation> */
-final class ObjectRelationArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\ObjectRelation;
+use \TypedArray\TypedCollection;
+
+final class ObjectRelationArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\ObjectRelation::class;
+    protected ObjectRelation $type;
 }

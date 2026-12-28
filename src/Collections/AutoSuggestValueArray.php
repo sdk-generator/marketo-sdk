@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\AutoSuggestValue> */
-final class AutoSuggestValueArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\AutoSuggestValue;
+use \TypedArray\TypedCollection;
+
+final class AutoSuggestValueArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\AutoSuggestValue::class;
+    protected AutoSuggestValue $type;
 }

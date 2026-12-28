@@ -4,15 +4,27 @@ declare(strict_types=1);
 
 require __DIR__ . '/../vendor/autoload.php';
 
-use MarketoSDK\Configuration;
-use MarketoSDK\MarketoEngageRESTAPISDK;
-use MarketoSDK\Bulk\V1\Activities\ExportJson;
+use \GuzzleHttp\Psr7\Response;
+use \MarketoSDK\Api\Bulk\V1\Activities\ExportJsonApi;
+use \Psr\Http\Message\{RequestInterface, ResponseInterface};
+use \SDKClient\Transport\Transport;
+use \SDKRuntime\Connector;
 
-$configuration = new Configuration();
-$configuration->baseUrl = 'https://123-ABC-456.mktorest.com'; // your Munchkin ID
-$configuration->headers = ['Authorization' => 'Bearer ' . (getenv('MARKETO_ACCESS_TOKEN') ?: '')];
-MarketoEngageRESTAPISDK::configure($configuration);
+$transport = new class implements Transport {
+    public function send(RequestInterface $request, bool $stream = false): ResponseInterface
+    {
+        return new Response(
+            200,
+            ['Content-Type' => 'application/json'],
+            '{"success":true,"requestId":"example","result":[],"errors":[],"warnings":[]}',
+        );
+    }
+};
+$connector = new Connector(
+    'https://example.test',
+    http_errors: true,
+    transport: $transport,
+);
 
-$jobs = ExportJson::get();
-
-echo json_encode($jobs), "\n";
+$jobs = ExportJsonApi::get(connector: $connector);
+echo $jobs->success ? "Sample accepted\n" : "Check the sample errors\n";

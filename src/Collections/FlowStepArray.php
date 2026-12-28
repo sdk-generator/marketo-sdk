@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\FlowStep> */
-final class FlowStepArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\FlowStep;
+use \TypedArray\TypedCollection;
+
+final class FlowStepArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\FlowStep::class;
+    protected FlowStep $type;
 }

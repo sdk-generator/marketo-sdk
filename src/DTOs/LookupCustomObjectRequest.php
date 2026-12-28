@@ -1,57 +1,23 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class LookupCustomObjectRequest extends \SDKGenerator\Runtime\DTO
+use \MarketoSDK\Collections\{CustomObjectArray, Strings};
+use \SDKRuntime\Attributes\{Format, Required};
+use \SDKRuntime\Models\DTO;
+
+final class LookupCustomObjectRequest extends DTO
 {
-    public const array REQUIRED_FIELDS = [
-        'input',
-    ];
+    #[Format('int32')]
+    public int $batchSize;
 
-    protected const array VALIDATION = [
-        'batchSize' => [
-            'format' => 'int32',
-        ],
-    ];
+    public Strings $fields;
 
-    /**
-     * Maximum number of records to return in the response. Max and default is 300
-     * Format: int32
-     */
-    public int $batchSize {
-        set {
-            $this->assigning('batchSize', $value);
-            $this->batchSize = $value;
-        }
-    }
-    /**
-     * List of fields to return. If not specified, will return the following fields: marketoGuid, dedupeFields, updatedAt, createdAt, filterType
-     */
-    public \TypedArray\StringArray $fields;
-    /**
-     * Field to search on. Valid values are: dedupeFields, idFields, and any field defined in searchableFields attribute of Describe endpoint. Default is dedupeFields
-     */
     public string $filterType;
-    /**
-     * Search values when using a compound key. Each element must include each of the fields in the compound key. Compound keys are determined by the contents of "dedupeFields" in the Describe result for the object
-     */
-    public \MarketoSDK\Collections\CustomObjectArray $input;
-    /**
-     * Paging token returned from a previous response
-     */
-    public string $nextPageToken;
 
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'batchSize' => is_int($value) ? $this->batchSize = $value : parent::assignMember($name, $value),
-            'fields' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->fields = $list : parent::assignMember($name, $value),
-            'filterType' => is_string($value) ? $this->filterType = $value : parent::assignMember($name, $value),
-            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\CustomObjectArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\CustomObject::class)) : parent::assignMember($name, $value),
-            'nextPageToken' => is_string($value) ? $this->nextPageToken = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
+    #[Required]
+    public CustomObjectArray $input;
+
+    public string $nextPageToken;
 }

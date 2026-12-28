@@ -1,24 +1,16 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-/**
- * FragmentNewResponse
- */
-final class FragmentNewResponse extends \SDKGenerator\Runtime\DTO
+use \MarketoSDK\Collections\FragmentDetailDTOArray;
+use \SDKRuntime\Models\DTO;
+
+final class FragmentNewResponse extends DTO
 {
     public string $requestId;
-    public \MarketoSDK\Collections\Fragment\DetailArray $result;
-    public bool $success;
 
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'requestId' => is_string($value) ? $this->requestId = $value : parent::assignMember($name, $value),
-            'success' => is_bool($value) ? $this->success = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
+    public FragmentDetailDTOArray $result;
+
+    public bool $success;
 }

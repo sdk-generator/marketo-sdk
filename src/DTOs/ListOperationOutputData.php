@@ -1,36 +1,18 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ListOperationOutputData extends \SDKGenerator\Runtime\DTO
+use \MarketoSDK\Collections\ReasonArray;
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
+
+final class ListOperationOutputData extends DTO
 {
-    public const array REQUIRED_FIELDS = [
-        'id',
-    ];
-
-    /**
-     * Unique integer id of a lead record
-     * Format: int64
-     */
+    #[Required]
     public int $id;
-    /**
-     * List of reasons why an operation did not succeed. Reasons are only present in API responses and should not be submitted
-     */
-    public \MarketoSDK\Collections\ReasonArray $reasons;
-    /**
-     * Status of the operation performed on the record
-     */
-    public string $status;
 
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'reasons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reasons = new \MarketoSDK\Collections\ReasonArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Reason::class)) : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
+    public ReasonArray $reasons;
+
+    public string $status;
 }

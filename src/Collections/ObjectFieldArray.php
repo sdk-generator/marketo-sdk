@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\ObjectField> */
-final class ObjectFieldArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\ObjectField;
+use \TypedArray\TypedCollection;
+
+final class ObjectFieldArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\ObjectField::class;
+    protected ObjectField $type;
 }

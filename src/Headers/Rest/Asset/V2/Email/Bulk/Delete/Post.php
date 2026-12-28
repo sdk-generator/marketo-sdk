@@ -1,21 +1,13 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Headers\Rest\Asset\V2\Email\Bulk\Delete;
 
-final class Post extends \SDKGenerator\Runtime\Headers
+use \SDKRuntime\Attributes\{Required, Wire};
+use \SDKRuntime\Request\Headers;
+
+final class Post extends Headers
 {
-    public const array REQUIRED_FIELDS = [
-        'xAppType',
-    ];
-
-    #[\SDKGenerator\Runtime\Wire('x-app-type')]
+    #[Wire('x-app-type'), Required]
     public string $xAppType;
-
-    public function __construct(string $xAppType)
-    {
-        $this->xAppType = $xAppType;
-        $this->validateLevel('request');
-    }
 }

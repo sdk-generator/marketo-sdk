@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\ChannelProgression> */
-final class ChannelProgressionArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\ChannelProgression;
+use \TypedArray\TypedCollection;
+
+final class ChannelProgressionArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\ChannelProgression::class;
+    protected ChannelProgression $type;
 }

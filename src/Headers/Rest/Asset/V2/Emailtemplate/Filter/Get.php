@@ -1,21 +1,14 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Headers\Rest\Asset\V2\Emailtemplate\Filter;
 
-final class Get extends \SDKGenerator\Runtime\Headers
+use \MarketoSDK\Enums\Rest\Asset\V2\Emailtemplate\Filter\Get\HeadersXAppType;
+use \SDKRuntime\Attributes\{Required, Wire};
+use \SDKRuntime\Request\Headers;
+
+final class Get extends Headers
 {
-    public const array REQUIRED_FIELDS = [
-        'xAppType',
-    ];
-
-    #[\SDKGenerator\Runtime\Wire('x-app-type')]
-    public \MarketoSDK\Enums\XAppTypeEnum $xAppType;
-
-    public function __construct(\MarketoSDK\Enums\XAppTypeEnum $xAppType)
-    {
-        $this->xAppType = $xAppType;
-        $this->validateLevel('request');
-    }
+    #[Wire('x-app-type'), Required]
+    public HeadersXAppType $xAppType;
 }

@@ -1,46 +1,17 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-/**
- * JSON representation of a folder
- */
-final class Folder extends \SDKGenerator\Runtime\DTO
+use \MarketoSDK\Enums\FolderType;
+use \SDKRuntime\Attributes\{Format, Required};
+use \SDKRuntime\Models\DTO;
+
+final class Folder extends DTO
 {
-    public const array REQUIRED_FIELDS = [
-        'id',
-        'type',
-    ];
+    #[Required, Format('int32')]
+    public int $id;
 
-    protected const array VALIDATION = [
-        'id' => [
-            'format' => 'int32',
-        ],
-    ];
-
-    /**
-     * Id of the folder
-     * Format: int32
-     */
-    public int $id {
-        set {
-            $this->assigning('id', $value);
-            $this->id = $value;
-        }
-    }
-    /**
-     * Type of folder
-     */
-    public \MarketoSDK\Enums\FolderType\TokenRequestEnum $type;
-
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\FolderType\TokenRequestEnum::from($value) : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
+    #[Required]
+    public FolderType $type;
 }

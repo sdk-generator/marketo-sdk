@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\VisibilityRuleRequest> */
-final class VisibilityRuleRequestArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\VisibilityRuleRequest;
+use \TypedArray\TypedCollection;
+
+final class VisibilityRuleRequestArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\VisibilityRuleRequest::class;
+    protected VisibilityRuleRequest $type;
 }

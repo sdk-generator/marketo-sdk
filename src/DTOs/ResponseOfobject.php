@@ -1,25 +1,21 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ResponseOfobject extends \SDKGenerator\Runtime\DTO
-{
-    public \MarketoSDK\Collections\ErrorArray $errors;
-    public string $requestId;
-    public \MarketoSDK\Collections\ResultArray $result;
-    public bool $success;
-    public \TypedArray\StringArray $warnings;
+use \MarketoSDK\Collections\{ErrorArray, Strings};
+use \MarketoSDK\Collections\ResponseOfobject\Result;
+use \SDKRuntime\Models\DTO;
 
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\ErrorArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
-            'requestId' => is_string($value) ? $this->requestId = $value : parent::assignMember($name, $value),
-            'success' => is_bool($value) ? $this->success = $value : parent::assignMember($name, $value),
-            'warnings' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->warnings = $list : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
+final class ResponseOfobject extends DTO
+{
+    public ErrorArray $errors;
+
+    public string $requestId;
+
+    public Result $result;
+
+    public bool $success;
+
+    public Strings $warnings;
 }

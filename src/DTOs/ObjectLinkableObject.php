@@ -1,37 +1,20 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ObjectLinkableObject extends \SDKGenerator\Runtime\DTO
+use \MarketoSDK\Collections\ObjectLinkableObjectFieldArray;
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
+
+final class ObjectLinkableObject extends DTO
 {
-    public const array REQUIRED_FIELDS = [
-        'displayName',
-        'fields',
-        'name',
-    ];
-
-    /**
-     * Link object UI display-name
-     */
+    #[Required]
     public string $displayName;
-    /**
-     * List of fields available on the link object
-     */
-    public \MarketoSDK\Collections\ObjectLinkableObjectFieldArray $fields;
-    /**
-     * Link object API name
-     */
-    public string $name;
 
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
-            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \MarketoSDK\Collections\ObjectLinkableObjectFieldArray(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\ObjectLinkableObjectField::class)) : parent::assignMember($name, $value),
-            'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
+    #[Required]
+    public ObjectLinkableObjectFieldArray $fields;
+
+    #[Required]
+    public string $name;
 }

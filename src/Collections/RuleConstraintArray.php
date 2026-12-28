@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\RuleConstraint> */
-final class RuleConstraintArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\RuleConstraint;
+use \TypedArray\TypedCollection;
+
+final class RuleConstraintArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\RuleConstraint::class;
+    protected RuleConstraint $type;
 }

@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace MarketoSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\MarketoSDK\DTOs\SegmentsResponse> */
-final class SegmentsResponseArray extends \TypedArray\TypedArray
+use \MarketoSDK\DTOs\SegmentsResponse;
+use \TypedArray\TypedCollection;
+
+final class SegmentsResponseArray extends TypedCollection
 {
-    protected string $expected_type = \MarketoSDK\DTOs\SegmentsResponse::class;
+    protected SegmentsResponse $type;
 }
