@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Headers\Rest\Asset\V2\Fragment\CloneModel;
 
-use \MarketoSDK\Enums\Rest\Asset\V2\Email\ById\Delete\Post\HeadersXAppType;
+use \MarketoSDK\Enums\Rest\Asset\V2\Fragment\CloneModel\Post\HeadersXAppType;
 use \SDKRuntime\Attributes\{Required, Wire};
 use \SDKRuntime\Request\Headers;
 

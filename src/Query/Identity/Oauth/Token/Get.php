@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Query\Identity\Oauth\Token;
 
-use \MarketoSDK\Enums\QueryGrantType;
+use \MarketoSDK\Enums\IdentityRequestGrantType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Request\QueryParams;
 
@@ -16,5 +16,5 @@ final class Get extends QueryParams
     public string $client_secret;
 
     #[Required]
-    public QueryGrantType $grant_type;
+    public IdentityRequestGrantType $grant_type;
 }

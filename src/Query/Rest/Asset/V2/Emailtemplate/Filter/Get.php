@@ -4,7 +4,8 @@ declare(strict_types=1);
 namespace MarketoSDK\Query\Rest\Asset\V2\Emailtemplate\Filter;
 
 use \MarketoSDK\Collections\Strings;
-use \MarketoSDK\Enums\{CreateTokenRequestFolderType, QuerySortOrder};
+use \MarketoSDK\Enums\CreateTokenRequestFolderType;
+use \MarketoSDK\Enums\Rest\Asset\V2\Emailtemplate\Filter\Get\QuerySortOrder;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Request\QueryParams;
 

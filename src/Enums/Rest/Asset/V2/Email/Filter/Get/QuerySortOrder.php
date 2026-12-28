@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace MarketoSDK\Enums;
+namespace MarketoSDK\Enums\Rest\Asset\V2\Email\Filter\Get;
 
 enum QuerySortOrder: string
 {

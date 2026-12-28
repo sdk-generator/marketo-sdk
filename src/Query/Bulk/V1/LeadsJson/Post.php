@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Query\Bulk\V1\LeadsJson;
 
-use \MarketoSDK\Enums\QueryFormat;
+use \MarketoSDK\Enums\Bulk\V1\LeadsJson\Post\QueryFormat;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Request\QueryParams;
 
