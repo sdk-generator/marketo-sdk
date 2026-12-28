@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\FragmentContentDTOAssociatedStates;
+use \MarketoSDK\Collections\AssociatedStateDTOArray;
 use \SDKRuntime\Models\DTO;
 
 final class FragmentDetailDTO extends DTO
@@ -12,7 +12,7 @@ final class FragmentDetailDTO extends DTO
 
     public string $appType;
 
-    public FragmentContentDTOAssociatedStates $associatedStates;
+    public AssociatedStateDTOArray $associatedStates;
 
     public string $description;
 

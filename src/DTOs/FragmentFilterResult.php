@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\FragmentFilterResultItems;
+use \MarketoSDK\Collections\FragmentContentDTOArray;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -18,5 +18,5 @@ final class FragmentFilterResult extends DTO
     #[Format('int32')]
     public int $totalItems;
 
-    public FragmentFilterResultItems $items;
+    public FragmentContentDTOArray $items;
 }

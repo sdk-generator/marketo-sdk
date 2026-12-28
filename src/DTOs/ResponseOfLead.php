@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfLeadErrors, ResponseOfLeadResult, ResponseOfLeadWarnings};
+use \MarketoSDK\Collections\{ErrorArray, LeadArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfLead extends DTO
 {
     #[Required]
-    public ResponseOfLeadErrors $errors;
+    public ErrorArray $errors;
 
     public bool $moreResult;
 
@@ -20,11 +20,11 @@ final class ResponseOfLead extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfLeadResult $result;
+    public LeadArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfLeadWarnings $warnings;
+    public WarningArray $warnings;
 }

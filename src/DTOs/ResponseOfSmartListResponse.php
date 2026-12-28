@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfSmartListResponseErrors, ResponseOfSmartListResponseResult, Strings};
+use \MarketoSDK\Collections\{ErrorArray, SmartListResponseArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfSmartListResponse extends DTO
 {
-    public ResponseOfSmartListResponseErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfSmartListResponseResult $result;
+    public SmartListResponseArray $result;
 
     public bool $success;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\FormUsedByResponseStatus;
+use \MarketoSDK\Enums\EmailTemplateContentResponseStatus;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +16,7 @@ final class FormUsedByResponse extends DTO
     public string $name;
 
     #[Required]
-    public FormUsedByResponseStatus $status;
+    public EmailTemplateContentResponseStatus $status;
 
     #[Required]
     public string $type;

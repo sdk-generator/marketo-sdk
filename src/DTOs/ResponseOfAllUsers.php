@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfAllUsersErrors, ResponseOfAllUsersUserRoleWorkspaces};
+use \MarketoSDK\Collections\{ErrorArray, UserRoleWorkspaceArray};
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class ResponseOfAllUsers extends DTO
     #[Required]
     public string $emailAddress;
 
-    public ResponseOfAllUsersErrors $errors;
+    public ErrorArray $errors;
 
     #[Required]
     public string $firstName;
@@ -26,7 +26,7 @@ final class ResponseOfAllUsers extends DTO
     #[Required]
     public string $lastName;
 
-    public ResponseOfAllUsersUserRoleWorkspaces $userRoleWorkspaces;
+    public UserRoleWorkspaceArray $userRoleWorkspaces;
 
     #[Required]
     public string $userid;

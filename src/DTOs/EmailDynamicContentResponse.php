@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\EmailDynamicContentResponseContent;
+use \MarketoSDK\Collections\EmailDynamicContentItemArray;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
 final class EmailDynamicContentResponse extends DTO
 {
-    public EmailDynamicContentResponseContent $content;
+    public EmailDynamicContentItemArray $content;
 
     public string $createdAt;
 

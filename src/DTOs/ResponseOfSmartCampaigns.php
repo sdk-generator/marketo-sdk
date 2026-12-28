@@ -3,16 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfSmartCampaignsErrors, ResponseOfSmartCampaignsResult, ResponseOfSmartCampaignsWarnings
-};
+use \MarketoSDK\Collections\{ErrorArray, SmartCampaignArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfSmartCampaigns extends DTO
 {
     #[Required]
-    public ResponseOfSmartCampaignsErrors $errors;
+    public ErrorArray $errors;
 
     public bool $moreResult;
 
@@ -22,11 +20,11 @@ final class ResponseOfSmartCampaigns extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfSmartCampaignsResult $result;
+    public SmartCampaignArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfSmartCampaignsWarnings $warnings;
+    public WarningArray $warnings;
 }

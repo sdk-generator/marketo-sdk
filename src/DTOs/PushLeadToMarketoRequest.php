@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\PushLeadToMarketoRequestInput;
+use \MarketoSDK\Collections\PushLeadArray;
 use \SDKRuntime\Models\DTO;
 
 final class PushLeadToMarketoRequest extends DTO
 {
-    public PushLeadToMarketoRequestInput $input;
+    public PushLeadArray $input;
 
     public string $lookupField;
 

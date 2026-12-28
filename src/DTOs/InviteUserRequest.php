@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\InviteUserRequestUserRoleWorkspaces;
+use \MarketoSDK\Collections\UserRoleWorkspaceIdArray;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -25,7 +25,7 @@ final class InviteUserRequest extends DTO
     public string $reason;
 
     #[Required]
-    public InviteUserRequestUserRoleWorkspaces $userRoleWorkspaces;
+    public UserRoleWorkspaceIdArray $userRoleWorkspaces;
 
     public string $userid;
 }

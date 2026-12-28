@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{FormVisibilityRuleDTOPicklistFilterValues, Strings};
+use \MarketoSDK\Collections\{PickListDTOArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class FormVisibilityRuleDTO extends DTO
@@ -12,7 +12,7 @@ final class FormVisibilityRuleDTO extends DTO
 
     public string $operator;
 
-    public FormVisibilityRuleDTOPicklistFilterValues $picklistFilterValues;
+    public PickListDTOArray $picklistFilterValues;
 
     public string $subjectField;
 

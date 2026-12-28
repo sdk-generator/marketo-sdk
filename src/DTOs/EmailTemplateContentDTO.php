@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\EmailTemplateContentDTOAssociatedStates;
+use \MarketoSDK\Collections\AssociatedStateDTOArray;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class EmailTemplateContentDTO extends DTO
 
     public string $appType;
 
-    public EmailTemplateContentDTOAssociatedStates $associatedStates;
+    public AssociatedStateDTOArray $associatedStates;
 
     public string $description;
 

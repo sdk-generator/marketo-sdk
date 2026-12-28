@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{CustomActivityAttributes, CustomActivityErrors};
-use \MarketoSDK\Enums\CustomActivityStatus;
+use \MarketoSDK\Collections\{AttributeArray, ErrorArray};
+use \MarketoSDK\Enums\CompanyResponseStatus;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -19,10 +19,10 @@ final class CustomActivity extends DTO
     public string $apiName;
 
     #[Required]
-    public CustomActivityAttributes $attributes;
+    public AttributeArray $attributes;
 
     #[Required]
-    public CustomActivityErrors $errors;
+    public ErrorArray $errors;
 
     #[Required]
     public int $id;
@@ -35,5 +35,5 @@ final class CustomActivity extends DTO
     #[Required]
     public string $primaryAttributeValue;
 
-    public CustomActivityStatus $status;
+    public CompanyResponseStatus $status;
 }

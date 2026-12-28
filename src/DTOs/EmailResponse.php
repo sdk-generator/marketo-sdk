@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\EmailResponseCcFields;
+use \MarketoSDK\Collections\EmailCCFieldsArray;
 use \MarketoSDK\Enums\EmailResponseVersion;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
@@ -13,7 +13,7 @@ final class EmailResponse extends DTO
     #[Required]
     public bool $autoCopyToText;
 
-    public EmailResponseCcFields $ccFields;
+    public EmailCCFieldsArray $ccFields;
 
     public string $createdAt;
 

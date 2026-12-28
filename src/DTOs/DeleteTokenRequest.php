@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\DeleteTokenRequestFolderType;
+use \MarketoSDK\Enums\CreateTokenRequestFolderType;
 use \SDKRuntime\Models\DTO;
 
 final class DeleteTokenRequest extends DTO
 {
-    public DeleteTokenRequestFolderType $folderType;
+    public CreateTokenRequestFolderType $folderType;
 
     public string $name;
 

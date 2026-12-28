@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace MarketoSDK\Path\Bulk\V1\Leads\Batch;
+
+use \SDKRuntime\Attributes\Format;
+use \SDKRuntime\Request\UriParams;
+
+final class BatchIdJson extends UriParams
+{
+    #[Format('int32')]
+    public int $batchId;
+}

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\FlowStepStepChoice;
+use \MarketoSDK\Collections\FlowStepChoiceArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -18,5 +18,5 @@ final class FlowStep extends DTO
     #[Required, Format('int32')]
     public int $id;
 
-    public FlowStepStepChoice $stepChoice;
+    public FlowStepChoiceArray $stepChoice;
 }

@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfSmartCampaignRuleTypeErrors, ResponseOfSmartCampaignRuleTypeResult, Strings};
+use \MarketoSDK\Collections\{ErrorArray, SmartCampaignRulesArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfSmartCampaignRuleType extends DTO
 {
-    public ResponseOfSmartCampaignRuleTypeErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfSmartCampaignRuleTypeResult $result;
+    public SmartCampaignRulesArray $result;
 
     public bool $success;
 

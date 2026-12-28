@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\ActivityAttributes;
+use \MarketoSDK\Collections\AttributeArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +16,7 @@ final class Activity extends DTO
     public int $activityTypeId;
 
     #[Required]
-    public ActivityAttributes $attributes;
+    public AttributeArray $attributes;
 
     public int $campaignId;
 

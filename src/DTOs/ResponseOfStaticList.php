@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfStaticListErrors, ResponseOfStaticListResult, ResponseOfStaticListWarnings};
+use \MarketoSDK\Collections\{ErrorArray, StaticListArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfStaticList extends DTO
 {
     #[Required]
-    public ResponseOfStaticListErrors $errors;
+    public ErrorArray $errors;
 
     public string $nextPageToken;
 
@@ -18,11 +18,11 @@ final class ResponseOfStaticList extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfStaticListResult $result;
+    public StaticListArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfStaticListWarnings $warnings;
+    public WarningArray $warnings;
 }

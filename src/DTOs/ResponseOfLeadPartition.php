@@ -3,16 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfLeadPartitionErrors, ResponseOfLeadPartitionResult, ResponseOfLeadPartitionWarnings
-};
+use \MarketoSDK\Collections\{ErrorArray, LeadPartitionArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfLeadPartition extends DTO
 {
     #[Required]
-    public ResponseOfLeadPartitionErrors $errors;
+    public ErrorArray $errors;
 
     public bool $moreResult;
 
@@ -22,11 +20,11 @@ final class ResponseOfLeadPartition extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfLeadPartitionResult $result;
+    public LeadPartitionArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfLeadPartitionWarnings $warnings;
+    public WarningArray $warnings;
 }

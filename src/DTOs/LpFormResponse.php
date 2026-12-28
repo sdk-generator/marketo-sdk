@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\LpFormResponseThankYouList;
-use \MarketoSDK\Enums\LpFormResponseStatus;
+use \MarketoSDK\Collections\FormThankYouPageDTOArray;
+use \MarketoSDK\Enums\EmailTemplateContentResponseStatus;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -49,10 +49,10 @@ final class LpFormResponse extends DTO
     public bool $progressiveProfiling;
 
     #[Required]
-    public LpFormResponseStatus $status;
+    public EmailTemplateContentResponseStatus $status;
 
     #[Required]
-    public LpFormResponseThankYouList $thankYouList;
+    public FormThankYouPageDTOArray $thankYouList;
 
     #[Required]
     public string $theme;

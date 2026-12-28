@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\NamedAccountListReasons;
-use \MarketoSDK\Enums\NamedAccountListStatus;
+use \MarketoSDK\Collections\ReasonArray;
+use \MarketoSDK\Enums\CompanyResponseStatus;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -17,12 +17,12 @@ final class NamedAccountList extends DTO
 
     public string $name;
 
-    public NamedAccountListReasons $reasons;
+    public ReasonArray $reasons;
 
     #[Required, Format('int32')]
     public int $seq;
 
-    public NamedAccountListStatus $status;
+    public CompanyResponseStatus $status;
 
     public string $type;
 

@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ProgramResponseCosts, ProgramResponseTags};
-use \MarketoSDK\Enums\{ProgramResponseStatus, ProgramResponseType};
+use \MarketoSDK\Collections\{CostsArray, TagsArray};
+use \MarketoSDK\Enums\{BrowseAllProgramsStatus, ProgramResponseType};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -14,7 +14,7 @@ final class ProgramResponse extends DTO
     public string $channel;
 
     #[Required]
-    public ProgramResponseCosts $costs;
+    public CostsArray $costs;
 
     public string $createdAt;
 
@@ -36,10 +36,10 @@ final class ProgramResponse extends DTO
     public string $startDate;
 
     #[Required]
-    public ProgramResponseStatus $status;
+    public BrowseAllProgramsStatus $status;
 
     #[Required]
-    public ProgramResponseTags $tags;
+    public TagsArray $tags;
 
     #[Required]
     public ProgramResponseType $type;

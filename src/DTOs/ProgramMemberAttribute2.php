@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ProgramMemberAttribute2Fields, ProgramMemberAttribute2SearchableFields, Strings};
+use \MarketoSDK\Collections\{LeadAttribute2Fields2Array, Strings};
+use \MarketoSDK\Collections\ProgramMemberAttribute2\SearchableFields;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -19,13 +20,13 @@ final class ProgramMemberAttribute2 extends DTO
     public string $description;
 
     #[Required]
-    public ProgramMemberAttribute2Fields $fields;
+    public LeadAttribute2Fields2Array $fields;
 
     #[Required]
     public string $name;
 
     #[Required]
-    public ProgramMemberAttribute2SearchableFields $searchableFields;
+    public SearchableFields $searchableFields;
 
     #[Required]
     public string $updatedAt;

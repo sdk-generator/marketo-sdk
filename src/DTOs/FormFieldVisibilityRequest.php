@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\FormFieldVisibilityRequestRules;
+use \MarketoSDK\Collections\VisibilityRuleRequestArray;
 use \MarketoSDK\Enums\FormFieldVisibilityRequestRuleType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
@@ -14,5 +14,5 @@ final class FormFieldVisibilityRequest extends DTO
     public FormFieldVisibilityRequestRuleType $ruleType;
 
     #[Required]
-    public FormFieldVisibilityRequestRules $rules;
+    public VisibilityRuleRequestArray $rules;
 }

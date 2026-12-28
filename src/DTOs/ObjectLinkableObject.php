@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\ObjectLinkableObjectFields;
+use \MarketoSDK\Collections\ObjectLinkableObjectFieldArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class ObjectLinkableObject extends DTO
     public string $displayName;
 
     #[Required]
-    public ObjectLinkableObjectFields $fields;
+    public ObjectLinkableObjectFieldArray $fields;
 
     #[Required]
     public string $name;

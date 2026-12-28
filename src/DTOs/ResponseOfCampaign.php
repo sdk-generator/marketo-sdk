@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfCampaignErrors, ResponseOfCampaignResult, ResponseOfCampaignWarnings};
+use \MarketoSDK\Collections\{CampaignArray, ErrorArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfCampaign extends DTO
 {
     #[Required]
-    public ResponseOfCampaignErrors $errors;
+    public ErrorArray $errors;
 
     public string $nextPageToken;
 
@@ -18,11 +18,11 @@ final class ResponseOfCampaign extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfCampaignResult $result;
+    public CampaignArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfCampaignWarnings $warnings;
+    public WarningArray $warnings;
 }

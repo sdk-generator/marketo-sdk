@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\UsageDataUsers;
+use \MarketoSDK\Collections\UserCountArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,5 +15,5 @@ final class UsageData extends DTO
     #[Format('int32')]
     public int $total;
 
-    public UsageDataUsers $users;
+    public UserCountArray $users;
 }

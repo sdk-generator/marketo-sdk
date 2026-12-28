@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\FormVisibilityRuleResponseRules;
+use \MarketoSDK\Collections\FormVisibilityRuleDTOArray;
 use \SDKRuntime\Models\DTO;
 
 final class FormVisibilityRuleResponse extends DTO
@@ -12,5 +12,5 @@ final class FormVisibilityRuleResponse extends DTO
 
     public string $ruleType;
 
-    public FormVisibilityRuleResponseRules $rules;
+    public FormVisibilityRuleDTOArray $rules;
 }

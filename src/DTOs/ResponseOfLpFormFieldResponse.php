@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfLpFormFieldResponseErrors, ResponseOfLpFormFieldResponseResult, Strings};
+use \MarketoSDK\Collections\{ErrorArray, LpFormFieldResponseArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfLpFormFieldResponse extends DTO
 {
-    public ResponseOfLpFormFieldResponseErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfLpFormFieldResponseResult $result;
+    public LpFormFieldResponseArray $result;
 
     public bool $success;
 

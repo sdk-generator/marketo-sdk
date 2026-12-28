@@ -3,16 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfObjectMetaDataErrors, ResponseOfObjectMetaDataResult, ResponseOfObjectMetaDataWarnings
-};
+use \MarketoSDK\Collections\{ErrorArray, ObjectMetaDataArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfObjectMetaData extends DTO
 {
     #[Required]
-    public ResponseOfObjectMetaDataErrors $errors;
+    public ErrorArray $errors;
 
     public bool $moreResult;
 
@@ -22,11 +20,11 @@ final class ResponseOfObjectMetaData extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfObjectMetaDataResult $result;
+    public ObjectMetaDataArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfObjectMetaDataWarnings $warnings;
+    public WarningArray $warnings;
 }

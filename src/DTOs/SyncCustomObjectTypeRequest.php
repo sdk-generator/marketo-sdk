@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\SyncCustomObjectTypeRequestAction;
+use \MarketoSDK\Enums\SyncCompanyRequestAction;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class SyncCustomObjectTypeRequest extends DTO
 {
-    public SyncCustomObjectTypeRequestAction $action;
+    public SyncCompanyRequestAction $action;
 
     #[Required]
     public string $apiName;

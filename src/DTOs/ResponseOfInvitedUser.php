@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\ResponseOfInvitedUserErrors;
+use \MarketoSDK\Collections\ErrorArray;
 use \SDKRuntime\Attributes\{Format, Required, Wire};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class ResponseOfInvitedUser extends DTO
     #[Required]
     public string $emailAddress;
 
-    public ResponseOfInvitedUserErrors $errors;
+    public ErrorArray $errors;
 
     #[Required]
     public string $expiresAt;

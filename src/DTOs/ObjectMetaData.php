@@ -3,9 +3,8 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ObjectMetaDataFields, ObjectMetaDataRelationships, ObjectMetaDataSearchableFields, Strings
-};
+use \MarketoSDK\Collections\{ObjectFieldArray, ObjectRelationArray, Strings};
+use \MarketoSDK\Collections\ObjectMetaData\SearchableFields;
 use \MarketoSDK\Enums\{ObjectMetaDataState, ObjectMetaDataVersion};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
@@ -28,7 +27,7 @@ final class ObjectMetaData extends DTO
     public string $displayName;
 
     #[Required]
-    public ObjectMetaDataFields $fields;
+    public ObjectFieldArray $fields;
 
     #[Required]
     public string $idField;
@@ -37,10 +36,10 @@ final class ObjectMetaData extends DTO
     public string $pluralName;
 
     #[Required]
-    public ObjectMetaDataRelationships $relationships;
+    public ObjectRelationArray $relationships;
 
     #[Required]
-    public ObjectMetaDataSearchableFields $searchableFields;
+    public SearchableFields $searchableFields;
 
     public ObjectMetaDataState $state;
 

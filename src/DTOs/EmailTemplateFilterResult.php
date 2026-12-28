@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\EmailTemplateFilterResultItems;
+use \MarketoSDK\Collections\EmailTemplateContentDTOArray;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -18,5 +18,5 @@ final class EmailTemplateFilterResult extends DTO
     #[Format('int32')]
     public int $totalItems;
 
-    public EmailTemplateFilterResultItems $items;
+    public EmailTemplateContentDTOArray $items;
 }

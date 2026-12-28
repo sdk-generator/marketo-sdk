@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseWithoutResultErrors, ResponseWithoutResultWarnings};
+use \MarketoSDK\Collections\{ErrorArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseWithoutResult extends DTO
 {
-    public ResponseWithoutResultErrors $errors;
+    public ErrorArray $errors;
 
     public string $nextPageToken;
 
@@ -19,5 +19,5 @@ final class ResponseWithoutResult extends DTO
     #[Required]
     public bool $success;
 
-    public ResponseWithoutResultWarnings $warnings;
+    public WarningArray $warnings;
 }

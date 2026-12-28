@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfCompanyErrors, ResponseOfCompanyResult, ResponseOfCompanyWarnings};
+use \MarketoSDK\Collections\{CompanyResponseArray, ErrorArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfCompany extends DTO
 {
     #[Required]
-    public ResponseOfCompanyErrors $errors;
+    public ErrorArray $errors;
 
     public string $nextPageToken;
 
@@ -18,11 +18,11 @@ final class ResponseOfCompany extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfCompanyResult $result;
+    public CompanyResponseArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfCompanyWarnings $warnings;
+    public WarningArray $warnings;
 }

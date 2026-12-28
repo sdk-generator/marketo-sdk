@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\EmailTemplateResponseVersion;
+use \MarketoSDK\Enums\EmailResponseVersion;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -28,7 +28,7 @@ final class EmailTemplateResponse extends DTO
     public string $url;
 
     #[Format('int32')]
-    public EmailTemplateResponseVersion $version;
+    public EmailResponseVersion $version;
 
     public string $workspace;
 }

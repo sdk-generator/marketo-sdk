@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace MarketoSDK\DTOs;
 
 use \MarketoSDK\Enums\{
-    SmartCampaignResponseWithFlowQualificationRuleType, SmartCampaignResponseWithFlowQualificationRuleUnit,
-    SmartCampaignResponseWithFlowStatus, SmartCampaignResponseWithFlowType
+    SmartCampaignResponseQualificationRuleType, SmartCampaignResponseQualificationRuleUnit, SmartCampaignResponseStatus,
+    SmartCampaignResponseType
 };
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
@@ -56,10 +56,10 @@ final class SmartCampaignResponseWithFlow extends DTO
     public int $qualificationRuleInterval;
 
     #[Required]
-    public SmartCampaignResponseWithFlowQualificationRuleType $qualificationRuleType;
+    public SmartCampaignResponseQualificationRuleType $qualificationRuleType;
 
     #[Required]
-    public SmartCampaignResponseWithFlowQualificationRuleUnit $qualificationRuleUnit;
+    public SmartCampaignResponseQualificationRuleUnit $qualificationRuleUnit;
 
     #[Required]
     public Recurrence $recurrence;
@@ -68,10 +68,10 @@ final class SmartCampaignResponseWithFlow extends DTO
     public int $smartListId;
 
     #[Required]
-    public SmartCampaignResponseWithFlowStatus $status;
+    public SmartCampaignResponseStatus $status;
 
     #[Required]
-    public SmartCampaignResponseWithFlowType $type;
+    public SmartCampaignResponseType $type;
 
     #[Required]
     public string $updatedAt;

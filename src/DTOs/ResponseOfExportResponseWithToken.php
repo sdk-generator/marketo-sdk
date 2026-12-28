@@ -3,17 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfExportResponseWithTokenErrors, ResponseOfExportResponseWithTokenResult,
-    ResponseOfExportResponseWithTokenWarnings
-};
+use \MarketoSDK\Collections\{ErrorArray, ExportResponseArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfExportResponseWithToken extends DTO
 {
     #[Required]
-    public ResponseOfExportResponseWithTokenErrors $errors;
+    public ErrorArray $errors;
 
     public string $nextPageToken;
 
@@ -21,11 +18,11 @@ final class ResponseOfExportResponseWithToken extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfExportResponseWithTokenResult $result;
+    public ExportResponseArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfExportResponseWithTokenWarnings $warnings;
+    public WarningArray $warnings;
 }

@@ -3,26 +3,24 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfExportResponseErrors, ResponseOfExportResponseResult, ResponseOfExportResponseWarnings
-};
+use \MarketoSDK\Collections\{ErrorArray, ExportResponseArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfExportResponse extends DTO
 {
     #[Required]
-    public ResponseOfExportResponseErrors $errors;
+    public ErrorArray $errors;
 
     #[Required]
     public string $requestId;
 
     #[Required]
-    public ResponseOfExportResponseResult $result;
+    public ExportResponseArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfExportResponseWarnings $warnings;
+    public WarningArray $warnings;
 }

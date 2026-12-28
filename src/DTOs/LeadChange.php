@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{LeadChangeAttributes, LeadChangeFields};
+use \MarketoSDK\Collections\{AttributeArray, LeadChangeFieldArray};
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,11 +16,11 @@ final class LeadChange extends DTO
     public int $activityTypeId;
 
     #[Required]
-    public LeadChangeAttributes $attributes;
+    public AttributeArray $attributes;
 
     public int $campaignId;
 
-    public LeadChangeFields $fields;
+    public LeadChangeFieldArray $fields;
 
     #[Required]
     public int $id;

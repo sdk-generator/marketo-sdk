@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\CustomActivityTypeAttributes;
+use \MarketoSDK\Collections\CustomActivityTypeAttributeArray;
 use \MarketoSDK\Enums\CustomActivityTypeStatus;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
@@ -12,7 +12,7 @@ final class CustomActivityType extends DTO
 {
     public string $apiName;
 
-    public CustomActivityTypeAttributes $attributes;
+    public CustomActivityTypeAttributeArray $attributes;
 
     public string $createdAt;
 

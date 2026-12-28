@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\{LpTemplateGetContentResponseStatus, LpTemplateGetContentResponseTemplateType};
+use \MarketoSDK\Enums\{CreateLpTemplateRequestTemplateType, EmailTemplateContentResponseStatus};
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -19,8 +19,8 @@ final class LpTemplateGetContentResponse extends DTO
     public int $id;
 
     #[Required]
-    public LpTemplateGetContentResponseStatus $status;
+    public EmailTemplateContentResponseStatus $status;
 
     #[Required]
-    public LpTemplateGetContentResponseTemplateType $templateType;
+    public CreateLpTemplateRequestTemplateType $templateType;
 }

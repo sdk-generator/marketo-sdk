@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfVoidErrors, ResponseOfVoidWarnings};
+use \MarketoSDK\Collections\{ErrorArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfVoid extends DTO
 {
     #[Required]
-    public ResponseOfVoidErrors $errors;
+    public ErrorArray $errors;
 
     public bool $moreResult;
 
@@ -23,5 +23,5 @@ final class ResponseOfVoid extends DTO
     public bool $success;
 
     #[Required]
-    public ResponseOfVoidWarnings $warnings;
+    public WarningArray $warnings;
 }

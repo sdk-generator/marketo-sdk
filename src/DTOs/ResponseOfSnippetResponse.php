@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfSnippetResponseErrors, ResponseOfSnippetResponseResult, Strings};
+use \MarketoSDK\Collections\{ErrorArray, SnippetResponseArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfSnippetResponse extends DTO
 {
-    public ResponseOfSnippetResponseErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfSnippetResponseResult $result;
+    public SnippetResponseArray $result;
 
     public bool $success;
 

@@ -3,18 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfFormVisibilityRuleResponseErrors, ResponseOfFormVisibilityRuleResponseResult, Strings
-};
+use \MarketoSDK\Collections\{ErrorArray, FormVisibilityRuleResponseArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfFormVisibilityRuleResponse extends DTO
 {
-    public ResponseOfFormVisibilityRuleResponseErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfFormVisibilityRuleResponseResult $result;
+    public FormVisibilityRuleResponseArray $result;
 
     public bool $success;
 

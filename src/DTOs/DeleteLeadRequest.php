@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\DeleteLeadRequestInput;
+use \MarketoSDK\Collections\LeadInputDataArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class DeleteLeadRequest extends DTO
 {
     #[Required]
-    public DeleteLeadRequestInput $input;
+    public LeadInputDataArray $input;
 }

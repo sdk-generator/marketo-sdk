@@ -3,16 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfLeadByListIdErrors, ResponseOfLeadByListIdResult, ResponseOfLeadByListIdWarnings
-};
+use \MarketoSDK\Collections\{ErrorArray, LeadArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfLeadByListId extends DTO
 {
     #[Required]
-    public ResponseOfLeadByListIdErrors $errors;
+    public ErrorArray $errors;
 
     public string $nextPageToken;
 
@@ -20,11 +18,11 @@ final class ResponseOfLeadByListId extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfLeadByListIdResult $result;
+    public LeadArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfLeadByListIdWarnings $warnings;
+    public WarningArray $warnings;
 }

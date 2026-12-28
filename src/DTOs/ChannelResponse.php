@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\ChannelResponseProgressionStatuses;
+use \MarketoSDK\Collections\ChannelProgressionArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -21,7 +21,7 @@ final class ChannelResponse extends DTO
     #[Required]
     public string $name;
 
-    public ChannelResponseProgressionStatuses $progressionStatuses;
+    public ChannelProgressionArray $progressionStatuses;
 
     #[Required]
     public string $updatedAt;

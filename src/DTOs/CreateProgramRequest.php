@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{CreateProgramRequestCosts, CreateProgramRequestTags};
+use \MarketoSDK\Collections\{CostRequestArray, TagRequestArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +12,7 @@ final class CreateProgramRequest extends DTO
     #[Required]
     public string $channel;
 
-    public CreateProgramRequestCosts $costs;
+    public CostRequestArray $costs;
 
     public string $description;
 
@@ -22,7 +22,7 @@ final class CreateProgramRequest extends DTO
     #[Required]
     public string $name;
 
-    public CreateProgramRequestTags $tags;
+    public TagRequestArray $tags;
 
     #[Required]
     public string $type;

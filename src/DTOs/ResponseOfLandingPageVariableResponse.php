@@ -3,18 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfLandingPageVariableResponseErrors, ResponseOfLandingPageVariableResponseResult, Strings
-};
+use \MarketoSDK\Collections\{ErrorArray, LandingPageVariableResponseArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfLandingPageVariableResponse extends DTO
 {
-    public ResponseOfLandingPageVariableResponseErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfLandingPageVariableResponseResult $result;
+    public LandingPageVariableResponseArray $result;
 
     public bool $success;
 

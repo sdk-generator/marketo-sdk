@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfBrowseAllProgramsErrors, ResponseOfBrowseAllProgramsResult, Strings};
+use \MarketoSDK\Collections\{BrowseAllProgramsArray, ErrorArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfBrowseAllPrograms extends DTO
 {
-    public ResponseOfBrowseAllProgramsErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfBrowseAllProgramsResult $result;
+    public BrowseAllProgramsArray $result;
 
     public bool $success;
 

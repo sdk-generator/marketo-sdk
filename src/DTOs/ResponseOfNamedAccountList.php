@@ -3,16 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfNamedAccountListErrors, ResponseOfNamedAccountListResult, ResponseOfNamedAccountListWarnings
-};
+use \MarketoSDK\Collections\{ErrorArray, NamedAccountListArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfNamedAccountList extends DTO
 {
     #[Required]
-    public ResponseOfNamedAccountListErrors $errors;
+    public ErrorArray $errors;
 
     public bool $moreResult;
 
@@ -22,11 +20,11 @@ final class ResponseOfNamedAccountList extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfNamedAccountListResult $result;
+    public NamedAccountListArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfNamedAccountListWarnings $warnings;
+    public WarningArray $warnings;
 }

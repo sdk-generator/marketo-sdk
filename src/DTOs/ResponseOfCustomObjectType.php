@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{NullableMixeds, ResponseOfCustomObjectTypeErrors, ResponseOfCustomObjectTypeWarnings};
+use \MarketoSDK\Collections\{ErrorArray, NullableMixeds, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfCustomObjectType extends DTO
 {
     #[Required]
-    public ResponseOfCustomObjectTypeErrors $errors;
+    public ErrorArray $errors;
 
     #[Required]
     public string $requestId;
@@ -22,5 +22,5 @@ final class ResponseOfCustomObjectType extends DTO
     public bool $success;
 
     #[Required]
-    public ResponseOfCustomObjectTypeWarnings $warnings;
+    public WarningArray $warnings;
 }

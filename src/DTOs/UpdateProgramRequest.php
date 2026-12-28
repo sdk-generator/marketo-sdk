@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{UpdateProgramRequestCosts, UpdateProgramRequestTags};
+use \MarketoSDK\Collections\{CostRequestArray, TagRequestArray};
 use \SDKRuntime\Models\DTO;
 
 final class UpdateProgramRequest extends DTO
 {
     public string $channel;
 
-    public UpdateProgramRequestCosts $costs;
+    public CostRequestArray $costs;
 
     public bool $costsDestructiveUpdate;
 
@@ -22,5 +22,5 @@ final class UpdateProgramRequest extends DTO
 
     public string $startDate;
 
-    public UpdateProgramRequestTags $tags;
+    public TagRequestArray $tags;
 }

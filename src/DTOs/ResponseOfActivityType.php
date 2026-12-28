@@ -3,16 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfActivityTypeErrors, ResponseOfActivityTypeResult, ResponseOfActivityTypeWarnings
-};
+use \MarketoSDK\Collections\{ActivityTypeArray, ErrorArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfActivityType extends DTO
 {
     #[Required]
-    public ResponseOfActivityTypeErrors $errors;
+    public ErrorArray $errors;
 
     public bool $moreResult;
 
@@ -22,11 +20,11 @@ final class ResponseOfActivityType extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfActivityTypeResult $result;
+    public ActivityTypeArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfActivityTypeWarnings $warnings;
+    public WarningArray $warnings;
 }

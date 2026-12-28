@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfEmailContentResponseErrors, ResponseOfEmailContentResponseResult, Strings};
+use \MarketoSDK\Collections\{EmailContentResponseArray, ErrorArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfEmailContentResponse extends DTO
 {
-    public ResponseOfEmailContentResponseErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfEmailContentResponseResult $result;
+    public EmailContentResponseArray $result;
 
     public bool $success;
 

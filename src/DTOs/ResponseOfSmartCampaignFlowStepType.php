@@ -3,18 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfSmartCampaignFlowStepTypeErrors, ResponseOfSmartCampaignFlowStepTypeResult, Strings
-};
+use \MarketoSDK\Collections\{ErrorArray, SmartCampaignFlowStepTypesArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfSmartCampaignFlowStepType extends DTO
 {
-    public ResponseOfSmartCampaignFlowStepTypeErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfSmartCampaignFlowStepTypeResult $result;
+    public SmartCampaignFlowStepTypesArray $result;
 
     public bool $success;
 

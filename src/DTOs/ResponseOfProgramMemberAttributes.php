@@ -3,17 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfProgramMemberAttributesErrors, ResponseOfProgramMemberAttributesResult,
-    ResponseOfProgramMemberAttributesWarnings
-};
+use \MarketoSDK\Collections\{ErrorArray, ProgramMemberAttributeArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfProgramMemberAttributes extends DTO
 {
     #[Required]
-    public ResponseOfProgramMemberAttributesErrors $errors;
+    public ErrorArray $errors;
 
     public bool $moreResult;
 
@@ -23,11 +20,11 @@ final class ResponseOfProgramMemberAttributes extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfProgramMemberAttributesResult $result;
+    public ProgramMemberAttributeArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfProgramMemberAttributesWarnings $warnings;
+    public WarningArray $warnings;
 }

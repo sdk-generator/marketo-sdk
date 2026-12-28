@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\UsedByResponseResult;
+use \MarketoSDK\Collections\UsedByItemDTOArray;
 use \SDKRuntime\Models\DTO;
 
 final class UsedByResponse extends DTO
@@ -12,7 +12,7 @@ final class UsedByResponse extends DTO
 
     public string $requestId;
 
-    public UsedByResponseResult $result;
+    public UsedByItemDTOArray $result;
 
     public bool $success;
 }

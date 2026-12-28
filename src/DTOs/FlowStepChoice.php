@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\FlowStepChoiceAttributes;
+use \MarketoSDK\Collections\FlowStepChoiceAttributeArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
 final class FlowStepChoice extends DTO
 {
-    public FlowStepChoiceAttributes $attributes;
+    public FlowStepChoiceAttributeArray $attributes;
 
     #[Required]
     public bool $default;

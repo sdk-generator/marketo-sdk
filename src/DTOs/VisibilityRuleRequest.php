@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{Strings, VisibilityRuleRequestPickListValues};
+use \MarketoSDK\Collections\{PickListDTOArray, Strings};
 use \MarketoSDK\Enums\VisibilityRuleRequestOperator;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
@@ -15,7 +15,7 @@ final class VisibilityRuleRequest extends DTO
     #[Required]
     public VisibilityRuleRequestOperator $operator;
 
-    public VisibilityRuleRequestPickListValues $pickListValues;
+    public PickListDTOArray $pickListValues;
 
     #[Required]
     public string $subjectField;

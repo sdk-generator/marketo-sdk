@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\SmartCampaignFlowStepsFlowSteps;
+use \MarketoSDK\Collections\SmartCampaignFlowStepActionTypeArray;
 use \SDKRuntime\Models\DTO;
 
 final class SmartCampaignFlowSteps extends DTO
 {
-    public SmartCampaignFlowStepsFlowSteps $flowSteps;
+    public SmartCampaignFlowStepActionTypeArray $flowSteps;
 }

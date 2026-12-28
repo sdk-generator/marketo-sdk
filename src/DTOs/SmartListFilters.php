@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\SmartListFiltersConditions;
-use \MarketoSDK\Enums\SmartListFiltersRuleType;
+use \MarketoSDK\Collections\SmartListConditionsArray;
+use \MarketoSDK\Enums\FlowStepChoiceRuleRuleType;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
 final class SmartListFilters extends DTO
 {
-    public SmartListFiltersConditions $conditions;
+    public SmartListConditionsArray $conditions;
 
     #[Required, Format('int32')]
     public int $id;
@@ -22,7 +22,7 @@ final class SmartListFilters extends DTO
     public string $operator;
 
     #[Required]
-    public SmartListFiltersRuleType $ruleType;
+    public FlowStepChoiceRuleRuleType $ruleType;
 
     #[Required, Format('int32')]
     public int $ruleTypeId;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\UpdateFolderRequestType;
+use \MarketoSDK\Enums\FolderType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class UpdateFolderRequest extends DTO
     public string $name;
 
     #[Required]
-    public UpdateFolderRequestType $type;
+    public FolderType $type;
 }

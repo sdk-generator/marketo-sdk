@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfTagResponseErrors, ResponseOfTagResponseResult, Strings};
+use \MarketoSDK\Collections\{ErrorArray, Strings, TagResponseArray};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfTagResponse extends DTO
 {
-    public ResponseOfTagResponseErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfTagResponseResult $result;
+    public TagResponseArray $result;
 
     public bool $success;
 

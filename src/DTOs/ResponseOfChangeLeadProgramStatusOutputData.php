@@ -3,17 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfChangeLeadProgramStatusOutputDataErrors, ResponseOfChangeLeadProgramStatusOutputDataResult,
-    ResponseOfChangeLeadProgramStatusOutputDataWarnings
-};
+use \MarketoSDK\Collections\{ChangeLeadProgramStatusOutputDataArray, ErrorArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfChangeLeadProgramStatusOutputData extends DTO
 {
     #[Required]
-    public ResponseOfChangeLeadProgramStatusOutputDataErrors $errors;
+    public ErrorArray $errors;
 
     public bool $moreResult;
 
@@ -23,11 +20,11 @@ final class ResponseOfChangeLeadProgramStatusOutputData extends DTO
     public string $requestId;
 
     #[Required]
-    public ResponseOfChangeLeadProgramStatusOutputDataResult $result;
+    public ChangeLeadProgramStatusOutputDataArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfChangeLeadProgramStatusOutputDataWarnings $warnings;
+    public WarningArray $warnings;
 }

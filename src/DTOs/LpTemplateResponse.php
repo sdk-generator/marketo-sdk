@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Enums\LpTemplateResponseTemplateType;
+use \MarketoSDK\Enums\CreateLpTemplateRequestTemplateType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -27,7 +27,7 @@ final class LpTemplateResponse extends DTO
     public string $status;
 
     #[Required]
-    public LpTemplateResponseTemplateType $templateType;
+    public CreateLpTemplateRequestTemplateType $templateType;
 
     public string $updatedAt;
 

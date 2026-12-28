@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\SyncLeadRequestInput;
+use \MarketoSDK\Collections\LeadArray;
 use \MarketoSDK\Enums\SyncLeadRequestAction;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
@@ -15,7 +15,7 @@ final class SyncLeadRequest extends DTO
     public bool $asyncProcessing;
 
     #[Required]
-    public SyncLeadRequestInput $input;
+    public LeadArray $input;
 
     public string $lookupField;
 

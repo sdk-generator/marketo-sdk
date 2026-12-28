@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\ScheduleCampaignDataTokens;
+use \MarketoSDK\Collections\TokenArray;
 use \SDKRuntime\Models\DTO;
 
 final class ScheduleCampaignData extends DTO
@@ -12,5 +12,5 @@ final class ScheduleCampaignData extends DTO
 
     public string $runAt;
 
-    public ScheduleCampaignDataTokens $tokens;
+    public TokenArray $tokens;
 }

@@ -3,16 +3,14 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfCustomObjectTypeFieldDataTypesErrors, ResponseOfCustomObjectTypeFieldDataTypesWarnings, Strings
-};
+use \MarketoSDK\Collections\{ErrorArray, Strings, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfCustomObjectTypeFieldDataTypes extends DTO
 {
     #[Required]
-    public ResponseOfCustomObjectTypeFieldDataTypesErrors $errors;
+    public ErrorArray $errors;
 
     #[Required]
     public string $requestId;
@@ -24,5 +22,5 @@ final class ResponseOfCustomObjectTypeFieldDataTypes extends DTO
     public bool $success;
 
     #[Required]
-    public ResponseOfCustomObjectTypeFieldDataTypesWarnings $warnings;
+    public WarningArray $warnings;
 }

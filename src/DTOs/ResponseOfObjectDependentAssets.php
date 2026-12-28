@@ -3,27 +3,24 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{
-    ResponseOfObjectDependentAssetsErrors, ResponseOfObjectDependentAssetsResult,
-    ResponseOfObjectDependentAssetsWarnings
-};
+use \MarketoSDK\Collections\{ErrorArray, ObjectDependentAssetArray, WarningArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfObjectDependentAssets extends DTO
 {
     #[Required]
-    public ResponseOfObjectDependentAssetsErrors $errors;
+    public ErrorArray $errors;
 
     #[Required]
     public string $requestId;
 
     #[Required]
-    public ResponseOfObjectDependentAssetsResult $result;
+    public ObjectDependentAssetArray $result;
 
     #[Required]
     public bool $success;
 
     #[Required]
-    public ResponseOfObjectDependentAssetsWarnings $warnings;
+    public WarningArray $warnings;
 }

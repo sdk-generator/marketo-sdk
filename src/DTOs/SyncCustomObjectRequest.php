@@ -3,17 +3,17 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\SyncCustomObjectRequestInput;
-use \MarketoSDK\Enums\SyncCustomObjectRequestAction;
+use \MarketoSDK\Collections\CustomObjectArray;
+use \MarketoSDK\Enums\SyncCompanyRequestAction;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class SyncCustomObjectRequest extends DTO
 {
-    public SyncCustomObjectRequestAction $action;
+    public SyncCompanyRequestAction $action;
 
     public string $dedupeBy;
 
     #[Required]
-    public SyncCustomObjectRequestInput $input;
+    public CustomObjectArray $input;
 }

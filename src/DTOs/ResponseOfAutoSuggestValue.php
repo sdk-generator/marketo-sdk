@@ -3,16 +3,17 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfAutoSuggestValueErrors, ResponseOfAutoSuggestValueResult, Strings};
+use \MarketoSDK\Collections\{ErrorArray, Strings};
+use \MarketoSDK\Collections\ResponseOfAutoSuggestValue\Result;
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfAutoSuggestValue extends DTO
 {
-    public ResponseOfAutoSuggestValueErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfAutoSuggestValueResult $result;
+    public Result $result;
 
     public bool $success;
 

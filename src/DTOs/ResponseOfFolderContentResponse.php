@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-use \MarketoSDK\Collections\{ResponseOfFolderContentResponseErrors, ResponseOfFolderContentResponseResult, Strings};
+use \MarketoSDK\Collections\{ErrorArray, FolderContentResponseArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class ResponseOfFolderContentResponse extends DTO
 {
-    public ResponseOfFolderContentResponseErrors $errors;
+    public ErrorArray $errors;
 
     public string $requestId;
 
-    public ResponseOfFolderContentResponseResult $result;
+    public FolderContentResponseArray $result;
 
     public bool $success;
 
